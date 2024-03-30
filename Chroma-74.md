@@ -6,8 +6,6 @@
 * 6x CR2450 button cell
 * SubGhz (868 Mhz / 915 Mhz) Radio
 
-<img width="500" src="https://github.com/skiphansen/dmitrygr-einkTags/blob/master/assets/two_cats.png">
-
 ## Status
 
 This tag is not supported by OpenEPaper link yet, but a port is in progress, 
@@ -17,6 +15,9 @@ If you are interested in playing with the Chroma 74 in the mean time an updated 
 Dmitry Grinberg's original Chroma74 code and AP firmware can be found [here](https://github.com/skiphansen/dmitrygr-einkTags).
 
 ## OEPL port status
+
+![screen_demo](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/b0ed02ab-2229-4428-b108-98d14a9ca373)
+
 - [x] Dmitry's original code up and running
 - [x] zbs243_Tag_FW recompiled for CC1110 processor (it **didn't fit** by a **LOT!**)
 - [x] Comment out unneeded and optional code (still didn't fit)
@@ -30,12 +31,20 @@ Dmitry Grinberg's original Chroma74 code and AP firmware can be found [here](htt
 - [x] Add support for channel selection to AP
 - [x] Add detection of CC1101 presence to AP
 - [x] Add sleep support
-- [x] Get AP search working
+- [x] AP search working
 - [x] Modify image download routine for 1089 BLOCK_DATA_SIZE w/o changing OEPL protocol
-- [x] Get image download to flash from AP working
-- [x] Get Display image from flash working
-- [ ] Get some "UI" elements working
-- [ ] Get OTA FW updates from AP working
+- [x] Image download to flash from AP working
+- [x] Display image from flash working
+- [x] "UI" elements epdPrintEnd() and loadRawBitmap() working
+- [ ] showSplashScreen() working 
+- [ ] showAPFound() working
+- [ ] showNoAP() working
+- [ ] showLongTermSleep() working
+- [ ] showNoEEPROM() working
+- [ ] showNoMAC() working
+- [ ] Reasonable sleep current working
+- [ ] Release beta FW
+- [ ] OTA FW updates from AP working
 - [ ] Audit and optimize sleep current
 - [ ] Send firmware PR for OEPL release (auto updates, etc)
 - [ ] Start work on next tag (Chroma 42)
