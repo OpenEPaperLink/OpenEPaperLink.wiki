@@ -5,11 +5,14 @@
 * 1Mbyte SPI flash
 * 6x CR2450 button cell
 * SubGhz (868 Mhz / 915 Mhz) Radio
+* FCC ID: VC7120-0157
 
 ## Status
 
 This tag is not supported by OpenEPaper link yet, but a port is in progress, 
 see below for status.
+
+There is only one **KNOWN** version of the Chroma74, if you have one with a different FCC ID please let us know.
 
 If you are interested in playing with the Chroma 74 in the mean time an updated version of 
 Dmitry Grinberg's original Chroma74 code and AP firmware can be found [here](https://github.com/skiphansen/dmitrygr-einkTags).
