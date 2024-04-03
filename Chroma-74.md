@@ -27,9 +27,9 @@ Dmitry Grinberg's original Chroma74 code and AP firmware can be found [here](htt
 - [x] Analyze memory map looking for areas to reduce RAM and code usage
 - [x] Changed BLOCK_DATA_SIZE from 4096 (**all the CC1110 RAM**) to 1089 (11 * 99).
 - [x] Added SubGhz support to an OEPL AP
-- [x] Get pings between Tag and AP working
+- [x] Pings between Tag and AP working
 - [x] Create JSON type tag
-- [x] Get Tag registration working with AP
+- [x] Tag registration working with AP
 - [x] Add support for 868 Mhz channels
 - [x] Add support for channel selection to AP
 - [x] Add detection of CC1101 presence to AP
@@ -38,19 +38,15 @@ Dmitry Grinberg's original Chroma74 code and AP firmware can be found [here](htt
 - [x] Modify image download routine for 1089 BLOCK_DATA_SIZE w/o changing OEPL protocol
 - [x] Image download to flash from AP working
 - [x] Display image from flash working
-- [x] "UI" elements epdPrintEnd() and loadRawBitmap() working
-- [ ] showSplashScreen() working 
-- [ ] showAPFound() working
-- [ ] showNoAP() working
-- [ ] showLongTermSleep() working
-- [ ] showNoEEPROM() working
-- [ ] showNoMAC() working
+- [x] "UI" working
 - [ ] Reasonable sleep current working
 - [ ] Release beta FW
 - [ ] OTA FW updates from AP working
 - [ ] Audit and optimize sleep current
+- [ ] Reverse engineer LUT data in SPI flash
+- [ ] Modify code to use original LUT data from SPI flash (which supports temperature compensation)
 - [ ] Send firmware PR for OEPL release (auto updates, etc)
-- [ ] Start work on next tag (Chroma 42)
+- [ ] Start porting next tag (Chroma 42)
 
 ## History
 
