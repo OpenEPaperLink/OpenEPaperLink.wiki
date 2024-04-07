@@ -11,6 +11,8 @@
 
 See [Flashing CC1110 Based Chroma tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags#flashing-cc1110-based-chroma-tags) for information on how to flash custom firmware onto the Chroma74.
 
+Refer to ATC1441's [PCB picture](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags/main/CHROMA74%207.5%20CC1110/Stock_pcb.jpg) for test point locations.
+
 ## Status
 
 This tag is not supported by OpenEPaper link yet, but a port is in progress, 
