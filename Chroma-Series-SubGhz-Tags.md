@@ -14,7 +14,7 @@ or model number.
 | Chroma 37 | 3.2 x 1.85  in | 416 x 240 |? | N | N |
 | Chroma 42 | 3.3 x 2.50  in | 400 x 300 | 1024K | N | Y |
 | Chroma 60 | 4.7 x 3.50  in | 600 x 448 |? | N | maybe |
-| [Chroma 74](Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | N | Y |
+| [Chroma 74](Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | Beta available | Y |
 | Chroma 74H+ | 6.4 x 3.90  in | 800 x 480 | 1024K | N | maybe |
 | Chroma 125 | 10.0 x 7.50  in | 1304 x 984 | | N | N |
 
@@ -28,3 +28,67 @@ All of the older Chroma tags used the same basic design based on the TI CC1110 S
 The newer Chroma tags have replaced the legacy CC1110 SOC with
 a newer ARM Cortex M3 based CC1310F64 SOC.  So far the newer version of the
 Chromas are rare.
+
+## Flashing CC1110 Based Chroma Tags
+
+Unlike other TAGs the test points needed to flash custom firmware are not 
+accessible without opening the case.  
+
+The test points needed for flashing are labeled by the silk screen and 
+should be easy to locate.
+
+The case is fairly easy to open and if it is opened carefully is 
+unlikely to be damaged.  
+
+Currently (April 2023) the Chroma firmware does **NOT** support OTA so it
+would be wise to route the programming wires out of the case so that they can
+be easily accessed again when needed.
+
+After programming the case can be snap back together easily.
+
+Currently OEPL APs and flashers do not support the CC1110 SOC so some kind
+of "programmer" will be needed.
+
+## Programmers
+
+There are at least 3 ways to flash the firmware:
+
+1. The TI CC-Debugger or an inexpensive clone.
+2. ATC1440's [ESP_CC_Flasher](https://github.com/atc1441/ESP_CC_Flasher).
+3. Rpi based [flash_cc2531](https://github.com/jmichault/flash_cc2531).
+4. Rpi based [cc1110-prog](https://github.com/zephray/cc1110-prog).
+
+There are probably other options, please feel free to add them to the Wiki !
+
+All flashing methods require 4 wires: GND, DC, DD and Reset_n.  
+
+The TI programmer and some clones alway require the target's VDD to be connect
+for level translators.
+
+| Signal | Test point |
+|-|-|
+| GND     |TP8 |
+| +VBAT   |TP4 |
+| DC      |TP5 |
+| DD      |TP3 |
+| Reset_n |TP2 |
+
+## CC-Debugger
+
+If you go the CC-Debugger route you can use TI [Windows based app](https://www.ti.com/tool/FLASH-PROGRAMMER).
+
+If you run Linux [cc-tool](https://github.com/dashesy/cc-tool) works well.
+
+![cc-debugger-pinout](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/4065f3fe-93b9-4930-bbe7-04d631b34c0c)
+
+| Signal | Test point | CC debugger pin |
+|-|-|-|
+| GND     |TP8 | 1 | 
+| +VBAT   |TP4 | 2 |
+| DC      |TP5 | 3 | 
+| DD      |TP3 | 4 |
+| Reset_n |TP2 | 7 |
+
+If you like you can jumper pins 2 and 9 on the CC-Debugger to power the
+tag from the debugger to prevent having to have batteries installed while 
+programming.
