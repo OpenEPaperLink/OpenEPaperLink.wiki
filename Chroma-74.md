@@ -7,6 +7,10 @@
 * SubGhz (868 Mhz / 915 Mhz) Radio
 * FCC ID: VC7120-0157
 
+## Programming
+
+See [Flashing CC1110 Based Chroma tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags#flashing-cc1110-based-chroma-tags) for information on how to flash custom firmware onto the Chroma74.
+
 ## Status
 
 This tag is not supported by OpenEPaper link yet, but a port is in progress, 
