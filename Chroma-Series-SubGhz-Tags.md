@@ -67,11 +67,14 @@ for level translators.
 
 | Signal | Test point |
 |-|-|
-| GND     |TP8 |
-| +VBAT   |TP4 |
-| DC      |TP5 |
-| DD      |TP3 |
-| Reset_n |TP2 |
+| GND     |TP8 or TP18 |
+| +VBAT   |TP4 or TP14 |
+| DC      |TP5 or TP15|
+| DD      |TP3 or TP13|
+| Reset_n |TP2 or TP12 |
+
+Note: Test points TP10 and above are on the top/component side of the PCB
+the rest are on the other side.
 
 ## CC-Debugger
 
@@ -83,11 +86,13 @@ If you run Linux [cc-tool](https://github.com/dashesy/cc-tool) works well.
 
 | Signal | Test point | CC debugger pin |
 |-|-|-|
-| GND     |TP8 | 1 | 
-| +VBAT   |TP4 | 2 |
-| DC      |TP5 | 3 | 
-| DD      |TP3 | 4 |
-| Reset_n |TP2 | 7 |
+| GND     |TP8 or TP18 | 1 | 
+| +VBAT   |TP4 or TP14 | 2 |
+| DC      |TP5 or TP15 | 3 | 
+| DD      |TP3 or TP13 | 4 |
+| Reset_n |TP2 or TP12 | 7 |
+
+
 
 If you like you can jumper pins 2 and 9 on the CC-Debugger to power the
 tag from the debugger to prevent having to have batteries installed while 
