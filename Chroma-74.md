@@ -39,10 +39,9 @@ Dmitry Grinberg's original Chroma74 code and AP firmware can be found [here](htt
 - [x] Image download to flash from AP working
 - [x] Display image from flash working
 - [x] "UI" working
-- [ ] Reasonable sleep current working
+- [x] Reasonable sleep current working
 - [ ] Release beta FW
 - [ ] OTA FW updates from AP working
-- [ ] Audit and optimize sleep current
 - [ ] Reverse engineer LUT data in SPI flash
 - [ ] Modify code to use original LUT data from SPI flash (which supports temperature compensation)
 - [ ] Send firmware PR for OEPL release (auto updates, etc)
