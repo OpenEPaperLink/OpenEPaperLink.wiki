@@ -14,7 +14,7 @@ or model number.
 | Chroma 37 | 3.2 x 1.85  in | 416 x 240 |? | N | N |
 | Chroma 42 | 3.3 x 2.50  in | 400 x 300 | 1024K | N | Y |
 | Chroma 60 | 4.7 x 3.50  in | 600 x 448 |? | N | maybe |
-| [Chroma 74](Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | Beta available | Y |
+| [Chroma 74](Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | Beta available<br>**SOON** | Y |
 | Chroma 74H+ | 6.4 x 3.90  in | 800 x 480 | 1024K | N | maybe |
 | Chroma 125 | 10.0 x 7.50  in | 1304 x 984 | | N | N |
 
