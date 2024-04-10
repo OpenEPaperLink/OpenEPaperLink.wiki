@@ -2,7 +2,7 @@
 * TI CC1110 - 26Mhz 8051 32kB Flash / 4kB RAM
 * 6.4 x 3.5 in ePaper display (BWR or BWY) 640x384px
 * UC8159 like EPD controller supports 3 bits per pixel
-* 1Mbyte SPI flash
+* 1 Mbyte SPI flash, 10 image slots
 * 6x CR2450 button cell
 * SubGhz (868 Mhz / 915 Mhz) Radio
 * FCC ID: VC7120-0157
@@ -46,8 +46,8 @@ Dmitry Grinberg's original Chroma74 code and AP firmware can be found [here](htt
 - [x] Display image from flash working
 - [x] "UI" working
 - [x] Reasonable sleep current working
-- [ ] Release beta FW
 - [ ] OTA FW updates from AP working
+- [ ] Release beta FW
 - [ ] Reverse engineer LUT data in SPI flash
 - [ ] Modify code to use original LUT data from SPI flash (which supports temperature compensation)
 - [ ] Send firmware PR for OEPL release (auto updates, etc)
