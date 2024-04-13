@@ -70,6 +70,10 @@ the Chroma 74 and Chroma 74 H+ are identical.
 | CPU running<br>SubGhz Tx| 36.8 milliamps | | Full power|
 | Display update | 15.3 milliamps | 94.4 milliamps | Probably depends on the image being drawn |
 
+This [PPK2](https://www.nordicsemi.com/Products/Development-hardware/Power-Profiler-Kit-2) screen shot captures
+the Chroma74 waking up, downloading an image update and displaying it on the screen.
+
+![dl_current](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/716aff33-419a-431b-88bf-8ef2aa91be5f)
 
 ## Misc Chroma74 links of interest
 
