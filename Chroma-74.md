@@ -14,7 +14,7 @@
 A beta version of OpenEPaper firmware is available. See https://github.com/skiphansen/OpenEPaperLink/releases
 for the latest version.
 
-**NB: The beta are for developers and advanced users at this point.<br>If you don't feel comfortable recovering from a bricked AP and/or tag please wait a while for others to do some testing!**
+**NB: The beta is for developers and advanced users at this point.<br>If you don't feel comfortable recovering from a bricked AP and/or tag please wait a while for others to do some testing!**
 
 
 ## Programming
