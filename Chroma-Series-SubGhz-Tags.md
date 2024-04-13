@@ -14,7 +14,7 @@ or model number.
 | Chroma 37 | 3.2 x 1.85  in | 416 x 240 |? | N | N |
 | Chroma 42 | 3.3 x 2.50  in | 400 x 300 | 1024K | N | Y |
 | Chroma 60 | 4.7 x 3.50  in | 600 x 448 |? | N | maybe |
-| [Chroma 74](Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | Beta available<br>**SOON** | Y |
+| [Chroma 74](Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | **Beta available** | |
 | Chroma 74H+ | 6.4 x 3.90  in | 800 x 480 | 1024K | N | maybe |
 | Chroma 125 | 10.0 x 7.50  in | 1304 x 984 | | N | N |
 
@@ -40,8 +40,8 @@ should be easy to locate.
 The case is fairly easy to open and if it is opened carefully is 
 unlikely to be damaged.  
 
-Currently (April 2023) the Chroma firmware does **NOT** support OTA so it
-would be wise to route the programming wires out of the case so that they can
+Early versions of firmware **may not support OTA** or it may be **unreliable** so
+would be **wise** to route the programming wires out of the case so that they can
 be easily accessed again when needed.
 
 After programming the case can be snap back together easily.
@@ -93,7 +93,26 @@ If you run Linux [cc-tool](https://github.com/dashesy/cc-tool) works well.
 | Reset_n |TP2 or TP12 | 7 |
 
 
-
 If you like you can jumper pins 2 and 9 on the CC-Debugger to power the
 tag from the debugger to prevent having to have batteries installed while 
 programming.
+
+## Debug Serial port Connections
+
+Connecting a serial port to the Chroma is very handy for development 
+but it is not needed if you just want to flash custom firmware.
+
+The serial port's baudrate is 115200, 8 data bits and no parity.
+ 
+A serial interface compatible with 3v logic levels is required, a 5V
+cable **MAY** cause problems, RS232 levels **WILL** probably **destroy** the tag.
+
+An a FTDI [TTL-232R-3V3](https://www.digikey.com/product-detail/en/ftdi-future-technology-devices-international-ltd/TTL-232R-3V3/768-1015-ND/1836393) is
+one example, while somewhat expensive it works flawlessly on many operating
+systems and supports a wide range of baudrates.
+
+|Test point | Signal | FTDI |
+|-|-|-|
+|J3  | GND | Black |
+|TP7 | Serial out Chroma -> PC | Yellow |
+|TP9 | Serial in PC -> Chroma<br>**Optional** | Orange |
