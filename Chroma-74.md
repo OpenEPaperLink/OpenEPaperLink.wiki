@@ -60,6 +60,18 @@ This tag is no longer in production, it was replaced by the Chroma 74 H+ which
 has a higher resolution screen and a more modern SOC.  From outward appearances 
 the Chroma 74 and Chroma 74 H+ are identical.
 
+## Battery Current
+
+| Mode | Average | Peak | Notes |
+| - | - | - | - |
+| Deep sleep | .74 microamps | | |
+| Sleeping | 1.2 microamps | | |
+| Only CPU running | 4.2 milliamps | | |
+| CPU running<br>SubGhz rx| 28.0 milliamps | | |
+| CPU running<br>SubGhz Tx| 36.8 milliamps | | Full power|
+| Display update | 15.3 milliamps | 94.4 milliamps | Probably depends on the image being drawn |
+
+
 ## Misc Chroma74 links of interest
 
 * [Dmitry's original project](https://dmitry.gr/?r=05.Projects&proj=29.%20eInk%20Price%20Tags)
@@ -68,4 +80,5 @@ the Chroma 74 and Chroma 74 H+ are identical.
 * [atc1441's PCB picture](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags/main/CHROMA74%207.5%20CC1110/Stock_pcb.jpg)
 * [Weather Station Project](https://hackaday.io/project/175947-74-e-ink-shelf-label-used-as-a-weather-station)
 * [Skip's update version of Dmitry's code](https://github.com/skiphansen/dmitrygr-einkTags)
+
 
