@@ -7,51 +7,37 @@
 * SubGhz (868 Mhz / 915 Mhz) Radio
 * FCC ID: VC7120-0157
 
+![screen_demo](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/b0ed02ab-2229-4428-b108-98d14a9ca373)
+
+
+## Status
+
+A beta version of OpenEPaper firmware is available. See https://github.com/skiphansen/OpenEPaperLink/releases
+for the latest version.
+
+**NB: The beta are for developers and advanced users at this point.<br>If you don't feel comfortable recovering from a bricked AP and/or tag please wait a while for others to do some testing!**
+
+
 ## Programming
 
 See [Flashing CC1110 Based Chroma tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags#flashing-cc1110-based-chroma-tags) for information on how to flash custom firmware onto the Chroma74.
 
 Refer to ATC1441's [PCB picture](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags/main/CHROMA74%207.5%20CC1110/Stock_pcb.jpg) for test point locations.
 
-## Status
 
-This tag is not supported by OpenEPaper link yet, but a port is in progress, 
-see below for status.
+## Compatibility 
 
-There is only one **KNOWN** version of the Chroma74, if you have one with a different FCC ID please let us know.
+There is only one **KNOWN** version of the Chroma74, if you have one with a PCB labeled as
+something other than "EDK293 Issue 2" please let us know.
 
-If you are interested in playing with the Chroma 74 in the mean time an updated version of 
-Dmitry Grinberg's original Chroma74 code and AP firmware can be found [here](https://github.com/skiphansen/dmitrygr-einkTags).
 
-## OEPL port status
+## To Do List
 
-![screen_demo](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/b0ed02ab-2229-4428-b108-98d14a9ca373)
-
-- [x] Dmitry's original code up and running
-- [x] zbs243_Tag_FW recompiled for CC1110 processor (it **didn't fit** by a **LOT!**)
-- [x] Comment out unneeded and optional code (still didn't fit)
-- [x] Analyze memory map looking for areas to reduce RAM and code usage
-- [x] Changed BLOCK_DATA_SIZE from 4096 (**all the CC1110 RAM**) to 1089 (11 * 99).
-- [x] Added SubGhz support to an OEPL AP
-- [x] Pings between Tag and AP working
-- [x] Create JSON type tag
-- [x] Tag registration working with AP
-- [x] Add support for 868 Mhz channels
-- [x] Add support for channel selection to AP
-- [x] Add detection of CC1101 presence to AP
-- [x] Add sleep support
-- [x] AP search working
-- [x] Modify image download routine for 1089 BLOCK_DATA_SIZE w/o changing OEPL protocol
-- [x] Image download to flash from AP working
-- [x] Display image from flash working
-- [x] "UI" working
-- [x] Reasonable sleep current working
-- [ ] OTA FW updates from AP working
-- [ ] Release beta FW
-- [ ] Reverse engineer LUT data in SPI flash
-- [ ] Modify code to use original LUT data from SPI flash (which supports temperature compensation)
-- [ ] Send firmware PR for OEPL release (auto updates, etc)
-- [ ] Start porting next tag (Chroma 42)
+- Add slide show support
+- Reverse engineer LUT data in SPI flash
+- Modify code to use original LUT data from SPI flash (which supports temperature compensation)
+- Send firmware PR for OEPL release (auto updates, etc)
+- Start porting next tag (Chroma 42)
 
 ## History
 
@@ -80,3 +66,4 @@ the Chroma 74 and Chroma 74 H+ are identical.
 * [TechIsCool's PCB pictures](https://github.com/TechIsCool/Chroma74/tree/master/pictures)
 * [atc1441's PCB picture](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags/main/CHROMA74%207.5%20CC1110/Stock_pcb.jpg)
 * [Weather Station Project](https://hackaday.io/project/175947-74-e-ink-shelf-label-used-as-a-weather-station)
+
