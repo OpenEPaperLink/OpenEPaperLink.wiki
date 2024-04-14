@@ -23,10 +23,13 @@ Please add additional information where possible!
 - [[2.2″ EL022H3WRA|2.2″ EL022H3WRA]]
 - [[2.9″-EL029H3WRA|2.9″-EL029H3WRA]]
 
+### CC1110 and CC1310 based SubGhz
+- [[7.4″ Chroma 74|Chroma-74]]
+- [[2.9″-EL029D2WRA-SubGHz]]
+
 ### Other
 - [[2.9″ EL029GSWRN|2.9″ EL029GSWRN]]
 - [[4.2″‐ST‐GR4200C|4.2″‐ST‐GR4200C]]
-- [[7.4″ Chroma 74|Chroma-74]]
 - [[7.5″ ST‐GR750BN|7.5″ ST‐GR750BN]]
 - [[13.3″-EL133C2WRN|13.3″-EL133C2WRN]]
 - [[7.4″ ST-GM7500N]]
