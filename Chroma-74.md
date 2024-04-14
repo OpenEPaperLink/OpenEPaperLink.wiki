@@ -32,11 +32,17 @@ something other than "EDK293 Issue 2" please let us know.
 
 ## To Do List
 
+This list is in no particular order.  
+- Modify code to use original LUT data from SPI flash (to support temperature compensation)
+- Add support for barcodes (display SN as barcode on status screens)
 - Add slide show support
-- Reverse engineer LUT data in SPI flash
-- Modify code to use original LUT data from SPI flash (which supports temperature compensation)
-- Send firmware PR for OEPL release (auto updates, etc)
-- Start porting next tag (Chroma 42)
+- Add support for CMD_DO_SCAN
+- Add support for gray scale images (black + 5 shades of gray + white + red/yellow).  This also requires AP firmware modifications.
+
+Effort is spent on items on the "To Do" list based on available flash and RAM 
+space as well as developer motivation.
+
+If something important to you is on the list please make your desires known!
 
 ## History
 
@@ -110,5 +116,4 @@ Image size:  (640 x 384 x 3 bits/pixel) / 8 bit / byte = 92160 bytes, rounded up
 * [atc1441's PCB picture](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags/main/CHROMA74%207.5%20CC1110/Stock_pcb.jpg)
 * [Weather Station Project](https://hackaday.io/project/175947-74-e-ink-shelf-label-used-as-a-weather-station)
 * [Skip's update version of Dmitry's code](https://github.com/skiphansen/dmitrygr-einkTags)
-
 
