@@ -160,3 +160,35 @@ systems and supports a wide range of baudrates.
 |TP7 | Serial out Chroma -> PC | Yellow |
 |TP9 | Serial in PC -> Chroma<br>**Optional** | Orange |
 
+## Chroma Serial Number and MAC address
+
+The Chroma's serial number (SN) is printed on the label on the back of the tag
+and in barcode format on the label and the from of the display.
+
+The SN has 11 characters consisting of 2 letters, 8 digits and one letter.
+For example "JM10339094B".
+
+The first two letters of the SN appear to indicate the model of the display,
+at least no counter examples have been observed.
+
+| First 2 Letters | Model |
+| - | - |
+| JA | Chroma 29 |
+| JC | Chroma 42 |
+| JD | Chroma 60 |
+| JG | Chroma 21 |
+| JM | Chroma 74 |
+| MS | Chroma 74H+ |
+| KA | Aura 29 |
+
+The next 8 digits are an unique per tag identifer.
+
+The last character seems to indicate the version of the RF protocol spoken
+by the display.
+
+The SN is programmed into the SPI flash during manufacture with the possible
+exception of the last character.
+
+Since the OEPL uses the 8 byte extended address specified by [IEEE 802.15.4](https://github.com/fanqh/document/blob/master/802.15.4-2006.pdf) 
+and the unique identifer is only 4 bytes the most significate 4 bytes of the
+extended address are fixed (0x44 0x67 0x4b 0x7a).
