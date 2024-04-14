@@ -75,6 +75,33 @@ the Chroma74 waking up, downloading an image update and displaying it on the scr
 
 ![dl_current](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/716aff33-419a-431b-88bf-8ef2aa91be5f)
 
+## SPI Flash Memory Map
+
+EEPROM size: 0x10.0000 / 1024k / 1 Megabyte.
+
+Image size:  (640 x 384 x 3 bits/pixel) / 8 bit / byte = 92160 bytes, rounded up to erase boundary = 94,208 / 0x1.7000.
+
+ 
+| Start Adr | End Adr  | Size | Usage |
+|     -     |    -     |   -  |   -   |
+| 0x0.0000  | 0x0.1fff |   8k | Factory NVRAM
+| 0x0.2000  | 0x0.5fff |  16k | Factory LUT ???
+| 0x0.6000  | 0x0.dfff |  36k | unused ???
+| 0x0.e000  | 0x0.ffff |   4k | OEPL Settings
+| 0x1.0000  | 0x1.8fff |  36k | OTA FW update
+| 0x1.9000  | 0x4.6fff |  92k | Image slot 0
+| 0x4.7000  | 0x5.dfff |  92k | Image slot 1
+| 0x5.e000  | 0x7.4fff |  92k | Image slot 2
+| 0x7.5000  | 0x8.bfff |  92k | Image slot 3
+| 0x8.c000  | 0xa.2fff |  92k | Image slot 4
+| 0xa.3000  | 0xb.bfff |  92k | Image slot 5
+| 0xb.a000  | 0xe.7fff |  92k | Image slot 6
+| 0xe.8000  | 0xd.0fff |  92k | Image slot 7
+| 0xd.1000  | 0xe.7fff |  92k | Image slot 8
+| 0xe.8000  | 0xf.efff |  92k | Image slot 9
+| 0xf.f000  | 0xf.ffff |   4k | unused
+
+
 ## Misc Chroma74 links of interest
 
 * [Dmitry's original project](https://dmitry.gr/?r=05.Projects&proj=29.%20eInk%20Price%20Tags)
