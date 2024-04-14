@@ -24,7 +24,7 @@
 
 ### Does OpenEpaperLink operate over ZigBee? / Can I use my existing ZigBee stick as an Access Point?
 
-* OpenEpaperLink employs IEEE 802.15.4 packets for transport, much like Zigbee. However, OpenEpaperLink is an entirely distinct protocol. The protocol itself is intentionally basic due to the inherent limitations of the tags. These tags possess minimal CPU power, necessitating a conservative use of the radio to extend battery life. In contrast, Zigbee is a considerably more complex protocol, rendering it unsuitable for the capabilities of these tags.
+* OpenEpaperLink employs [IEEE 802.15.4](https://github.com/fanqh/document/blob/master/802.15.4-2006.pdf) packets for transport, much like Zigbee. However, OpenEpaperLink is an entirely distinct protocol. The protocol itself is intentionally basic due to the inherent limitations of the tags. These tags possess minimal CPU power, necessitating a conservative use of the radio to extend battery life. In contrast, Zigbee is a considerably more complex protocol, rendering it unsuitable for the capabilities of these tags.
 
 In theory, it's possible to reflash a ZigBee coordinator with firmware that enables its use in conjunction with a Python script, which would replace the ESP component of the conventional Access Point. However, you will lose the Zigbee functionality of the coordinator.
 
