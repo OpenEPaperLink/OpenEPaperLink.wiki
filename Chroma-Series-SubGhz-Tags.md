@@ -92,6 +92,14 @@ If you run Linux [cc-tool](https://github.com/dashesy/cc-tool) works well.
 | DD      |TP3 or TP13 | 4 |
 | Reset_n |TP2 or TP12 | 7 |
 
+**NB:** The LED on the CC-Debugger should be **green** if it detects the CC1110. 
+
+The CC-debugger only looks for the chip when
+first connected to USB or when the reset switch is clicked.  If the LED is red try clicking the reset button, if that doesn't
+turn the LED green then check your wiring.
+
+
+
 
 If you like you can jumper pins 2 and 9 on the CC-Debugger to power the
 tag from the debugger to prevent having to have batteries installed while 
