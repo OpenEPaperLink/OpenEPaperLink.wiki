@@ -166,7 +166,7 @@ systems and supports a wide range of baudrates.
 |-|-|-|
 |J3  | GND | Black |
 |TP7 | Serial out Chroma -> PC | Yellow |
-|TP9 | Serial in PC -> Chroma<br>**Optional** | Orange |
+|TP9 | Serial out PC -> Chroma<br>**Optional** | Orange |
 
 ## Chroma Serial Number and MAC address
 
