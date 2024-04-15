@@ -183,7 +183,8 @@ The first two letters of the SN appear to indicate the model of the display.
 | JC | Chroma 42 |
 | JD | Chroma 60 |
 | JG | Chroma 21 |
-| JM or JL | Chroma 74 |
+| JL | BWR Chroma 74 |
+| JM | BWY Chroma 74 |
 | MS | Chroma 74H+ |
 | KA | Aura 29 |
 
