@@ -62,9 +62,6 @@ There are probably other options, please feel free to add them to the Wiki !
 
 All flashing methods require 4 wires: GND, DC, DD and Reset_n.  
 
-The TI programmer and some clones alway require the target's VDD to be connect
-for level translators.
-
 | Signal | Test point |
 |-|-|
 | GND     |TP8 or TP18 |
@@ -91,6 +88,8 @@ If you run Linux [cc-tool](https://github.com/dashesy/cc-tool) works well.
 | DC      |TP5 or TP15 | 3 | 
 | DD      |TP3 or TP13 | 4 |
 | Reset_n |TP2 or TP12 | 7 |
+
+The TI programmer requires the target's +VBAT to be connected for level translators.
 
 **NB:** The LED on the CC-Debugger should be **green** if it detects the CC1110. 
 
@@ -176,8 +175,7 @@ and in barcode format on the label and the from of the display.
 The SN has 11 characters consisting of 2 letters, 8 digits and one letter.
 For example "JM10339094B".
 
-The first two letters of the SN appear to indicate the model of the display,
-at least no counter examples have been observed.
+The first two letters of the SN appear to indicate the model of the display.
 
 | First 2 Letters | Model |
 | - | - |
@@ -185,11 +183,11 @@ at least no counter examples have been observed.
 | JC | Chroma 42 |
 | JD | Chroma 60 |
 | JG | Chroma 21 |
-| JM | Chroma 74 |
+| JM or JL | Chroma 74 |
 | MS | Chroma 74H+ |
 | KA | Aura 29 |
 
-The next 8 digits are an unique per tag identifer.
+The next 8 digits are an unique per tag identifier.
 
 The last character seems to indicate the version of the RF protocol spoken
 by the display.
