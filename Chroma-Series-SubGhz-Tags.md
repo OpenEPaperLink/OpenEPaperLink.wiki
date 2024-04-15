@@ -165,8 +165,8 @@ systems and supports a wide range of baudrates.
 |Test point | Signal | FTDI |
 |-|-|-|
 |J3  | GND | Black |
-|TP7 | Serial out Chroma -> PC | Yellow |
-|TP9 | Serial out PC -> Chroma<br>**Optional** | Orange |
+|TP7 or TP17 | Serial out Chroma -> PC | Yellow |
+|TP9 or TP19 | Serial out PC -> Chroma<br>**Optional** | Orange |
 
 ## Chroma Serial Number and MAC address
 
