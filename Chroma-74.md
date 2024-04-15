@@ -40,6 +40,7 @@ This list is in no particular order.
 - Add support for gray scale images (black + 5 shades of gray + white + red/yellow).  This also requires AP firmware modifications.
 - Button support (3 GPIOs are available on test points)
 - Watchdog support
+- Fixed channel support
 
 Effort is spent on items on the "To Do" list based on available flash and RAM 
 space as well as developer motivation.
