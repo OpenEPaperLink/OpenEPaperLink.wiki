@@ -2,8 +2,8 @@
 
 All of the Chroma series of tags support three colors, either black, white, and red (BWR) or black, white, and yellow (BWY).
 
-There is no known way to determine if a display is BWR or BWY from the serial
-or model number.
+It is suspected that the first two letters of the SN indicate if the display
+is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#chroma-serial-number-and-mac-address).
 
 | Model | Screen size | Resolution | EEPROM<br>size | Supported | Support Planned |
 | -| -| - | :-: | :-: | :-: |
@@ -200,3 +200,4 @@ exception of the last character.
 Since the OEPL uses the 8 byte extended address specified by [IEEE 802.15.4](https://github.com/fanqh/document/blob/master/802.15.4-2006.pdf) 
 and the unique identifer is only 4 bytes the most significate 4 bytes of the
 extended address are fixed (0x44 0x67 0x4b 0x7a).
+
