@@ -1,7 +1,7 @@
 Here is the procedure for installing the SubGhz Beta
 
 1. Update the V3 or V4 AP to the latest release.
-2. Change the update Repo to "skiphansen/OpenEPpaerLink"
+2. Change the update Repo to "skiphansen/OpenEPaperLink"
 3. Update the ESP-S2.
 4. Download the beta version OpenEPaperLink_esp32_C6.bin from https://github.com/skiphansen/OpenEPaperLink/releases 
 and save it to the root of the AP.
