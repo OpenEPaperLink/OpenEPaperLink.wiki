@@ -179,14 +179,15 @@ The first two letters of the SN appear to indicate the model of the display.
 
 | First 2 Letters | Model |
 | - | - |
-| JA | Chroma 29 |
+| JA | BWR Chroma 29 |
+| JF | BWY Chroma 29 ? |
 | JC | Chroma 42 |
-| JD | Chroma 60 |
+| JD | BWR Chroma 60 |
 | JG | Chroma 21 |
 | JL | BWR Chroma 74 |
 | JM | BWY Chroma 74 |
 | MS | Chroma 74H+ |
-| KA | Aura 29 |
+| KA | BW Aura 29 |
 
 The next 8 digits are an unique per tag identifier.
 
