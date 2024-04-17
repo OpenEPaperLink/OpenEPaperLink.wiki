@@ -181,6 +181,7 @@ The first two letters of the SN appear to indicate the model of the display.
 | - | - |
 | JA | BWR Chroma 29 |
 | JF | BWY Chroma 29 ? |
+| ME | Newer Chroma 29 with CC1310 SOC |
 | JC | Chroma 42 |
 | JD | BWR Chroma 60 |
 | JG | Chroma 21 |
