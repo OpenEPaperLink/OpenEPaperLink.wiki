@@ -33,7 +33,6 @@ something other than "EDK293 Issue 2" please let us know.
 
 This list is in no particular order.  
 - Modify code to use original LUT data from SPI flash (to support temperature compensation)
-- Add support for barcodes (display SN as barcode on status screens)
 - Add slide show support
 - Add support for CMD_DO_SCAN
 - Add support for gray scale images (black + 5 shades of gray + white + red/yellow).  This also requires AP firmware modifications.
