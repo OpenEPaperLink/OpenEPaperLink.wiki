@@ -177,18 +177,19 @@ For example "JM10339094B".
 
 The first two letters of the SN appear to indicate the model of the display.
 
-| First 2 Letters | Model |
-| - | - |
+| First 2 Letters | Model | Notes |
+| - | - | - |
 | JA | BWR Chroma 29 |
 | JF | BWY Chroma 29 ? |
-| ME | Newer Chroma 29 with CC1310 SOC |
-| JC | Chroma 42 |
+| JN | BWR Chroma 37 |
+| JC | BWR Chroma 42 |
 | JD | BWR Chroma 60 |
 | JG | Chroma 21 |
 | JL | BWR Chroma 74 |
 | JM | BWY Chroma 74 |
-| MS | Chroma 74H+ |
 | KA | BW Aura 29 |
+| ME | Chroma 29 | CC1310 SOC |
+| MS | Chroma 74H+ | CC1310 SOC |
 
 The next 8 digits are an unique per tag identifier.
 
