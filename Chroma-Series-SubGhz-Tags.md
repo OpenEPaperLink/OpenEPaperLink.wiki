@@ -97,9 +97,6 @@ The CC-debugger only looks for the chip when
 first connected to USB or when the reset switch is clicked.  If the LED is red try clicking the reset button, if that doesn't
 turn the LED green then check your wiring.
 
-
-
-
 If you like you can jumper pins 2 and 9 on the CC-Debugger to power the
 tag from the debugger to prevent having to have batteries installed while 
 programming.
@@ -146,6 +143,21 @@ Save the new settings, SubGhz communications are now active and SubGhz tags
 should be able to connect.
 
 ![subgig_saved](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/89bf005e-9fa1-4b25-944c-9408cf2d67c1)
+
+## SubGhz AP Scanning
+
+During initial configuration Chroma tags search for APs on all supported
+channels in both the 868 MHz band and the 915 Mhz band.  Once an AP is
+detected the AP's channel and band are saved with the tags settings.
+
+On subsequential resets the last channel is checked for an AP and a scan is
+only performed if the AP is not detected.  Scans are then restricted to 
+channels in the configured band.
+
+This behavior minimizes power consumption and out of band operation.
+
+The tag's settings must be cleared to change bands after the tag
+is configured.
 
 ## Debug Serial port Connections
 
@@ -200,6 +212,7 @@ The SN is programmed into the SPI flash during manufacture with the possible
 exception of the last character.
 
 Since the OEPL uses the 8 byte extended address specified by [IEEE 802.15.4](https://github.com/fanqh/document/blob/master/802.15.4-2006.pdf) 
-and the unique identifer is only 4 bytes the most significate 4 bytes of the
+and the unique identifier is only 4 bytes the most significate 4 bytes of the
 extended address are fixed (0x44 0x67 0x4b 0x7a).
+
 
