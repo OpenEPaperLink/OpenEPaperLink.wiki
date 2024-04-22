@@ -34,11 +34,9 @@ something other than "EDK293 Issue 2" please let us know.
 This list is in no particular order.  
 - Modify code to use original LUT data from SPI flash (to support temperature compensation)
 - Add slide show support
-- Add support for CMD_DO_SCAN
 - Add support for gray scale images (black + 5 shades of gray + white + red/yellow).  This also requires AP firmware modifications.
-- Button support (3 GPIOs are available on test points)
-- Watchdog support
-- Fixed channel support
+- Add button support (3 GPIOs are available on test points)
+- Add custom LUT table support
 
 Effort is spent on items on the "To Do" list based on available flash and RAM 
 space as well as developer motivation.
