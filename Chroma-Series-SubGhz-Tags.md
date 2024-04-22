@@ -192,11 +192,12 @@ The first two letters of the SN appear to indicate the model of the display.
 | First 2 Letters | Model | Notes |
 | - | - | - |
 | JA | BWR Chroma 29 |
-| JF | BWY Chroma 29 ? |
+| JF | BWY? Chroma 29 |
 | JN | BWR Chroma 37 |
 | JC | BWR Chroma 42 |
 | JD | BWR Chroma 60 |
 | JG | Chroma 21 |
+| JH | BWY? Chroma 42 |
 | JL | BWR Chroma 74 |
 | JM | BWY Chroma 74 |
 | KA | BW Aura 29 |
