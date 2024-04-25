@@ -213,7 +213,7 @@ The SN is programmed into the SPI flash during manufacture with the possible
 exception of the last character.
 
 Since the OEPL uses the 8 byte extended address specified by [IEEE 802.15.4](https://github.com/fanqh/document/blob/master/802.15.4-2006.pdf) 
-and the unique identifier is only 4 bytes the most significate 4 bytes of the
-extended address are fixed (0x44 0x67 0x4b 0x7a).
+and the serial number is only 6 bytes the most significant 2 bytes of the
+extended address are fixed (0x44 0x67).
 
 
