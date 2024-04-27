@@ -179,10 +179,10 @@ systems and supports a wide range of baudrates.
 |TP7 or TP17 | Serial out Chroma -> PC | Yellow |
 |TP9 or TP19 | Serial out PC -> Chroma<br>**Optional** | Orange |
 
-## Chroma Serial Number and MAC address
+## Displaydata TAG Serial Numbers and MAC address
 
-The Chroma's serial number (SN) is printed on the label on the back of the tag
-and in barcode format on the label and the from of the display.
+The tag's serial number (SN) is printed on the label on the back of the tag
+and in barcode format on the label and the front or side of the display.
 
 The SN has 11 characters consisting of 2 letters, 8 digits and one letter.
 For example "JM10339094B".
@@ -191,6 +191,7 @@ The first two letters of the SN appear to indicate the model of the display.
 
 | First 2 Letters | Model | Notes |
 | - | - | - |
+| GA | EPOP900 | Older LCD type, not an EPaper display |
 | JA | BWR Chroma 29 |
 | JF | BWY? Chroma 29 |
 | JN | BWR Chroma 37 |
