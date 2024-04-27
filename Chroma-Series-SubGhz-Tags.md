@@ -31,25 +31,37 @@ Chromas are rare.
 
 ## Flashing CC1110 Based Chroma Tags
 
-Unlike other TAGs the test points needed to flash custom firmware are not 
-accessible without opening the case.  
+Unlike other tags the test points needed to flash custom firmware are not 
+accessible on Chroma tags without opening the case.  
 
 The test points needed for flashing are labeled by the silk screen and 
 should be easy to locate.
 
-The case is fairly easy to open and if it is opened carefully is 
-unlikely to be damaged.  
+The case is fairly easy to open and if it is opened carefully it is 
+unlikely to be damaged. 
+
+The EPaper display on the other hand is fragile and can be broken if you
+are not careful. **NEVER** pry between between the display and the bezel
+to open the tag.
+
+Carefully prying the white front away from the gray back starting at a 
+corner is the easiest.
+
+Finally the display's cable is **GLUED** onto the main PCB and can separate with rough handling.
+
+Try to minimize flexing of the cable while connecting the programmer.
 
 Early versions of firmware **may not support OTA** or it may be **unreliable** so
 would be **wise** to route the programming wires out of the case so that they can
 be easily accessed again when needed.
 
-After programming the case can be snap back together easily.
+After programming the case can be easily snaped back together.
+
+
+## Programmers
 
 Currently OEPL APs and flashers do not support the CC1110 SOC so some kind
 of "programmer" will be needed.
-
-## Programmers
 
 There are at least 3 ways to flash the firmware:
 
