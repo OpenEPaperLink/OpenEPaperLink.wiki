@@ -215,6 +215,7 @@ The first two letters of the SN appear to indicate the model of the display.
 | JM | BWY Chroma 74 |
 | KA | BW Aura 29 |
 | ME | Chroma 29 | CC1310 SOC |
+| MJ | Chroma 21 | CC1310 SOC |
 | MS | Chroma 74H+ | CC1310 SOC |
 
 The next 8 digits are an unique per tag identifier.
