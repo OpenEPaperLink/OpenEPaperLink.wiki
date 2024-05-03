@@ -1,3 +1,8 @@
+## v0028 - Slideshow bugfix ##
+Since this fix isn't really important for most users, this version isn't added to auto-update.
+- Fixed a bug where a the settings wouldn't be kept properly after entering slideshow mode
+- Fixes serial version reporting during boot
+
 ## v0027 - Cmd/redraw ##
 - Fixes a bug that would cause inadvertent redraw even though the image remains the same
 - Adds Command 33 to sample battery voltage
