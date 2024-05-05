@@ -26,7 +26,7 @@ This downloads the firmware.jason, bootloader.bin and partition-table.bin files 
 
 ![update_c6](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/0735d75a-8e84-4f48-ae1d-c5fe1a1efeac)
 
-## Change the update Repo to "skiphansen/OpenEPpaerLink" and update the ESP-S2.
+## Change the update Repo to "skiphansen/OpenEPaperLink" and update the ESP-S2.
 
 ![change_repo](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/58dfa3c7-de5b-4eb2-b790-26b3df2528d0)
 
