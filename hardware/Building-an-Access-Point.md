@@ -9,19 +9,19 @@ If you want to ONLY use BLE based displays, you can use a single ESP32S3-N16R8 (
 
 The following build environments are available. If you build one of these AP's, you can easily upload the firmware to your MCU via https://install.openepaperlink.de, and update new firmware releases over the air via the webinterface of the AP, without having to install Platform.io and Visual Studio Code. Also, you will find binaries of the firmware in the [releases](https://github.com/jjwbruijn/OpenEPaperLink/releases).
 
-| name                   | Simple AP     | Mini AP v2        | Nano AP       | Yellow AP     | Mini AP v3 /<br>Mini AP v4  | AP and flasher |
+| name                   | BLE only AP     | Mini AP v2        | Nano AP       | Yellow AP     | Mini AP v3 /<br>Mini AP v4  | AP and flasher |
 | ---------------------- | ------------- | ----------------- | ------------- | ------------- | ----------- | -------------- |
-| **based on**               | esp32         | esp32-s2          | esp32-s2      | esp32-s3      | esp32-s3      | esp32-s3       |
-| **radio**                  | Segmented / 1.54” / 2.9” | Segmented tag     | 1.54” tag     | esp32-c6      | esp32-c6      | 1.54” tag      |
-| **psram**                  | no            | 2MB               | 2MB           | 8MB           | 8MB           | 8MB            |
-| **flash size**             | 4 MB          | 4MB               | 4MB           | 16MB          | 16MB          | 16MB           |
+| **based on**               | esp32-s3          | esp32-s2          | esp32-s2      | esp32-s3      | esp32-s3      | esp32-s3       |
+| **radio**                  | built in |     Segmented tag     | 1.54” tag     | esp32-c6      | esp32-c6      | 1.54” tag      |
+| **psram**                  | 8MB           | 2MB               | 2MB           | 8MB           | 8MB           | 8MB            |
+| **flash size**             | 16MB          | 4MB               | 4MB           | 16MB          | 16MB          | 16MB           |
 | **extras**                 | no display    | segmented display | 1.54” display | TFT display   | TFT display   | 1.54” display  |
-| **Maximum amount of tags** | About 30      | About 30          | About 30      | a few hundred | a few hundred | a few hundred  |
-| **maximum tag size**       | 2.9”          | any size          | any size      | any size      | any size      | any size       |
-| **BLE display support**    | no            | no                | no            | yes           | yes           | yes            |
-| **design by**              | nic           | jelmer            | atc1441       | atc1441       | nic           | jelmer         |
-| **link/pcb/case design**             |             | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/OpenEPaperLink%20Mini%20AP)    | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/2.9-1.54%20NanoAP%20by%20ATC1441)          | [more info](https://www.github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/Yellow%20AP%20by%20ATC1441)          | [more info](https://github.com/nlimper/Mini-AP-v3) | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/OpenEPaperLink%20AP%20and%20Flasher)           |
-| **note**              | Because of lack of psram, not recommended, will also be fully deprecated this year | Not recommended because of the low amount of flash and ram | Not recommended because of the low amount of flash and ram |             | [available ready made or as DIY kit on Tindie](https://www.tindie.com/stores/electronics-by-nic/) | Includes interface to flash tags    |
+| **Maximum amount of tags** | a few hundred | About 30          | About 30      | a few hundred | a few hundred | a few hundred  |
+| **maximum tag size**       | all BLE sizes  | any size          | any size      | any size      | any size      | any size       |
+| **BLE display support**    | yes, only     | no                | no            | yes           | yes           | yes            |
+| **design by**              |               | jelmer            | atc1441       | atc1441       | nic           | jelmer         |
+| **link/pcb/case design**             |  [more info](https://github.com/jjwbruijn/OpenEPaperLink/wiki/BLE-only-AP)       | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/OpenEPaperLink%20Mini%20AP)    | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/2.9-1.54%20NanoAP%20by%20ATC1441)          | [more info](https://www.github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/Yellow%20AP%20by%20ATC1441)          | [more info](https://github.com/nlimper/Mini-AP-v3) | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/OpenEPaperLink%20AP%20and%20Flasher)           |
+| **note**              | only supports BLE based tags | Not recommended because of the low amount of flash and ram | Not recommended because of the low amount of flash and ram |             | [available ready made or as DIY kit on Tindie](https://www.tindie.com/stores/electronics-by-nic/) | Includes interface to flash tags    |
 
 ### Getting started video
 
@@ -70,7 +70,6 @@ AP.
 
 | name| **Platform IO Environment** | **based on** | **psram** | **flash size** | 
 | - | - | :-: | :-: | :-: |
-| Simple AP | Simple_AP | esp32 | no | 4 MB |
 | Mini AP v2 | OpenEPaperLink_Mini_AP | esp32-s2 | 2MB | 4 MB |
 | Nano AP | OpenEPaperLink_Nano_AP | esp32-s2 | 2MB | 4 MB |
 | Yellow AP | ESP32_S3_16_8_YELLOW_AP | esp32-s3 | 8MB | 16 MB |
