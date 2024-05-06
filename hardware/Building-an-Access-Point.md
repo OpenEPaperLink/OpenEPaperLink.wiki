@@ -1,7 +1,8 @@
 ## Access Points
 
 An OpenEpaperLink installation consists of different epaper tags, wirelessly connected to one or more Access Points. An access point is made of a esp32-family MCU, and some device that can talk IEEE 802.15.4. This can be a ZBS243-based tag, or better, an esp32-C6.
-You can build one of the different access points models yourself, or you can order a kit or even a ready made one.
+You can build one of the different access points models yourself, or you can order a kit or even a ready made one. 
+If you want to ONLY use BLE based displays, you can use a single ESP32S3-N16R8(Hanshow displays are NOT compatible with BLE only APs at the moment).
 
 ### AP Comparison table
 
@@ -16,10 +17,10 @@ The following build environments are available. If you build one of these AP's, 
 | **extras**                 | no display    | segmented display | 1.54” display | TFT display   | TFT display   | 1.54” display  |
 | **Maximum amount of tags** | About 30      | About 30          | About 30      | a few hundred | a few hundred | a few hundred  |
 | **maximum tag size**       | 2.9”          | any size          | any size      | any size      | any size      | any size       |
-|                        |               |                   |               |               |                |                |
+| **BLE display support**    | no            | no                | no            | yes           | yes           | yes            |
 | **design by**              | nic           | jelmer            | atc1441       | atc1441       | nic           | jelmer         |
 | **link/pcb/case design**             |             | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/OpenEPaperLink%20Mini%20AP)    | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/2.9-1.54%20NanoAP%20by%20ATC1441)          | [more info](https://www.github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/Yellow%20AP%20by%20ATC1441)          | [more info](https://github.com/nlimper/Mini-AP-v3) | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/OpenEPaperLink%20AP%20and%20Flasher)           |
-| **note**              | Because of lack of psram, not recommended, will also be fully deprecated this year |             |             |             | [available ready made or as DIY kit on Tindie](https://www.tindie.com/stores/electronics-by-nic/) | Includes interface to flash tags    |
+| **note**              | Because of lack of psram, not recommended, will also be fully deprecated this year | Not recommended because of the low amount of flash and ram | Not recommended because of the low amount of flash and ram |             | [available ready made or as DIY kit on Tindie](https://www.tindie.com/stores/electronics-by-nic/) | Includes interface to flash tags    |
 
 ### Getting started video
 
