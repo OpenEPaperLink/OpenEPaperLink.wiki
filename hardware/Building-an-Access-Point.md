@@ -1,8 +1,9 @@
 ## Access Points
 
 An OpenEpaperLink installation consists of different epaper tags, wirelessly connected to one or more Access Points. An access point is made of a esp32-family MCU, and some device that can talk IEEE 802.15.4. This can be a ZBS243-based tag, or better, an esp32-C6.
-You can build one of the different access points models yourself, or you can order a kit or even a ready made one. 
-If you want to ONLY use BLE based displays, you can use a single ESP32S3-N16R8(Hanshow displays are NOT compatible with BLE only APs at the moment).
+You can build one of the different access points models yourself, or you can order a kit or even a ready made one.
+
+If you want to ONLY use BLE based displays, you can use a single ESP32S3-N16R8 (Hanshow displays are NOT compatible with BLE only APs at the moment).
 
 ### AP Comparison table
 
