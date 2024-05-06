@@ -53,7 +53,7 @@ If you use the same components as an existing AP, try to use the same pinout if 
 
 ### Why do I need an ESP32-S3 *and* a ESP32-C6?
 
-You would think the ESP32-C6 can do IEEE 801.15.4 as well as WiFi, but the catch is... not at the same time! Because the AP has to receive unsolicited messages from the tags, it need to listen in IEEE 801.15.4 mode continuesly. There's no way to do WiFi communication in parallel to this.
+You would think the ESP32-C6 can do IEEE 801.15.4 as well as WiFi, but the catch is... not at the same time! Because the AP has to receive unsolicited messages from the tags, it need to listen in IEEE 801.15.4 mode continuesly. There's no way to do WiFi communication in parallel to this.(This section does not apply to the BLE only AP)
 
 ### Can I use a Raspberry Pi and a CC2530 module
 
