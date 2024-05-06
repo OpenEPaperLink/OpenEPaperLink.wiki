@@ -1,6 +1,6 @@
 # Welcome to the OpenEPaperLink wiki!
 
-This is an alternative firmware and protocol for the ZBS243-based Electronic Shelf Labels - ESL / price tags by Solum / Samsung. It can be used to setup E-Paper tags and supply them with content.
+This is an alternative firmware and protocol for the multiple Electronic Shelf Labels. It can be used to setup E-Paper tags and supply them with content.
 
 The software in this project consists of two parts: Accesspoint-firmware and Tag firmware. Additionally, there are various hardware designs for accesspoints and flasher-interfaces to program the tags, preferably using programming jigs
 
@@ -27,6 +27,13 @@ Please add additional information where possible!
 - [[2.9″-EL029D2WRA-SubGHz]]
 - [[7.4″ Chroma 74|Chroma-74]]
 - [Other Chroma Series SubGhz Tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags)
+
+### BLE based(Gicisky/Picksmart)
+
+- 2.13" TFT
+- 2.13" EPD
+- 2.9"  EPD
+- 4.2"  EPD
 
 ### Other
 - [[2.9″ EL029GSWRN|2.9″ EL029GSWRN]]
