@@ -28,7 +28,7 @@ Please add additional information where possible!
 - [[7.4″ Chroma 74|Chroma-74]]
 - [Other Chroma Series SubGhz Tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags)
 
-### BLE based(Gicisky/Picksmart)
+### BLE based (Gicisky/Picksmart)
 
 - 2.13" TFT
 - 2.13" EPD
