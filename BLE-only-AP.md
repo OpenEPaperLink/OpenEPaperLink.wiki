@@ -7,3 +7,9 @@ You can flash if at the [Install page](https://install.openepaperlink.de/) by se
 Hanshow displays are currently NOT supported by this AP at the moment, so are M3 displays. 
 
 M2 displays can never be used with this AP because they cant speak BLE. 
+
+The following ESP boards have been tested, if there are multiple versions only the N16R8 version works:
+
+https://amzn.eu/d/2WIOtwr
+
+https://amzn.eu/d/ikjy4KQ
