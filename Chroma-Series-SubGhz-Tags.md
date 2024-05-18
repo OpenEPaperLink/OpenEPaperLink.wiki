@@ -10,7 +10,7 @@ is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#chroma-serial-number-and
 | Chroma 16 | 1.08 x 1.08 in | 152 x 152 |? | N | N |
 | Chroma 21 | 1.9 x 1.00  in | 212 x 104 |? | N | Y |
 | Chroma 27 | 2.4 x 1.20  in | 296 x 152 |? | N | N |
-| [Chroma 29](2.9%22-Chroma-29) | 2.6 x 1.10  in | 296 x 128 | 128K | N | Y |
+| [Chroma 29](2.9%22-Chroma-29) | 2.6 x 1.10  in | 296 x 128 | 128K | [**Beta available**](https://github.com/skiphansen/OpenEPaperLink/releases) | Y |
 | Chroma 37 | 3.2 x 1.85  in | 416 x 240 |? | N | N |
 | [Chroma 42](4.2"-Chroma-42) | 3.3 x 2.50  in | 400 x 300 | 1024K | N | Y |
 | Chroma 60 | 4.7 x 3.50  in | 600 x 448 |? | N | maybe |
