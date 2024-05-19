@@ -66,7 +66,7 @@ of "programmer" will be needed.
 There are at least 3 ways to flash the firmware:
 
 1. The TI CC-Debugger or an inexpensive clone.
-2. ATC1441's [ESP_CC_Flasher](https://github.com/atc1441/ESP_CC_Flasher).
+2. ATC1441's [ESP_CC_Flasher](https://github.com/atc1441/ESP_CC_Flasher), [video](https://www.youtube.com/watch?v=1mIrL0A4vOM).
 3. Rpi based [flash_cc2531](https://github.com/jmichault/flash_cc2531).
 4. Rpi based [cc1110-prog](https://github.com/zephray/cc1110-prog).
 
