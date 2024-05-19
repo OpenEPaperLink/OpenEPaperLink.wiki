@@ -25,8 +25,9 @@ Please add additional information where possible!
 
 ### CC1110 and CC1310 based SubGhz
 - [[2.9″-EL029D2WRA-SubGHz]]
+- [[2.9"-Chroma-29]]
 - [[7.4″ Chroma 74|Chroma-74]]
-- [Other Chroma Series SubGhz Tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags)
+- [Other Chroma Series Tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags)
 
 ### BLE based (Gicisky/Picksmart)
 
