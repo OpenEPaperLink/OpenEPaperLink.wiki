@@ -7,7 +7,7 @@
 * SubGhz (868 Mhz / 915 Mhz) Radio
 * FCC ID: VC7120-0157
 
-![oepl_beta](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/2e6cd86f-9136-4f49-9e23-25b157483d52)
+![chroma74_wide_weather](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/f835e9bc-8d3d-44f8-ba07-24ca613ee16a)
 
 ## Status
 
