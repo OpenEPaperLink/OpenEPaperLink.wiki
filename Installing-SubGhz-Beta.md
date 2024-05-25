@@ -13,7 +13,7 @@ and save it to the root of the AP.
 10. Verify that the SubGhz channel selection is present.
 11. You are **finished!**
 
-Now that the SubGhz beta is installed continue to [configure the SubGhz channel](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags#configuring-a-subghz-channel).
+Now that the SubGhz beta is installed continue to [[configure the SubGhz channel|SubGhz-AP-Configuration]].
 
 ## Update the V3 or V4 AP to the latest release.
 
