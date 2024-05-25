@@ -86,3 +86,4 @@ Please add additional information where possible!
 - [[RF protocol|RF protocol]]
 - [[RF‐wake|rf‐wake]]
 - [[LED control|Led control]]
+- [[Configuring SubGhz Channel on AP|SubGhz-AP-Configuration]]
