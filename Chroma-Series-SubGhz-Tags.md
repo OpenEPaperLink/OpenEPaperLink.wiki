@@ -1,3 +1,6 @@
+
+![Chroma_family](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/88627353-758e-4dc9-a29d-782c2b5e9646)
+
 ## Displaydata Chroma Series Tag Specs
 
 All of the Chroma series of tags support three colors, either black, white, and red (BWR) or black, white, and yellow (BWY).
@@ -12,7 +15,7 @@ is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#chroma-serial-number-and
 | Chroma 27 | 2.4 x 1.20  in | 296 x 152 |? | N | N |
 | [Chroma 29](2.9%22-Chroma-29) | 2.6 x 1.10  in | 296 x 128 | 128K | [**Beta available**](https://github.com/skiphansen/OpenEPaperLink/releases) | Y |
 | Chroma 37 | 3.2 x 1.85  in | 416 x 240 |? | N | N |
-| [Chroma 42](4.2"-Chroma-42) | 3.3 x 2.50  in | 400 x 300 | 1024K | N | Y |
+| [Chroma 42](4.2"-Chroma-42) | 3.3 x 2.50  in | 400 x 300 | 1024K | Some versions | |
 | Chroma 60 | 4.7 x 3.50  in | 600 x 448 |? | N | maybe |
 | [Chroma 74](Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | [**Beta available**](https://github.com/skiphansen/OpenEPaperLink/releases) | |
 | Chroma 74H+ | 6.4 x 3.90  in | 800 x 480 | 1024K | N | maybe |
@@ -113,48 +116,6 @@ If you like you can jumper pins 2 and 9 on the CC-Debugger to power the
 tag from the debugger to prevent having to have batteries installed while 
 programming.
 
-## Configuring a SubGhz Channel
-
-Unlike the 2.4 Ghz band the frequencies used in SubGhz band are not standarized 
-world wide. 
-
-Generally speaking the 868 MHz range is used in Europe and the 915 Mhz range is
-used in North America and Australia.
-
-The Open Elink project supports 5 channels in each of these bands, it is up
-to the user to configure the system to use a channel which is legal in their
-country.
-
-The SubGHz radio is an optional module that can be added to an AP to provide 
-SubGhz support.  
-
-Currently the OEPL AP firmware only supports the TI CC1101 
-module connected to an AP based on the ESP-C6 (Yellow AP, Mini AP v3 or 
-Mini AP v4).
-
-If the ESP-C6 detects the CC1101 module the Settings tab on the Open EPaper
-Link Access Point web page will show the SubGhz channel drop down selection 
-box.  
-
-SubGhz is disabled by default.
-
-![subgig_disabled](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/e21cb9cd-8088-4ebf-9060-d0cccf246ea1)
-
-If your AP has a CC1101 module and SubGhz channel selection is not shown
-make sure your AP firmware has SubGhz support and that you have cleared
-your browse's cache. 
-
-If the SubGhz channel selection is stil not shown after clearing the cache
-and refreshing the page then something is wrong.
-
-Select a channel appropriate for your country from the drop down list.
-
-![subgig_selecting](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/fb93aa54-0168-4571-81d4-489846567a4c)
-
-Save the new settings, SubGhz communications are now active and SubGhz tags
-should be able to connect.
-
-![subgig_saved](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/89bf005e-9fa1-4b25-944c-9408cf2d67c1)
 
 ## SubGhz AP Scanning
 
