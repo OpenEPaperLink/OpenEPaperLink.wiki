@@ -6,7 +6,7 @@
 All of the Chroma series of tags support three colors, either black, white, and red (BWR) or black, white, and yellow (BWY).
 
 It is suspected that the first two letters of the SN indicate if the display
-is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#chroma-serial-number-and-mac-address).
+is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#displaydata-tag-serial-numbers-and-mac-address).
 
 | Model | Screen size | Resolution | EEPROM<br>size | Supported | Support Planned |
 | -| -| - | :-: | :-: | :-: |
