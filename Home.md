@@ -24,8 +24,9 @@ Please add additional information where possible!
 - [[2.9″-EL029H3WRA|2.9″-EL029H3WRA]]
 
 ### CC1110 and CC1310 based SubGhz
-- [[2.9″-EL029D2WRA-SubGHz]]
-- [[2.9"-Chroma-29]]
+- [[2.9″ EL029D2WRA SubGHz|2.9″-EL029D2WRA-SubGHz]]
+- [[2.9" Chroma-29|2.9"-Chroma-29]]
+- [[4.2" Chroma-42|4.2"-Chroma-42]]
 - [[7.4″ Chroma 74|Chroma-74]]
 - [Other Chroma Series Tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags)
 
