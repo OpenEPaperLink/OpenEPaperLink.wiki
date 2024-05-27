@@ -171,7 +171,7 @@ including if the display is BWR or BWY.
 | JN | BWR Chroma 37 |
 | JC | BWR Chroma 42 |
 | JD | BWR Chroma 60 |
-| JG | Chroma 21 |
+| JG | BWY Chroma 21 |
 | JH | BWY Chroma 42 |
 | JL | BWR Chroma 74 |
 | JM | BWY Chroma 74 |
