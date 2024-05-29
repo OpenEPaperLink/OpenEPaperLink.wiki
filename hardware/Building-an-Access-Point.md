@@ -21,7 +21,7 @@ The following build environments are available. If you build one of these AP's, 
 | **BLE display support**    | yes, only     | no                | no            | yes           | yes           | yes            |
 | **design by**              |               | jelmer            | atc1441       | atc1441       | nic           | jelmer         |
 | **link/pcb/case design**             |  [more info](https://github.com/jjwbruijn/OpenEPaperLink/wiki/BLE-only-AP)       | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/OpenEPaperLink%20Mini%20AP)    | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/2.9-1.54%20NanoAP%20by%20ATC1441)          | [more info](https://www.github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/Yellow%20AP%20by%20ATC1441)          | [more info](https://github.com/nlimper/Mini-AP-v4) | [more info](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/OpenEPaperLink%20AP%20and%20Flasher)           |
-| **note**              | only supports BLE based tags | Not recommended because of the low amount of flash and ram | Not recommended because of the low amount of flash and ram |             |          | Includes interface to flash tags    |
+| **note**              | only supports BLE based tags | Not recommended because of the low amount of flash and ram | Not recommended because of the low amount of flash and ram |             | v4 includes interface to flash tags | Includes interface to flash tags    |
 
 ### Getting started video
 
