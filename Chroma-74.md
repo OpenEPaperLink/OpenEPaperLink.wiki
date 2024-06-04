@@ -22,7 +22,19 @@ See [Flashing CC1110 Based Chroma tags](https://github.com/jjwbruijn/OpenEPaperL
 
 Refer to [ATC1441's](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags/main/CHROMA74%207.5%20CC1110/Stock_pcb.jpg) and [bimmi's](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/815c2141-6697-451b-8c77-d8e0072609a1) pictures for test point locations.
 
-## Compatibility 
+## Opening Chroma 74
+
+One way to open the TAG is to gently pry the base away from the bezel using a small flat screwdriver or spundger starting
+in the middle of a long size and then moving towards a corner.
+
+Once the bezzle is removed place the tag screen size down on a table and then release the two tabs between the batteries next
+to the label.  
+
+The back should now pull off easily.
+
+All of the test points are on the top side of the PCB so there's no need to remove the board from the plastic separator. 
+
+## Compatibility
 
 There is only one **KNOWN** version of the Chroma74, if you have one with a PCB labeled as
 something other than "EDK293 Issue 2" please let us know.
