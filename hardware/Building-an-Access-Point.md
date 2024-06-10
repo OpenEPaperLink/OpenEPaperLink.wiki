@@ -87,6 +87,9 @@ The code for an AP's ESP32 processor is located in the ESP32_AP-Flasher/subdirec
 The ESP32 code is a PlatformIO project. If this doesn't mean anything to you see https://https://platformio.org/install for more information and instruction
 on now to install it.
 
+**NB:** If you run Ubuntu do **NOT** be tempted to install PlatformIO using apt-get, if you do a prehistoric version will be installed
+and nothing good will happen.
+
 Once you have PlatformIO installed you can build the desired image by running
 
 ```
