@@ -84,7 +84,7 @@ It is only necessary to build the firmware from source if you want to modify it.
 
 The code for an AP's ESP32 processor is located in the ESP32_AP-Flasher/subdirectory.
 
-The ESP32 code is a PlatformIO project. If this doesn't mean anything to you see https://https://platformio.org/install for more information and instruction
+The ESP32 code is a PlatformIO project. If this doesn't mean anything to you see https://platformio.org/install for more information and instruction
 on now to install it.
 
 **NB:** If you run Ubuntu do **NOT** be tempted to install PlatformIO using apt-get, if you do a prehistoric version will be installed
