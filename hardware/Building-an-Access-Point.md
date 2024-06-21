@@ -158,9 +158,11 @@ There are two versions of the C6 radio firmware, a ESP-IDF (Espressif IoT Develo
 OpenEPaperLink_esp32_C6_AP is an ESP-IDF (Espressif IoT Development Framework) 
 project.  If this doesn't mean anything to you see https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/#
 
+When running the install script select the esp32c6 processor.
+
 Once you have IDF in your path you build the code by running idf.py build.
 
-The image is flash to the C6 via the serial port by running idf.py -p <Serial_Port> flash.
+If your AP has a serial port connection for the C6 the image is flash to the C6 via the serial port by running idf.py -p <Serial_Port> flash.
 
 During development some flashing time can be saved by running idf.py -p <Serial_Port> app-flash.
 
