@@ -10,7 +10,7 @@ If you want to ONLY use BLE based displays, you can use a single ESP32S3-N16R8 (
 The following build environments are available. If you build one of these AP's, you can easily upload the firmware to your MCU via https://install.openepaperlink.de, and update new firmware releases over the air via the webinterface of the AP, without having to install Platform.io and Visual Studio Code. Also, you will find binaries of the firmware in the [releases](https://github.com/jjwbruijn/OpenEPaperLink/releases).
 
 | name                   | BLE only AP     | Mini AP v2        | Nano AP       | Nano AP V2   | Yellow AP     | Mini AP v3 /<br>Mini AP v4  | AP and flasher |
-| ---------------------- | ------------- | ----------------- | ------------- | ------------- | ----------- | -------------- |
+| ---------------------- | ------------- | ----------------- | ------------- | ------------- | ----------- | -------------- |-------------- |
 | **based on**               | esp32-s3          | esp32-s2          | esp32-s2      | esp32-s3      | esp32-s3      | esp32-s3      | esp32-s3       |
 | **radio**                  | built in |     Segmented tag     | 1.54” tag     | esp32-c6      | esp32-c6      | esp32-c6      | 1.54” tag      |
 | **psram**                  | 8MB           | 2MB               | 2MB           | 8MB           | 8MB           | 8MB           | 8MB            |
