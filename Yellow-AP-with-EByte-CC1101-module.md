@@ -1,5 +1,7 @@
 This is a SubGhz capable AP that Thomas (tbr42) put together.
 
+**NB: A EByte_E07-900M10 module is required (not a EByte_E07-400M10 module)**
+
 
 (**click images to enlarge**)
 
