@@ -38,3 +38,6 @@ In theory, it's possible to reflash a ZigBee coordinator with firmware that enab
 
 ### Why does the tag react slowly? How does the timing of the tag communication work?
 See [[Timing of the tags|tag-protocol-timing]] for an explanation of the way the tag communicates with an Access Point.
+
+### My tag(s) have a pink dithered background instead of white.
+This is a known issue with firmware 2.60 (and maybe future versions as well?). Go to the web UI of the access point, navigate to `Settings` and press the `Update` button to navigate to the update page. Click the `Update tagtype definitions` button and then reboot the access point in the `Settings` tab.
