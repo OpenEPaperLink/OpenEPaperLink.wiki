@@ -89,6 +89,9 @@ Some symbol or icon font characters are extra wide and need spacing before and a
 ### Display Error
 It looks like Unicode U+010000 to U+10FFFF cannot be display correctly (see https://en.wikipedia.org/wiki/UTF-16#U+0000_to_U+D7FF_and_U+E000_to_U+FFFF). If that is the case, you'll see the character [<img src="https://github.com/OpenEPaperLink/OpenEPaperLink/assets/17230489/d50ab2d1-6b7d-4217-bfee-b6096a942ae4" height="16"/>]() instead. Font Awesome has a few characters in this situation.
 
+### Access Point
+Mind not to upload too many custom font files or files too large as some APs have a small amount of memory. See https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Building-an-Access-Point.
+
 ## References
 
 ### Processing
@@ -100,3 +103,6 @@ It looks like Unicode U+010000 to U+10FFFF cannot be display correctly (see http
 - [Font Awesome](https://fontawesome.com/)
 - [Google Fonts](https://fonts.google.com/)
 - [Open Foundry](https://open-foundry.com/)
+
+### OpenEPaperLink JSON Template
+- https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Json-template
