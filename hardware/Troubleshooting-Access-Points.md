@@ -43,3 +43,35 @@ Pinout for ESP32-S2 (Wemos S2 mini): Use environment "OpenEPaperLink_Mini_AP"
 There are many Wemos S2 mini clones with faults. Some of them reset during the establishment of the Wi-Fi connection. The reason for this is that the ENable line is not very stable. Luckily, it's easy to fix. You can place a capacitor of around 22uF between the legs of the reset switch or between EN and GND.
 
 For a more in-depth explanation, you can refer to the following forum thread: [Wemos S2 Mini Wi-Fi connection reset issue](https://esp32.com/viewtopic.php?f=19&t=28506&start=10)
+
+# Generic
+
+## Not able to connect to AP Radio
+
+Can be seen by this log entry:
+
+```
+I wasn't able to connect to the AP radio. Did you flash it?
+The build of this firmware expects an AP tag with TXD/RXD on ESP32 pins 18 and 17, does this match with your wiring?
+```
+
+Try to re-flash the AP itself. Go to Settings - Update and press Update ESP32-XX (for example ESP32-C6).
+
+# LED Error Codes
+# LED Error Codes
+
+## Error Code Overview
+
+# LED Error Codes
+
+## Error Code Overview
+
+| Color Pattern          | Meaning                                      | UART Log Entry                                                 |
+|------------------------|----------------------------------------------|----------------------------------------------------------------|
+| Aqua, Aqua, Red        | Required power cycle                         | Please power-cycle your AP/device                              |
+| Red, Yellow, Red       | Failed to bring up AP after flashing         | Failed to bring up the AP after flashing seemed successful...  |
+| Red, Yellow, Red       | Unable to connect to AP radio                | I wasn't able to connect to the AP radio. Did you flash it?    |
+| Red, Yellow, Red       | Soft power control issue                     | The firmware you're using expects soft power control over the AP tag; if it can't power-cycle the AP-tag using GPIO pin %d, this can cause this very same issue. |
+| Red, Red, Red          | Failed to update version on AP               | Failed to update version on the AP :(                          |
+| Red, Red, Red          | Failed to flash AP                           | Failed to flash the AP :(                                      |
+| Yellow, Yellow, Red    | Failed to reset AP                           | No related log entry found                                     |
