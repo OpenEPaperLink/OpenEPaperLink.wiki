@@ -61,12 +61,15 @@ Try to re-flash the AP itself. Go to Settings - Update and press Update ESP32-XX
 
 ## Error Code Overview
 
-| Color Pattern          | Meaning                                      | UART Log Entry                                                 |
-|------------------------|----------------------------------------------|----------------------------------------------------------------|
-| Aqua, Aqua, Red        | Required power cycle                         | Please power-cycle your AP/device                              |
-| Red, Yellow, Red       | Failed to bring up AP after flashing         | Failed to bring up the AP after flashing seemed successful...  |
-| Red, Yellow, Red       | Unable to connect to AP radio                | I wasn't able to connect to the AP radio. Did you flash it?    |
-| Red, Yellow, Red       | Soft power control issue                     | The firmware you're using expects soft power control over the AP tag; if it can't power-cycle the AP-tag using GPIO pin %d, this can cause this very same issue. |
-| Red, Red, Red          | Failed to update version on AP               | Failed to update version on the AP :(                          |
-| Red, Red, Red          | Failed to flash AP                           | Failed to flash the AP :(                                      |
-| Yellow, Yellow, Red    | Failed to reset AP                           | No related log entry found                                     |
+# LED Error Codes
+
+## Error Code Overview
+
+| Color Pattern          | Meaning                                      | UART Log Entry                                                 | Possible Solution                          |
+|------------------------|----------------------------------------------|----------------------------------------------------------------|--------------------------------------------|
+| Aqua, Aqua, Red        | Required power cycle                         | Please power-cycle your AP/device                              | Manually power-cycle your device           |
+| Red, Yellow, Red       | Failed to bring up AP after flashing         | Failed to bring up the AP after flashing seemed successful...  |              |
+| Red, Yellow, Red       | Unable to connect to AP radio                | I wasn't able to connect to the AP radio. Did you flash it?    | Go to settings -> update -> update ESP32   |
+| Red, Yellow, Red       | Soft power control issue                     | The firmware you're using expects soft power control over the AP tag; if it can't power-cycle the AP-tag using GPIO pin %d, this can cause this very same issue. |    |
+| Red, Red, Red          | Failed to update version on AP               | Failed to update version on the AP :(                          |   | Failed to flash AP                           | Failed to flash the AP :(                                      |     |
+| Yellow, Yellow, Red    | Failed to reset AP                           | No related log entry found                                     |   |
