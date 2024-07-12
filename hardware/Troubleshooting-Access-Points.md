@@ -61,10 +61,6 @@ Try to re-flash the AP itself. Go to Settings - Update and press Update ESP32-XX
 
 ## Error Code Overview
 
-# LED Error Codes
-
-## Error Code Overview
-
 | Color Pattern          | Meaning                                      | UART Log Entry                                                 | Possible Solution                          |
 |------------------------|----------------------------------------------|----------------------------------------------------------------|--------------------------------------------|
 | Aqua, Aqua, Red        | Required power cycle                         | Please power-cycle your AP/device                              | Manually power-cycle your device           |
