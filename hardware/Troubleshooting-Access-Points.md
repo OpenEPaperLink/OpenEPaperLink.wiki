@@ -46,6 +46,10 @@ For a more in-depth explanation, you can refer to the following forum thread: [W
 
 # Generic
 
+Troubleshooting access points can be most easily done by viewing the UART log output using a method of your choice. If you are not familiar with getting log output, connect the access point to a computer using a USB cable with data support (if unsure, use a cable that you can reliably use to transfer files from your phone). Then use Chrome or another supported browser to go to the [web flasher](https://install.openepaperlink.de/index.php?type=other&file=bin/current/ESP32_S3_16_8_YELLOW_AP.json), press connect and select the USB Serial device that shows up. Then press Logs & Console.
+
+Note: if your device is not recognized, you might need the relevant drivers. More instructions can be found [here](https://esphome.github.io/esp-web-tools/).
+
 ## Not able to connect to AP Radio
 
 Can be seen by this log entry:
