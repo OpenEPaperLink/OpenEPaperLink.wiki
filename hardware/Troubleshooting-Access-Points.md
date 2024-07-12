@@ -58,11 +58,6 @@ The build of this firmware expects an AP tag with TXD/RXD on ESP32 pins 18 and 1
 Try to re-flash the AP itself. Go to Settings - Update and press Update ESP32-XX (for example ESP32-C6).
 
 # LED Error Codes
-# LED Error Codes
-
-## Error Code Overview
-
-# LED Error Codes
 
 ## Error Code Overview
 
