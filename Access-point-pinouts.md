@@ -63,6 +63,6 @@ Also check for shorts between the "castellated" pads at the edge of the board.
 
 One popular module used by the Mini V3 and early Mini v4s and Yellow APs has this pinout.
 
-![ebay_cc1101_pinout](https://github.com/user-attachments/assets/d4528ea8-9cdd-4c8a-9814-4ba888914b87)
+[<img src="https://github.com/user-attachments/assets/d4528ea8-9cdd-4c8a-9814-4ba888914b87" width=50%>]
 
 
