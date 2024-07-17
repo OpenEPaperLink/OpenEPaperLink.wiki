@@ -24,6 +24,45 @@ In this table, you will find the pinouts for connecting an access point, for the
 | TFT RST | - | - | - | 1 | - | 1 | - |
 | GND | GND | GND | GND | GND | GND | GND |
 
-Pins in the list for the esp32-c6 are to be connected to the corresponding pins on the Yellow AP, except for the led pins which are off course seperate.
+Pins in the list for the esp32-c6 are to be connected to the corresponding pins on the Yellow AP, except for the led pins which are off course separate.
 For the other environments, the listed pins are te be connected to the corresponding pins on a ZBS-based tag.
 For example, then you're building a Yellow AP, pin 19 of the esp32-S3 is to be connected to pin 16 of the esp32-C6.
+
+## SugGhz connections for C6 based APs
+
+The preferred CC1101 module is the EByte_E07-900M10 but many any cheap 868/915Mhz CC1101
+module **MIGHT** work.
+
+![image](https://github.com/user-attachments/assets/8bc759d4-899e-4bcd-ad2a-be7e85658dc5)
+
+|CC1101 Signal | C6 Signal | C6 pin |
+|-|-|-|
+| SI | IO1 | 9 |
+| SCLK | IO0 | 8 |
+| SO | IO7 | 7 |
+| GDO2 | IO6 | 6 |
+| GDO0 | IO5 | 5 |
+| CSn | IO4 | 4 |
+
+## Ebyte CC1101 module connections
+
+See [[Yellow-AP-with-EByte-CC1101-module]] for details.
+
+## Generic CC1101 module connections.
+
+There are various CC1101 module with differing pinouts available from the "usual places".
+
+It is **STRONGLY** recommended that you verify the connections to the CC1101 pins rather
+than making any assumptions.  
+
+While you are at it verify that VDD is **NOT** shorted to ground!  
+
+Also check for shorts between the "castellated" pads at the edge of the board. 
+
+(Yes the "quality" of some module is that good, you get what you pay for.)
+
+One popular module used by the Mini V3 and early Mini v4s and Yellow APs has this pinout.
+
+![ebay_cc1101_pinout](https://github.com/user-attachments/assets/d4528ea8-9cdd-4c8a-9814-4ba888914b87)
+
+
