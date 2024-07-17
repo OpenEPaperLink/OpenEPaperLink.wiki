@@ -30,7 +30,7 @@ For example, then you're building a Yellow AP, pin 19 of the esp32-S3 is to be c
 
 ## SugGhz connections for C6 based APs
 
-The preferred CC1101 module is the EByte_E07-900M10 but many any cheap 868/915Mhz CC1101
+The preferred CC1101 module is the EByte_E07-900M10 but any cheap 868/915Mhz CC1101
 module **MIGHT** work.
 
 ![image](https://github.com/user-attachments/assets/8bc759d4-899e-4bcd-ad2a-be7e85658dc5)
