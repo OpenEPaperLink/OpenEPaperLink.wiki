@@ -177,7 +177,7 @@ including if the display is BWR or BWY.
 | JK | BW? Chroma 16 |
 | JL | BWR Chroma 74 |
 | JM | BWY Chroma 74 |
-| JN | BW? Chroma 37 |
+| JN | BWR Chroma 37 |
 | KA | BW Aura 29 |
 | KD | BW Aura 42 |
 | ME | Chroma 29 | CC1310 SOC |
