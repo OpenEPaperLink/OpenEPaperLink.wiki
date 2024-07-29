@@ -11,7 +11,7 @@
 
 ## Status
 
-A [[beta|Installing-SubGhz-Beta]] version of OpenEPaper firmware is available. Chorma74 firmware images are available [here](https://github.com/skiphansen/OpenEPaperLink/releases/tag/chroma_v0001).
+A [[beta|Installing-SubGhz-Beta]] version of OpenEPaper firmware is available. Chroma74 firmware images are available [here](https://github.com/skiphansen/OpenEPaperLink/releases/tag/chroma_v0001).
 
 **NB: The beta is for developers and advanced users at this point.<br>If you don't feel comfortable recovering from a bricked AP and/or tag please wait a while for others to do some testing!**
 
