@@ -168,6 +168,7 @@ including if the display is BWR or BWY.
 | - | - | - |
 | GA | EPOP900 | Older LCD type, not an EPaper display |
 | JA | BWR Chroma 29 |
+| JB | BWR Chroma 21 |
 | JF | BWY? Chroma 29 |
 | JN | BWR Chroma 37 |
 | JC | BWR Chroma 42 |
