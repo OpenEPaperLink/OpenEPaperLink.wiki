@@ -34,6 +34,12 @@ The back should now pull off easily.
 
 All of the test points are on the top side of the PCB so there's no need to remove the board from the plastic separator. 
 
+## Chroma74 Programming Jig
+
+Discord user bimmi designed a handy [programming jig](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/Hardware/3D-Printed/chroma74_debug_jig.STL) for the Chroma74 which is particularly helpful if you have more than one that you want to flash.
+
+<img src="https://github.com/user-attachments/assets/62954d47-2d34-43bc-b33d-6b3bc730fd17" width = 50%>
+
 ## Compatibility
 
 There is only one **KNOWN** version of the Chroma74, if you have one with a PCB labeled as
@@ -126,4 +132,5 @@ Image size:  (640 x 384 x 3 bits/pixel) / 8 bit / byte = 92160 bytes, rounded up
 * [atc1441's PCB picture](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags/main/CHROMA74%207.5%20CC1110/Stock_pcb.jpg)
 * [Weather Station Project](https://hackaday.io/project/175947-74-e-ink-shelf-label-used-as-a-weather-station)
 * [Skip's updated version of Dmitry's code](https://github.com/skiphansen/dmitrygr-einkTags)
+
 
