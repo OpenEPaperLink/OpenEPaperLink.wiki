@@ -47,7 +47,7 @@ Please add additional information where possible!
 ## Access Points
 
 - [[Building an Access Point|Building-an-Access-Point]]
-- [[Beginners Guide for a easy to build Access Point (aka spaghetti AP)|Beginners-Guide-for-a-easy-to-build-Access-Point-(aka-spaghetti-AP)]]
+- [[Beginners Guide for an easy to build Access Point (aka spaghetti AP)|Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP)]]
 - [[Access point pinouts|Access point pinouts]]
 - [[Troubleshooting Access Points|Troubleshooting-Access-Points]]
 - [[Zero-config Multiple Access Points|Multiple-Access-Points]]
