@@ -1,136 +1,113 @@
 ## Specs
 * TI CC1110 - 26Mhz 8051 32kB Flash / 4kB RAM
-* 6.4 x 3.5 in ePaper display (BWR or BWY) 640x384px
-* UC8159 like EPD controller supports 3 bits per pixel
-* 1 Mbyte SPI flash, 10 image slots
-* 6x CR2450 button cell
+* 2.6 x 1.10 in ePaper display (BWR or BWY) 296x128px
+* 128Kbyte SPI flash
+* 2 x CR2450 button cell
 * SubGhz (868 Mhz / 915 Mhz) Radio
-* FCC ID: VC7120-0157
-
-![chroma74_wide_weather](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/f835e9bc-8d3d-44f8-ba07-24ca613ee16a)
+* FCC ID: VC7120-0112
 
 ## Status
 
-A [[beta|Installing-SubGhz-Beta]] version of OpenEPaper firmware is available. Chroma74 firmware images are available [here](https://github.com/skiphansen/OpenEPaperLink/releases/tag/chroma_v0001).
+![chroma29_splash](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/a66ee296-6773-4a1c-9dec-8f5ea0cc7f6f)
 
-**NB: The beta is for developers and advanced users at this point.<br>If you don't feel comfortable recovering from a bricked AP and/or tag please wait a while for others to do some testing!**
+A [[beta|Installing-SubGhz-Beta]] version of OpenEPaper firmware for edk286 Issue 8 and 9 boards is available. 
 
+The firmware images are available [here](https://github.com/skiphansen/OpenEPaperLink/releases/tag/chroma_v0001).
+
+It is possible that the beta will work with versions not listed in the chart below, if you test the beta on another board issue **please report your finding** if it works or not.
+
+Other versions of the Chroma29 **MAY** be supported in the future.
 
 ## Programming
 
-See [Flashing CC1110 Based Chroma tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags#flashing-cc1110-based-chroma-tags) for information on how to flash custom firmware onto the Chroma74.
+See [Flashing CC1110 Based Chroma tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags#flashing-cc1110-based-chroma-tags) for information on how to flash custom firmware onto the Chroma29.
 
-Refer to [ATC1441's](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags/main/CHROMA74%207.5%20CC1110/Stock_pcb.jpg) and [bimmi's](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/815c2141-6697-451b-8c77-d8e0072609a1) pictures for test point locations.
+## Chroma29 Programming Jig
 
-## Opening Chroma 74
+Discord user mindstormer7 designed a handy [programming jig](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/Hardware/3D-Printed/Chroma29_Flashing_Jig_v1.5.stl) for the Chroma29 which is particularly helpful if you have more than one that you want to flash.
 
-One way to open the TAG is to gently pry the base away from the bezel using a small flat screwdriver or spundger starting
-in the middle of a long size and then moving towards a corner.
+<img src="https://github.com/user-attachments/assets/73a8fd63-2318-463d-80e6-f1433076650b" width=25%>
+<img src="https://github.com/user-attachments/assets/42217f9e-cc01-4537-a363-fb0ad687eba5" width=25%><br>
+<img src="https://github.com/user-attachments/assets/0ac1f8d2-ba4d-48ee-86ff-c7bd4ea3174f" width=25%>
 
-Once the bezzle is removed place the tag screen size down on a table and then release the two tabs between the batteries next
-to the label.  
-
-The back should now pull off easily.
-
-All of the test points are on the top side of the PCB so there's no need to remove the board from the plastic separator. 
-
-## Chroma74 Programming Jig
-
-Discord user bimmi designed a handy [programming jig](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/Hardware/3D-Printed/chroma74_debug_jig.STL) for the Chroma74 which is particularly helpful if you have more than one that you want to flash.
-
-<img src="https://github.com/user-attachments/assets/62954d47-2d34-43bc-b33d-6b3bc730fd17" width = 50%>
-
-## Compatibility
-
-There is only one **KNOWN** version of the Chroma74, if you have one with a PCB labeled as
-something other than "EDK293 Issue 2" please let us know.
-
-
-## To Do List
-
-This list is in no particular order.  
-- Modify code to use original LUT data from SPI flash (to support temperature compensation)
-- Add slide show support
-- Add support for gray scale images (black + 5 shades of gray + white + red/yellow).  This also requires AP firmware modifications.
-- Add button support (3 GPIOs are available on test points)
-- Add custom LUT table support
-
-Effort is spent on items on the "To Do" list based on available flash and RAM 
-space as well as developer motivation.
-
-If something important to you is on the list please make your desires known!
 
 ## History
 
-This was one of the tags reverse engineered by [Dmitry Grinberg](https://dmitry.gr/?r=05.Projects&proj=29.%20eInk%20Price%20Tags) 
-who's code is the basis of the OpenEPaperLink project.
+The were several versions of the Chroma29 which are/were manufactured,
+unfortunately they are not all compatible.  
 
-This tag has been somewhat readily available for some time and multiple DIY 
-projects have used it successfully.  
+If you have version of the Chroma29 not listed before we **PLEASE** add details you can provide in
+the following table.
 
-At the moment (March 2024) the tag is still available from multiple vendors on 
-ebay.  
+| Supported | SN Format | Board Rev | Controller | EPD Panel | Notes |
+| :-: |:-: | - | - | - | - |
+| N|? | unknown | similar to UC8151C || Rev used by Dmitry's original firmware |
+| Y|JA0xxxxxxxB | edk286 Issue 8<br>220-0067-08<br>2014| similar to UC8154 | WF0290T1PBZ01 | Display is always enabled (nEnable is ignored)|
+| Y|JA0xxxxxxxB<br>or<br>JA1xxxxxxxB | [edk286 Issue 9](https://github.com/OpenEPaperLink/OpenEPaperLink/assets/4642629/b9cb9b99-83b6-418b-bb90-938cca3a55b2)<br>220-0067-09<br>2015| similar to UC8154 | [WF0290T1PBZ01](https://github.com/OpenEPaperLink/OpenEPaperLink/assets/4642629/757efd5f-58a8-4e63-9203-8971989b2726)|1. EPD pin 4&5 (VGL,VGH) are n/c<br>2. Q2 & Q3 added for nEnable|
+| N | JFxxxxxxxxB | [edk286 Issue 12](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/7ffb3ac0-856f-4fcb-bce5-9fe58fc8e1ea)<br>220-0067-12<br>2015| ? | [WF0290T1DBZ010E42](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/d05beb5e-3ad6-4102-ab54-370bd405b9ad)<br>[cable](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/39d32401-1df3-4b57-bef5-32f39535ad41) | Note: Some Issue 9 tags also start with JF<br>these **may be** BWY rather than BWR models. |
+| N|? | [edk296 Issue 1](https://user-images.githubusercontent.com/1102694/112720670-0b763400-8f00-11eb-93ba-e635734bff6d.jpg)<br>220-0094-01<br>2018 |?|WFD0290BF33|
+| N|MExxxxxxxxC | [edk505 Issue4](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/9e215e18-6269-4eb7-b318-d2aa57d2d5fe)<br>220-0095-004<br>2019| ? | DEPG0290RWU51011HPB1E|Processor is a CC1310<br> FCC ID: VC7120-0200 |
 
-Several of the ads have been active for several months and ads with higher 
-asking prices for multiple years.  
+# General Chroma 29 Info
 
-Even the higher priced units aren't completely outrageous ($44) but are 
-close to the price of a new display from Waveshare.  
+Known EPD controllers are either similar to the [UC8151](https://www.orientdisplay.com/wp-content/uploads/2022/09/UC8151C.pdf) or the [UC8154](https://v4.cecdn.yun300.cn/100001_1909185148/UC8154.pdf) depending on version.
+                                                                                                
+The SPI flash chip is the 128k byte [MX25V1006E](https://www.macronix.com/Lists/Datasheet/Attachments/8649/MX25V1006E,%202.5V,%201Mb,%20v1.5.pdf).
 
-This tag is no longer in production, it was replaced by the Chroma 74 H+ which 
-has a higher resolution screen and a more modern SOC.  From outward appearances 
-the Chroma 74 and Chroma 74 H+ are identical.
+The flash is organized as 32 4k sectors or 2 65k blocks. Sectors, blocks, or 
+the entire chip can be erased at a time.
 
-## Battery Current
+## CC Debugger Connections
 
-| Mode | Average | Peak | Notes |
-| - | - | - | - |
-| Deep sleep | .74 microamps | | |
-| Sleeping | 1.2 microamps | | |
-| Only CPU running | 4.2 milliamps | | |
-| CPU running<br>SubGhz rx| 28.0 milliamps | | |
-| CPU running<br>SubGhz Tx| 36.8 milliamps | | Full power|
-| Display update | 15.3 milliamps | 94.4 milliamps | Probably depends on the image being drawn |
+| Test point | Signal | CC debugger pin |
+|-|-|-|
+|TP8 | J3, GND |  1 |
+|TP5 | DC | 3 |
+|TP4| J2, +VBAT | 2 <br>(and 9 to power <br>board from debugger) |
+|TP3 | DD | 4 |
+|TP2  | Reset_n | 7 |
 
-This [PPK2](https://www.nordicsemi.com/Products/Development-hardware/Power-Profiler-Kit-2) screen shot captures
-the Chroma74 waking up, downloading an image update and displaying it on the screen.
+## Debug Serial port Connections
 
-![dl_current](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/716aff33-419a-431b-88bf-8ef2aa91be5f)
+Connecting a serial port to the Chroma is very handy for development 
+but it is not needed if you just want to flash custom firmware.
 
-## SPI Flash Memory Map
+| Test point | Signal | FTDI |
+|-|-|-|
+|J3  | GND | Black |
+|TP7 | Serial out | Yellow |
+|TP9 | Serial in | Orange |
 
-EEPROM size: 0x10.0000 / 1024k / 1 Megabyte.
+## Chroma 29 Test Points
 
-Image size:  (640 x 384 x 3 bits/pixel) / 8 bit / byte = 92160 bytes, rounded up to erase boundary = 94,208 / 0x1.7000.
+| Test point | Signal | 
+|:-:|-|
+| TP2  | Reset_n |
+|TP3 | DD |
+|TP4| J2, +VBAT | 
+|TP5 | DC | 
+|TP6 | P0_1 |
+|TP7 | P1.6 (Serial out) |
+|TP8 | J3, GND |
+|TP9 | P1_7 (Serial in) |
+|TP10| J1.23 PREVGL ?|
+|TP11 | J1.21 PREVGH ? |
 
- 
-| Start Adr | End Adr  | Size | Usage |
-|     -     |    -     |   -  |   -   |
-| 0x0.0000  | 0x0.1fff |   8k | Factory NVRAM
-| 0x0.2000  | 0x0.5fff |  16k | Factory LUT ???
-| 0x0.6000  | 0x0.dfff |  36k | unused ???
-| 0x0.e000  | 0x0.ffff |   4k | OEPL Settings
-| 0x1.0000  | 0x1.8fff |  36k | OTA FW update
-| 0x1.9000  | 0x4.6fff |  92k | Image slot 0
-| 0x4.7000  | 0x5.dfff |  92k | Image slot 1
-| 0x5.e000  | 0x7.4fff |  92k | Image slot 2
-| 0x7.5000  | 0x8.bfff |  92k | Image slot 3
-| 0x8.c000  | 0xa.2fff |  92k | Image slot 4
-| 0xa.3000  | 0xb.bfff |  92k | Image slot 5
-| 0xb.a000  | 0xe.7fff |  92k | Image slot 6
-| 0xe.8000  | 0xd.0fff |  92k | Image slot 7
-| 0xd.1000  | 0xe.7fff |  92k | Image slot 8
-| 0xe.8000  | 0xf.efff |  92k | Image slot 9
-| 0xf.f000  | 0xf.ffff |   4k | unused
+## UC8154 LUTs
 
+The following tables were captured from the EPD SPI bus while sending an 
+image using [atc1441's Custom PriceTag Access Point](https://github.com/atc1441/E-Paper_Pricetags/tree/main/Custom_PriceTag_AccesPoint) to
+a tag running stock firmware.
 
-## Misc Chroma74 links of interest
-
-* [Dmitry's original project](https://dmitry.gr/?r=05.Projects&proj=29.%20eInk%20Price%20Tags)
-* DisplayData's [Chroma Datasheet](https://github.com/TechIsCool/Chroma74/blob/master/research/Electronic-Labels.pdf)
-* [TechIsCool's PCB pictures](https://github.com/TechIsCool/Chroma74/tree/master/pictures)
-* [atc1441's PCB picture](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags/main/CHROMA74%207.5%20CC1110/Stock_pcb.jpg)
-* [Weather Station Project](https://hackaday.io/project/175947-74-e-ink-shelf-label-used-as-a-weather-station)
-* [Skip's updated version of Dmitry's code](https://github.com/skiphansen/dmitrygr-einkTags)
+|Table|Values|
+|:-:|-|
+|Vcom1 LUT<br>(Cmd 0x20)|0x01 0x01 0x01 0x03 0x04 0x09 0x06 0x06<br>0x0A 0x04 0x04 0x19 0x03 0x04 0x09 |
+|White LUT<br>(Cmd 0x21)|0x01 0x01 0x01 0x03 0x84 0x09 0x86 0x46<br>0x0A 0x84 0x44 0x19 0x03 0x44 0x09 |
+|Black LUT<br>(Cmd 0x22)|0x01 0x01 0x01 0x43 0x04 0x09 0x86 0x46<br>0x0A 0x84 0x44 0x19 0x83 0x04 0x09 |
+|Gray1 LUT<br>(Cmd 0x23)||
+|Gray2 LUT<br>(Cmd 0x24)||
+|Vcom2 LUT<br>(Cmd 0x25)|0x0A 0x0A 0x01 0x02 0x14 0x0D 0x14 0x14<br>0x01 0x00 0x00 0x00 0x00 0x00 0x00|
+|Red0 LUT<br>(Cmd 0x26)|0x4A 0x4A 0x01 0x82 0x54 0x0D 0x54 0x54<br>0x01 0x00 0x00 0x00 0x00 0x00 0x00 |
+|Red1 LUT<br>(Cmd 0x27)|0x0A 0x0A 0x01 0x02 0x14 0x0D 0x14 0x14<br>0x01 0x00 0x00 0x00 0x00 0x00 0x00|
 
 
