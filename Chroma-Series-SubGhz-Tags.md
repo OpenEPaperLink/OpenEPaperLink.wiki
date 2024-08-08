@@ -11,7 +11,7 @@ is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#displaydata-tag-serial-n
 | Model | Screen size | Resolution | EEPROM<br>size | Supported | Support Planned |
 | -| -| - | :-: | :-: | :-: |
 | Chroma 16 | 1.08 x 1.08 in | 152 x 152 |? | N | N |
-| [Chroma 21](2.1"-Chroma-21) | 1.9 x 1.00  in | 212 x 104 |? | N | Y |
+| [Chroma 21](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.1%22-Chroma%E2%80%9021) | 1.9 x 1.00  in | 212 x 104 |? | N | Y |
 | Chroma 27 | 2.4 x 1.20  in | 296 x 152 |? | N | N |
 | [Chroma 29](2.9%22-Chroma-29) | 2.6 x 1.10  in | 296 x 128 | 128K | [**Beta available**](https://github.com/skiphansen/OpenEPaperLink/releases) | |
 | Chroma 37 | 3.2 x 1.85  in | 416 x 240 |? | N | N |
