@@ -42,10 +42,10 @@ The installation is self-explanatory. After the installation it will show you th
 ## Flashing the ESP32-C6
 After installing OpenEpaperLink, the ESP32-C6 still needs to be flashed. This is done via the web interface, either the IP address is shown on the display, you can now see that the display is worthwhile, or you remember the IP you have entered. Alternatively, you can check the DHCP leases on your router. 
 
-### easy way
+### Easy way
 You can flash the ESP32-C6 under the settings (cogwheel symbol) => Update button. there you need to change the Repo to OpenEPaperLink/OpenEPaperLink. Click "Change" and confirm it. Afterwards you can click on "Update ESP32-C6" below
 
-### complex way, in case the easy way fails
+### Complex way, in case the easy way fails
 You can flash the ESP32-C6 under the settings (cogwheel symbol) => Update button=> "Update ESP32-C6". In my case, this did not work automatically, I had to download the firmware "manually" from the Github repository (source: https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/ESP32-C6) and upload it via the integrated file browser. You have to upload all 4 files. 
 
 ## Case
