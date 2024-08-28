@@ -43,6 +43,7 @@ Please add additional information where possible!
 - [[7.5″ ST‐GR750BN|7.5″ ST‐GR750BN]]
 - [[13.3″-EL133C2WRN|13.3″-EL133C2WRN]]
 - [[7.4″ ST-GM7500N]]
+- [6" Pricer HD150](https://github.com/OpenEPaperLink/Hardware/tree/main/Modchip%20by%20stevew817#oepl-hardware-modchip-for-non-flashable-devices-by-stevew817)
 
 ## Access Points
 
