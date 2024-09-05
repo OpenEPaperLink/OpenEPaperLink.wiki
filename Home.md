@@ -74,6 +74,7 @@ Please add additional information where possible!
 - [[Google calendar & more|Google-Apps-Scripts]]
 - [[ICalendar/ICS calendar|ics-calendar]]
 - [[JSON template|Json-template]]
+- [[Uploading & Using Custom Fonts, with examples|Uploading & Using Custom Fonts, with examples]]
 
 ### User generated images 
 
