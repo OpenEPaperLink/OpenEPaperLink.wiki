@@ -8,6 +8,11 @@ While considerable effort has been spent researching all this, most of the infor
 
 Please add additional information where possible!
 
+## Editing the wiki
+
+Feel free to add any missing information or write any documentation, tips or tutorials.
+When adding a page, for the page title, please avoid using characters that could be illegal to use in file names, like `:` and `"`. Instead of `2.9"`, you can use the `2.9″`.
+
 ## Tags
 
 ### ZBS based (M2)
