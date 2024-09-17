@@ -48,6 +48,10 @@ module **MIGHT** work.
 
 See [[Yellow-AP-with-EByte-CC1101-module]] for details.
 
+This US [ebay seller](https://www.ebay.com/itm/144715454017) sells an EBYTE CC1101 module soldered to a PCB with an 1/4 wave antenna which is spaghetti AP compatible w/o soldering.
+
+![cc1101-pcb](https://github.com/user-attachments/assets/bcb7a872-a189-4e9f-ac6e-2ab341e890bc)
+
 ## Generic CC1101 module connections.
 
 There are various CC1101 module with differing pinouts available from the "usual places".
