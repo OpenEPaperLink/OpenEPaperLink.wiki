@@ -2,7 +2,7 @@
 
 **When sourcing a generic module make sure it is the 868/915Mhz version NOT the 433 Mhz version. <br>
 The two modules are identical other than component values which are unmarked.<br><br>
-There are major problems with the some generic CC1101 "Green" Modules, i.e.
+Note: there are major problems with the some generic CC1101 "Green" Modules, i.e.
 they don't work!<br><br>
 Always verify that VDD is NOT shorted to ground!<br><br>
 Also check for shorts between the "castellated" pads at the edge of the board.<br><br> 
@@ -36,5 +36,4 @@ https://asksinpp.de/Grundlagen/FAQ/Fehlerhafte_CC1101.html#ermittlung-der-cc1101
 
 OEPL does uses a wide receiver bandwidth and the CC1101s frequency error measurement and adjustment 
 to attempt to compensate for inaccurate base frequency caused by cheap crystals.
-
 
