@@ -54,22 +54,4 @@ This US [ebay seller](https://www.ebay.com/itm/144715454017) sells an EBYTE CC11
 
 ## Generic CC1101 module connections.
 
-There are various CC1101 module with differing pinouts available from the "usual places".
-
-**NB: When sourcing a generic module make sure it is the 868/915Mhz version NOT the 433 Mhz version.** <br>
-The two modules are identical other than component values which are unmarked.
-
-It is **STRONGLY** recommended that you verify the connections to the CC1101 pins rather
-than making any assumptions.  
-
-While you are at it verify that VDD is **NOT** shorted to ground!  
-
-Also check for shorts between the "castellated" pads at the edge of the board. 
-
-(Yes the "quality" of some module is that good, you get what you pay for.)
-
-One popular module used by the Mini V3 and early Mini v4s and Yellow APs has this pinout.
-
-[<img src="https://github.com/user-attachments/assets/d4528ea8-9cdd-4c8a-9814-4ba888914b87" width=50%>](https://github.com/user-attachments/assets/d4528ea8-9cdd-4c8a-9814-4ba888914b87)
-
-
+See [[Generic-CC1101-modules-for-SubGhz]] for details.
