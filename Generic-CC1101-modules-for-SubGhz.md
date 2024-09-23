@@ -34,6 +34,6 @@ One popular module used by the Mini V3 and early Mini v4s and Yellow APs has thi
 It is known that the most trouble come from the shifted base frequency of such modules
 https://asksinpp.de/Grundlagen/FAQ/Fehlerhafte_CC1101.html#ermittlung-der-cc1101-frequenz .
 
-OEPL does uses a wide receiver bandwidth and the CC1101s frequency error measurement and adjustment 
+OEPL uses a wide receiver bandwidth and the CC1101s frequency error measurement and adjustment 
 to attempt to compensate for inaccurate base frequency caused by cheap crystals.
 
