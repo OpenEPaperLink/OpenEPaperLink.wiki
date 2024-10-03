@@ -63,9 +63,6 @@ After programming the case can be easily snaped back together.
 
 ## Programmers
 
-Currently OEPL APs and flashers do not support the CC1110 SOC so some kind
-of "programmer" will be needed.
-
 There are several ways to flash the firmware:
 
 1. The TI CC-Debugger or an inexpensive clone.
