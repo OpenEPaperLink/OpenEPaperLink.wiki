@@ -48,6 +48,9 @@ You can flash the ESP32-C6 under the settings (cogwheel symbol) => Update button
 ### Complex way, in case the easy way fails
 You can flash the ESP32-C6 under the settings (cogwheel symbol) => Update button=> "Update ESP32-C6". In my case, this did not work automatically, I had to download the firmware "manually" from the Github repository (source: https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/ESP32-C6) and upload it via the integrated file browser. You have to upload all 4 files. 
 
+### Hacky way
+Plug in the USB os the C6 into your PC and visit https://install.openepaperlink.de/ , select Yellow AP again and flash again
+
 ## Case
 If you own a 3d-printer, there is an case for the Spaghetti AP: https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/Hardware/Spaghetti%20AP%20Case
 
