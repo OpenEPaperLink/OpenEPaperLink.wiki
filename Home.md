@@ -33,8 +33,7 @@ When adding a page, for the page title, please avoid using characters that could
 - [[2.9″ Chroma-29|2.9″-Chroma-29]]
 - [[4.2″ Chroma-42|4.2″-Chroma-42]]
 - [[7.4″ Chroma 74|Chroma-74]]
-- [Other Chroma Series Tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags)
-
+- [[Other Chroma Series Tags|Chroma-Series-SubGhz-Tags]]
 ### BLE based (Gicisky/Picksmart)
 
 - 2.13" TFT
@@ -61,7 +60,7 @@ When adding a page, for the page title, please avoid using characters that could
 
 ## Hardware
 
-- Processor: [[ZBS243 (SEM9110) SoC|ZBS243-(SEM9110)-SoC]]
+- [[Processor: ZBS243 (SEM9110) SoC|ZBS243-(SEM9110)-SoC]]
 - [[NFC chip|NFC-Solum-2.9″-and-1.54″]]
 - [[Troubleshooting tags|Troubleshooting-Tags]]
 - [[Hardware mods for the tags|Hardware-mods]] to add a button or reed switch
@@ -85,7 +84,6 @@ When adding a page, for the page title, please avoid using characters that could
 
 - [[Image specifications|Image-specifications]]
 - [[Push external image|Image-upload]]
-- [[Pull external image|Image-pull]]
 - [[Home Assistant|Home-assistant]]
 
 ### Misc stuff
