@@ -29,10 +29,8 @@ P0.2 | MISO
 
 # Programming #
 <img width="300" src="https://github.com/jjwbruijn/OpenEPaperLink/assets/2544995/68c9b920-685c-49a5-aeb3-6157b03ef170"><br/>
-A jig to program this tag in can be found [here](https://github.com/jjwbruijn/OpenEPaperLink/blob/master/Hardware/Uncommon%20Tag%20Jigs/SLT-ES104.stl)
 
-
-# Original Firmware Files (dumped) # 
+# Original Firmware Files hash # 
 Version | Type     | MD5 (first 10kbyte) | Original Tag Mac (as written on case)| Note
 :------------------:|:----------:|:-------------:|:--------------:|:---------------:
-[???](https://github.com/jjwbruijn/OpenEPaperLink/blob/master/fw_dumps/__0-C8BA94FF03546A5B0-SLT-ES104.bin) | SLT-ES104 | 359B6E7FD250D327E585C951615F2A07 | C8BA94FF03546A5B0
+??? | SLT-ES104 | 359B6E7FD250D327E585C951615F2A07 | C8BA94FF03546A5B0
