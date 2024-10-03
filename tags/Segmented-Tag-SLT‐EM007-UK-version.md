@@ -16,8 +16,6 @@ Uses the same pinout as the SLT-EM104:<br/>
 <img width="300" src="https://user-images.githubusercontent.com/2544995/227795256-bb5df6d6-abe5-4b94-9b4d-4931053de64a.png"><br/>
 Be careful; the first column of pins carry EPD-waveforms, these are considered 'high' voltages for devices expecting logic level signals. Connecting these to a microcontroller might not end too well<br/>
 
-The jig for 'segmented' tag can be used for programming, which can be found [here](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/Hardware/OpenEPaperLink%20AP%20and%20Flasher/Jigs)
-
 ## Partial Schematic ##
 <img width="300" src="https://github.com/jjwbruijn/OpenEPaperLink/assets/2544995/63a2dea7-dcb6-4c13-bd82-4802888561e0"><br/>
 
@@ -34,7 +32,7 @@ P0.0 | SPI_CLK
 P0.1 | MOSI
 P0.2 | MISO 
 
-# Original Firmware Files (dumped) #
+# Original Firmware Files hash #
 Version | Type     | MD5 (first 10kbyte) | Original Tag Mac (as written on case)| Note
 :------------------:|:----------:|:-------------:|:--------------:|:---------------:
-[???](https://github.com/jjwbruijn/OpenEPaperLink/blob/master/fw_dumps/__0-840B2D904BB90131-SLT-EM007.bin) | SLT-EM007 | A27D978C48888FA045E8D3F90DC27029 | 840B2D904BB90131
+??? | SLT-EM007 | A27D978C48888FA045E8D3F90DC27029 | 840B2D904BB90131
