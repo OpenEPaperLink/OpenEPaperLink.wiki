@@ -52,8 +52,7 @@ You can flash the ESP32-C6 under the settings (cogwheel symbol) => Update button
 Plug in the USB os the C6 into your PC and visit https://install.openepaperlink.de/ , select Yellow AP again and flash again
 
 ## Case
-If you own a 3d-printer, there is an case for the Spaghetti AP: https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/Hardware/Spaghetti%20AP%20Case
-
+If you own a 3d-printer, there is an case for the Spaghetti AP: https://github.com/OpenEPaperLink/Hardware/tree/main/Spaghetti%20AP%20Case
 
 ## End
 Voila, you have your first Spaghetti AP "up and running", have fun with it.
