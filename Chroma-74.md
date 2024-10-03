@@ -36,7 +36,7 @@ All of the test points are on the top side of the PCB so there's no need to remo
 
 ## Chroma74 Programming Jig
 
-Discord user bimmi designed a handy [programming jig](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/Hardware/3D-Printed/chroma74_debug_jig.STL) for the Chroma74 which is particularly helpful if you have more than one that you want to flash.
+Discord user bimmi designed a handy [programming jig](https://github.com/OpenEPaperLink/Hardware/blob/main/3D-Printed/chroma74_debug_jig.STL) for the Chroma74 which is particularly helpful if you have more than one that you want to flash.
 
 <img src="https://github.com/user-attachments/assets/62954d47-2d34-43bc-b33d-6b3bc730fd17" width = 50%>
 
