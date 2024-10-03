@@ -11,7 +11,7 @@ SubGhz can be added to both the RS485 and CANFD versions of the T-Panel, but
 
 ## SubGhz Connections for LilyGo T-Panel S3
 
-<img src="https://github.com/user-attachments/assets/50d0effd-9505-4113-999b-fd9d69b5d015" width=50%>
+<a href="https://github.com/user-attachments/assets/50d0effd-9505-4113-999b-fd9d69b5d015"><img src="https://github.com/user-attachments/assets/50d0effd-9505-4113-999b-fd9d69b5d015" width=50%></a>
 
 NOTE: Pin 1 is the lower right hand pin looking at the back of the T-Panel
 with the USB connectors at bottom.
