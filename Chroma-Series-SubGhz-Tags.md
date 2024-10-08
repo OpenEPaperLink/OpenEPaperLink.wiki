@@ -34,6 +34,13 @@ Chromas are rare.
 
 ## Flashing CC1110 Based Chroma Tags
 
+
+> [!CAUTION]
+>The EPaper display is fragile and can be broken if you are not careful.<br>
+**NEVER** pry between between the display and the bezel to open the tag.<br><br>
+The display's cable is **GLUED** onto the main PCB and can separate with rough handling.<br>
+Try to minimize flexing of the cable while connecting the programmer.
+
 Unlike other tags the test points needed to flash custom firmware are not 
 accessible on Chroma tags without opening the case.  
 
@@ -43,23 +50,10 @@ should be easy to locate.
 The case is fairly easy to open and if it is opened carefully it is 
 unlikely to be damaged. 
 
-The EPaper display on the other hand is fragile and can be broken if you
-are not careful. **NEVER** pry between between the display and the bezel
-to open the tag.
-
 Carefully prying the white front away from the gray back starting at a 
 corner is the easiest.
 
-Finally the display's cable is **GLUED** onto the main PCB and can separate with rough handling.
-
-Try to minimize flexing of the cable while connecting the programmer.
-
-Early versions of firmware **may not support OTA** or it may be **unreliable** so
-would be **wise** to route the programming wires out of the case so that they can
-be easily accessed again when needed.
-
-After programming the case can be easily snaped back together.
-
+After programming the case can be easily snapped back together.
 
 ## Programmers
 
