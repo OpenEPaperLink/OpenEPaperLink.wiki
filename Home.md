@@ -1,96 +1,147 @@
+<div align="center" width="100%">
+
 # Welcome to the OpenEPaperLink wiki!
 
-This is an alternative firmware and protocol for the multiple Electronic Shelf Labels. It can be used to setup E-Paper tags and supply them with content.
+</div>
 
-The software in this project consists of two parts: Accesspoint-firmware and Tag firmware. Additionally, there are various hardware designs for accesspoints and flasher-interfaces to program the tags, preferably using programming jigs
+This is an alternative firmware and protocol for various Electronic Shelf Labels (*ESL*). It can be used to setup E-Paper (*EPD*) tags and supply them with content.
 
-While considerable effort has been spent researching all this, most of the information here has been gathered from the tags themselves, information in the FCC database, or extrapolated from other information. Since there are very few official sources of information, this is the best we could do. We probably got some stuff wrong.
+The software in this project consists of two parts:
+- [Firmware for Access Points (AP)](#access-points--ap-)
+- [Firmware for Tags](#Firmware)
 
-Please add additional information where possible!
+Additionally, there are various hardware designs for access points and flasher-interfaces to program tags, preferably using one of the many programming jigs.
+
+> [!CAUTION]
+> While considerable effort has been spent researching all of this, most of the information here has been gathered from the tags themselves, information in the FCC database, or extrapolated from other sources. Since there is very little information out there this is the best we can do. We probably got some stuff wrong ...
+
+<div align="center" width="100%">
+
+:godmode: **Please help and add additional information wherever possible** :godmode:
+
+</div>
 
 ## Editing the wiki
 
-Feel free to add any missing information or write any documentation, tips or tutorials.
-When adding a page, for the page title, please avoid using characters that could be illegal to use in file names, like `:` and `"`. Instead of `2.9"`, you can use the `2.9″`.
+Feel free to add missing information, write documentation, tips or tutorials.
+
+> [!IMPORTANT]
+> When adding a page, for the page title, please avoid using characters that could be illegal for use in a file name, like `:` or `"`. Instead of `2.9"`, use `2.9″`.
+
+***
 
 ## Tags
 
-### ZBS based (M2)
+### ZBS based (*M2*)
+
 - [[1.54″ ST-GR16000|1.54″‐1.6″-ST‐GR16000]]
+- [[2.7″ ST‐GR27000]]
 - [[2.9″ ST‐GR29000|2.9″-ST‐GR29000]]
 - [[2.9″ ST-GM29XXF Low Temp|2.9″-ST‐GM29XXF-Low-Temp]]
-- [[4.2″ ST GR42003N2|4.2″ ST GR42003N2]]
-- [[Segmented Tag SLT‐EM007 UK version|Segmented-Tag-SLT‐EM007-UK-version]]
-- [[Segmented Tag SLT‐EM104 EU‐DE version|Segmented-Tag-SLT‐EM104-EU‐DE-version]]
-- [[Segmented Tag SLT‐ES104 EU‐DE version|Segmented-Tag-SLT‐ES104-EU‐DE-version]]
+- [[2.9″ ST‐GM29MT1]]
+- [[4.2″ ST-GR42|4.2″-ST‐GR42]]
+- Segmented Display Tags
+  - [[SLT‐EM007 UK|Segmented-Tag-SLT‐EM007-UK-version]]
+  - [[SLT‐EM104 DE|Segmented-Tag-SLT‐EM104-EU‐DE-version]]
+  - [[SLT‐ES104 DE|Segmented-Tag-SLT‐ES104-EU‐DE-version]]
 
-### NRF based (M3)
+### nRF based (*M3*)
+
+- [[1.3” EL013H2WRD Peghook]]
 - [[2.2″ EL022H3WRA|2.2″ EL022H3WRA]]
-- [[2.9″-EL029H3WRA|2.9″-EL029H3WRA]]
+- [[2.9″ EL029H3WRA|2.9″-EL029H3WRA]]
 
-### CC1110 and CC1310 based SubGhz
+### CC1x10 (CC1110,CC1310) based (SubGhz)
+
 - [[2.9″ EL029D2WRA SubGHz|2.9″-EL029D2WRA-SubGHz]]
-- [[2.9″ Chroma-29|2.9″-Chroma-29]]
-- [[4.2″ Chroma-42|4.2″-Chroma-42]]
-- [[7.4″ Chroma 74|Chroma-74]]
-- [[Other Chroma Series Tags|Chroma-Series-SubGhz-Tags]]
+- [[Chroma Series SubGhz Tags]]
+  - [[2.1″ Chroma‐21]]
+  - [[2.9″ Chroma-29]]
+  - [[4.2″ Chroma-42]]
+  - [[7.4″ Chroma-74|Chroma 74]]
+
+<!-- 
 ### BLE based (Gicisky/Picksmart)
 
 - 2.13" TFT
 - 2.13" EPD
 - 2.9"  EPD
 - 4.2"  EPD
+-->
 
 ### Other
+
 - [[2.9″ EL029GSWRN|2.9″ EL029GSWRN]]
-- [[4.2″‐ST‐GR4200C|4.2″‐ST‐GR4200C]]
-- [[7.5″ ST‐GR750BN|7.5″ ST‐GR750BN]]
-- [[13.3″-EL133C2WRN|13.3″-EL133C2WRN]]
+- [[2.9″ Opticon BWRY EE‐293RY|Opticon 2.9″ BWRY EE‐293RY]]
+- [[4.2″ TG‐GR42|4.2″-TG‐GR42]]
 - [[7.4″ ST-GM7500N]]
+- [[7.5″ ST‐GR750BN|7.5″ ST‐GR750BN]]
+- [[13.3″ EL133C2WRN|13.3″-EL133C2WRN]]
 - [6" Pricer HD150](https://github.com/OpenEPaperLink/Hardware/tree/main/Modchip%20by%20stevew817#oepl-hardware-modchip-for-non-flashable-devices-by-stevew817)
 
-## Access Points
+***
 
-- [[Building an Access Point|Building-an-Access-Point]]
-- [[Beginners Guide for an easy to build Access Point (aka spaghetti AP)|Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP)]]
-- [[Access point pinouts|Access point pinouts]]
-- [[Troubleshooting Access Points|Troubleshooting-Access-Points]]
-- [[Zero-config Multiple Access Points|Multiple-Access-Points]]
-- [[Adding an SD card to NanoAP|Adding an SD card]]
+## Access Points (AP)
 
-## Hardware
+- [[Building an AP|Building-an-Access-Point]]
+- [[AP Beginners Guide aka "Spaghetti AP"|Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP)]]
+- [[AP pinouts|Access point pinouts]]
+- [[AP Troubleshooting|Troubleshooting-Access-Points]]
+- [[Zero-Config multiple APs|Multiple-Access-Points]]
+- [[NanoAP: add SD card|Adding an SD card]]
 
-- [[Processor: ZBS243 (SEM9110) SoC|ZBS243-(SEM9110)-SoC]]
-- [[NFC chip|NFC-Solum-2.9″-and-1.54″]]
-- [[Troubleshooting tags|Troubleshooting-Tags]]
-- [[Hardware mods for the tags|Hardware-mods]] to add a button or reed switch
+### SubGHz and Bluetooth
 
-## Usage
-### Firmware
-- [[Firmware updates|Firmware-updates]]
-- [[Binary file nomenclature|Binary file nomenclature]]
-- [[M2 Tag Firmware changelog|M2 Tag Firmware changelog]]
-- [[M3 Tag Firmware changelog|M3 Tag Firmware changelog]]
-- [[Using your own fork with OTA updates|Using your own fork with OTA updates]]
+- [[BLE only AP]]
+- [[AP SubGhz Config|SubGhz-AP-Configuration]]
+- [[Adding SubGhz support to LilyGo T‐Panel AP]]
+- [[Generic CC1101 modules for SubGhz]]
+- [[Yellow AP with EByte CC1101 module]]
 
-### Images generated by esp32
+***
 
-- [[Google calendar & more|Google-Apps-Scripts]]
-- [[ICalendar/ICS calendar|ics-calendar]]
-- [[JSON template|Json-template]]
-- [[Uploading & Using Custom Fonts, with examples|Uploading & Using Custom Fonts, with examples]]
+## Information and Usage
 
-### User generated images 
-
-- [[Image specifications|Image-specifications]]
-- [[Push external image|Image-upload]]
-- [[Home Assistant|Home-assistant]]
-
-### Misc stuff
-- [[Troubleshooting usage|Troubleshooting-usage]]
 - [[Frequently Asked Questions|FAQ]]
-- [[Tag protocol timing|Tag protocol timing]]
-- [[RF protocol|RF protocol]]
-- [[RF‐wake|rf‐wake]]
-- [[LED control|Led control]]
-- [[Configuring SubGhz Channel on AP|SubGhz-AP-Configuration]]
+- [[Usage Troubleshooting|Troubleshooting-usage]]
+- [[Tag Troubleshooting|Troubleshooting-Tags]]
+
+### Firmware
+
+- [[Firmware Updates|Firmware-updates]]
+  - [[Binary File Nomenclature|Binary file nomenclature]]
+  - [[M2 Tag Firmware Changelog|M2 Tag Firmware changelog]]
+  - [[M3 Tag Firmware Changelog|M3 Tag Firmware changelog]]
+  - [[88MZ100 Changelog]]
+- [[Default settings for new Tags]]
+- [[Using your own fork with OTA updates|Using your own fork with OTA updates]]
+- [[Installing SubGhz Beta]]
+- [[88MZ100 Programming and interfacing]]
+
+### ESP32 Generated Images
+
+- [[Google Apps Scripts (Calendar, RSS, etc.)|Google-Apps-Scripts]]
+- [[ICS Calendar|ics-calendar]]
+- [[JSON Template|Json-template]]
+- [[Custom Fonts|Uploading & Using Custom Fonts, with examples]] (with examples)
+
+### User Generated Images
+
+- [[Image Specification|Image-specifications]]
+- [[Push External Images|Image-upload]]
+- [[Home Assistant|Home-assistant]]
+- [[Content cards]]
+
+### Misc Stuff
+
+- [[Tag Hardware Mods|Hardware-mods]] (e.g. add a button or reed switch)
+- [[Tag Protocol Timing|Tag protocol timing]]
+- [[nRF (M3) LED control|Led control]]
+- [[RF Protocol|RF protocol]]
+- [[RF Wake|rf‐wake]]
+
+#### Hardware
+
+- [[SoC ZBS243 (SEM9110)|ZBS243-(SEM9110)-SoC]]
+- [[NFC Chip|NFC-Solum-2.9″-and-1.54″]]
+
