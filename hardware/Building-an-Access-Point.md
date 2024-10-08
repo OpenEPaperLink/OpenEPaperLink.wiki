@@ -1,13 +1,13 @@
 ## Access Points
 
-An OpenEpaperLink installation consists of different epaper tags, wirelessly connected to one or more Access Points. An access point is made of a esp32-family MCU, and some device that can talk IEEE 802.15.4. This can be a ZBS243-based tag, or better, an esp32-C6.
+An OpenEpaperLink installation consists of different epaper tags, wirelessly connected to one or more Access Points. An access point is made of an esp32-family MCU and some device that can talk IEEE 802.15.4. This can be a ZBS243-based tag, or better, an esp32-C6.
 You can build one of the different access points models yourself, or you can order a kit or even a ready made one.
 
 If you want to ONLY use BLE based displays, you can use a single ESP32S3-N16R8 (Hanshow displays are NOT compatible with BLE only APs at the moment).
 
 ### AP Comparison table
 
-The following build environments are available. If you build one of these AP's, you can easily upload the firmware to your MCU via https://install.openepaperlink.de, and update new firmware releases over the air via the webinterface of the AP, without having to install Platform.io and Visual Studio Code. Also, you will find binaries of the firmware in the [releases](https://github.com/jjwbruijn/OpenEPaperLink/releases).
+The following build environments are available. If you build one of these APs, you can easily upload the firmware to your MCU via https://install.openepaperlink.de, and update new firmware releases over the air via the web interface of the AP, without having to install Platform.io and Visual Studio Code. Also, you will find binaries of the firmware in the [releases](https://github.com/jjwbruijn/OpenEPaperLink/releases).
 
 | name                   | BLE only AP     | Mini AP v2        | Nano AP       | Nano AP V2   | Yellow AP     | Mini AP v3 /<br>Mini AP v4  | AP and flasher | LilyGo<br>T-Panel S3 |
 | ---------------------- | ------------- | ----------------- | ------------- | ------------- | ----------- | -------------- |-------------- | - |
@@ -20,13 +20,13 @@ The following build environments are available. If you build one of these AP's, 
 | **maximum tag size**       | all BLE sizes  | any size          | any size      | any size      | any size      | any size      | any size       | any size |
 | **BLE display support**    | yes, only     | no                | no            | yes           | yes           | yes           | yes            | yes |
 | **design by**              |               | jelmer            | atc1441       | atc1441       | atc1441       | nic           | jelmer         | LilyGo |
-| **link/pcb/case design**             |  [more info](https://github.com/jjwbruijn/OpenEPaperLink/wiki/BLE-only-AP)       | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/OpenEPaperLink%20Mini%20AP)    | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/2.9-1.54%20NanoAP%20by%20ATC1441)          | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/S3_C6_NanoAP%20Case)          | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/Yellow%20AP%20by%20ATC1441)          | [more info](https://github.com/nlimper/Mini-AP-v4) | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/OpenEPaperLink%20AP%20and%20Flasher)           | [more info](https://www.lilygo.cc/products/t-panel-s3?_pos=1&_sid=f6ce2c79c&_ss=r)
-| **note**              | only supports BLE based tags | Not recommended because of the low amount of flash and ram | Not recommended because of the low amount of flash and ram |             |             | v4 includes interface to flash tags | Includes interface to flash tags    | Off the shelf commercial product |
+| **link/PCB/case design**             |  [more info](https://github.com/jjwbruijn/OpenEPaperLink/wiki/BLE-only-AP)       | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/OpenEPaperLink%20Mini%20AP)    | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/2.9-1.54%20NanoAP%20by%20ATC1441)          | [case design](https://github.com/OpenEPaperLink/Hardware/tree/main/S3_C6_NanoAP%20Case) [PCB design](https://github.com/OpenEPaperLink/Hardware/tree/main/S3_C6_NanoAP%20by%20ATC1441)          | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/Yellow%20AP%20by%20ATC1441)          | [more info](https://github.com/nlimper/Mini-AP-v4) | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/OpenEPaperLink%20AP%20and%20Flasher)           | [more info](https://www.lilygo.cc/products/t-panel-s3?_pos=1&_sid=f6ce2c79c&_ss=r)
+| **note**              | only supports BLE-based tags | Not recommended because of the low amount of flash and ram | Not recommended because of the low amount of flash and ram |             |             | v4 includes interface to flash tags | Includes interface to flash tags    | Off the shelf commercial product |
 
 ### Getting started video
 
-[This video](https://www.youtube.com/watch?v=Etonkolz9Bs) shows you step by step and in seperate sections how to start from scratch: 
-- Flash a custom firmware on the ZBS243 based E-Paper Price tags 
+[This video](https://www.youtube.com/watch?v=Etonkolz9Bs) shows you step by step and in separate sections how to start from scratch: 
+- Flash a custom firmware on the ZBS243-based E-Paper Price tags 
 - How to connect such a display to an ESP32 as Access point 
 - How to flash this Access Point 
 - How to use the OpenEPaperLink firmware to drive displays wireless and simple
@@ -50,15 +50,15 @@ https://www.youtube.com/watch?v=R-WRH9hXSpI
 ### Designing your own AP
 
 If you design your own AP, there are a few points to keep in mind:
-If you use the same components as an existing AP, try to use the same pinout if you want to have OTA. When using a ESP32-C6 as an AP, please copy the pinout of the Mini AP v3 or Yellow AP to be able to flash the ESP32-C6 via the other ESP32. Use a 16MB flash and 8MB ram ESP32-S3 module, other configurations are really hard to get working and will not get OTA. For the ESP32-C6, 4MB flash will do. The pinouts for the different build environments are listed [[on this page|Access-point-pinouts]]
+If you use the same components as an existing AP, try to use the same pinout if you want to have OTA. When using an ESP32-C6 as an AP, please copy the pinout of the Mini AP v3 or Yellow AP to be able to flash the ESP32-C6 via the other ESP32. Use a 16MB flash and 8MB ram ESP32-S3 module, other configurations are really hard to get working and will not get OTA. For the ESP32-C6, 4MB flash will do. The pinouts for the different build environments are listed [[on this page|Access-point-pinouts]]
 
 ### Why do I need an ESP32-S3 *and* a ESP32-C6?
 
-You would think the ESP32-C6 can do IEEE 801.15.4 as well as WiFi, but the catch is... not at the same time! Because the AP has to receive unsolicited messages from the tags, it need to listen in IEEE 801.15.4 mode continuesly. There's no way to do WiFi communication in parallel to this.(This section does not apply to the BLE only AP)
+You would think the ESP32-C6 can do IEEE 801.15.4 as well as WiFi, but the catch is... not at the same time! Because the AP has to receive unsolicited messages from the tags, it needs to listen in IEEE 801.15.4 mode continuously. There's no way to do WiFi communication in parallel to this. (This section does not apply to the BLE only AP)
 
 ### Can I use a Raspberry Pi and a CC2530 module
 
-In theory it's possible to skip the esp32 entirely and use a Raspberry Pi and a CC2530. But you will miss out on most the the cool features that are build in on the esp32-based AP's, like Zero-config Multi-AP's (to extend the reach using multiple access points) and json templates. A rudimentory implementation of the protocol is [here](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/ARM_Tag_FW/cc2531_OEPL). But it's much easier to use one of the esp32-flavours for the access point, so you can just push jpg's or json templates.
+In theory, it's possible to skip the esp32 entirely and use a Raspberry Pi and a CC2530. But you will miss out on most the the cool features that are built in on the esp32-based APs, like Zero-config Multi-APs (to extend the reach using multiple access points) and JSON templates. A rudimentary implementation of the protocol is [here](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/ARM_Tag_FW/cc2531_OEPL). But it's much easier to use one of the esp32-flavours for the access point, so you can just push jpg's or JSON templates.
 
 ### Primary ESP32 AP PlatformIO build configurations
 
@@ -84,8 +84,7 @@ It is only necessary to build the firmware from source if you want to modify it.
 
 The code for an AP's ESP32 processor is located in the ESP32_AP-Flasher/subdirectory.
 
-The ESP32 code is a PlatformIO project. If this doesn't mean anything to you see https://platformio.org/install for more information and instruction
-on now to install it.
+The ESP32 code is a PlatformIO project. If this doesn't mean anything to you see https://platformio.org/install for more information and instruction on how to install it.
 
 **NB:** If you run Ubuntu do **NOT** be tempted to install PlatformIO using apt-get, if you do a prehistoric version will be installed
 and nothing good will happen.
@@ -101,9 +100,9 @@ Note:  This command is run automatically by the upload target.
 ### Building and Flashing the Primary ESP32 file system
 
 If you have not previously flashed your AP using https://install.openepaperlink.de 
-you will need to flash both the file system as will as the firmware image.  
+you will need to flash both the file system as well as the firmware image.  
 
-Once flashed the you should **NOT** flash it again unless you want to clear 
+Once flashed you should **NOT** flash it again unless you want to clear 
 the data.
 
 You can build and flash the file system by running
@@ -149,7 +148,7 @@ pio run -e <environment> -t upload
 ### Building the ESP32-C6 Radio firmware from source
 Some APs use an esp32-c6 for a radio instead of a segmented tag. 
 
-It is only necessary to build the esp32-c6 firmware from source if you want to modify it.  Otherwise https://install.openepaperlink.de is the way to go!
+It is only necessary to build the esp32-c6 firmware from the source if you want to modify it. Otherwise, https://install.openepaperlink.de is the way to go!
 
 There are two versions of the C6 radio firmware, a ESP-IDF (Espressif IoT Development Framework) based located in the ARM_Tag_FW/OpenEPaperLink_esp32_C6_AP subdirectory and an Arduino based project located in the ARM_Tag_FW/Arduino_OpenEPaperLink_C6_AP directory.
 
@@ -162,13 +161,13 @@ When running the install script select the esp32c6 processor.
 
 Once you have IDF in your path you build the code by running idf.py build.
 
-If your AP has a serial port connection for the C6 the image is flash to the C6 via the serial port by running idf.py -p <Serial_Port> flash.
+If your AP has a serial port connection for the C6 the image is flashed to the C6 via the serial port by running idf.py -p <Serial_Port> flash.
 
-During development some flashing time can be saved by running idf.py -p <Serial_Port> app-flash.
+During development, some flashing time can be saved by running idf.py -p <Serial_Port> app-flash.
 
-Finally the debug serial port may be monitored by running idf.py -p <Serial_Port> monitor.
+Finally, the debug serial port may be monitored by running idf.py -p <Serial_Port> monitor.
 
-Multiple commands given to idf.py at one time.
+Multiple commands are given to idf.py at one time.
 
 For example to build the image, flash it and start monitoring the debug output:
 
