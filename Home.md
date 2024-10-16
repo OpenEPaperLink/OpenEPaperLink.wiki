@@ -7,7 +7,7 @@
 This is an alternative firmware and protocol for various Electronic Shelf Labels (*ESL*). It can be used to setup E-Paper (*EPD*) tags and supply them with content.
 
 The software in this project consists of two parts:
-- [Firmware for Access Points (AP)](#access-points--ap-)
+- [Firmware for Access Points (AP)](#access-points-ap)
 - [Firmware for Tags](#Firmware)
 
 Additionally, there are various hardware designs for access points and flasher-interfaces to program tags, preferably using one of the many programming jigs.
