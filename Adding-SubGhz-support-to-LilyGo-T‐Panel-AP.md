@@ -16,7 +16,7 @@ SubGhz can be added to both the RS485 and CANFD versions of the T-Panel, but
 NOTE: Pin 1 is the lower right hand pin looking at the back of the T-Panel
 with the USB connectors at bottom.
 
-|T-PANEL Pin | Signal | Usage | Ebyte<br>E07-400M10S<br>Pin |
+|T-PANEL Pin | Signal | Usage | Ebyte<br>E07-900M10S<br>Pin |
 | :-:        | :-:      | -     | :-: |
 | 1 | 5v | - | | |
 | 2 | 3.3v | Power | 9 |
