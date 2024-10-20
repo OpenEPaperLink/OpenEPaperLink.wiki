@@ -4,10 +4,10 @@ The [LilyGo T-Panel S3](https://www.lilygo.cc/products/t-panel-s3?_pos=1&_sid=f6
 Lilygo which can be used as an OEPL AP without modifications with 802.15.4 and Bluetooth based tags.
 
 Support for SubGhz tags can be added by connecting an CC1101 module to
-the T-Panel via the H2 expansion port accessable externally.  
+the T-Panel via the H2 expansion port accessible externally.  
 
 SubGhz can be added to both the RS485 and CANFD versions of the T-Panel, but 
-**NOT** the "Lite" version since it does include have the H2 expansion port.
+**NOT** the "Lite" version since it does not include the H2 expansion port.
 
 ## SubGhz Connections for LilyGo T-Panel S3
 
