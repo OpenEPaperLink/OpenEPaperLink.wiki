@@ -8,6 +8,9 @@ Opticon 2.1″ BWRY EE‐214RY
 * 250x122px BWRY E-Paper display
 * LED
 
+![image](https://github.com/user-attachments/assets/f08fdb24-a981-41ab-a928-939929059946)
+
+
 ![image](https://github.com/user-attachments/assets/8da382b8-9b47-48dc-9790-b8a7cefd5ea5)
 ![image](https://github.com/user-attachments/assets/39dc692d-494d-4b5c-b8a6-c70e374569ba)
 
