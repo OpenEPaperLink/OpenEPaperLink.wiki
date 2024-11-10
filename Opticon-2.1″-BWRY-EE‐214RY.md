@@ -1,7 +1,6 @@
-## THIS TAG IS NOT (YET) SUPPORTED! ##
-
-
 Opticon 2.1″ BWRY EE‐214RY
+
+For support, check out https://github.com/OpenEPaperLink/Tag_FW_Opticon
 
 * 96kbyte CC2533 6kbyte RAM
 * 1Mbyte Flash
