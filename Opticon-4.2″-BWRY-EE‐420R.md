@@ -1,10 +1,5 @@
 
-
-
-## THIS TAG IS NOT (YET) SUPPORTED! ##
-
-
-Opticon 4.2″ BWRY EE‐420R
+# Opticon 4.2″ BWRY EE‐420R
 
 * 96kbyte CC2533 6kbyte RAM
 * 1Mbyte Flash
