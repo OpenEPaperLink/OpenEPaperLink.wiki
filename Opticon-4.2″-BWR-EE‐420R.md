@@ -1,9 +1,9 @@
 
-# Opticon 4.2″ BWRY EE‐420R
+# Opticon 4.2″ BWR EE‐420R
 
 * 96kbyte CC2533 6kbyte RAM
 * 1Mbyte Flash
-* 400x300px BWRY E-Paper display
+* 400x300px BWR E-Paper display
 
 [EE-420R Spec Manual.pdf](https://github.com/user-attachments/files/17623358/EE-420R.Spec.Manual.pdf)
 
