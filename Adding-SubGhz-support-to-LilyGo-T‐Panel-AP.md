@@ -26,9 +26,12 @@ with the USB connectors at bottom.
 | 6 | IO25 | MISO | 16 |
 | 7 | IO22 | GDO2 | 14 |
 | 8 | IO02 | GDO0 | 15 |
-| 9 | IO08 | CSn| | 19 | 
-| 10 | IO00 | SCLK | 18 |
-| 11 | IO11 |  |  |
-| 12 | IO01 | MOSI | 17 |
-| 13 | IO10 | | | 
-| 14 | IO14 | | |
+| 9 | IO08 | CSn | 19 | 
+| 10 | IO03 | SCLK | 18 |
+| 11 | IO11 | MOSI | 17|
+| 12 | IO00 | | |
+| 13 | IO10 | | |
+| 14 | IO01 | | |
+| 15 | IO14 | | |
+| 16 | IO13 | | | 
+
