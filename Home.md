@@ -69,6 +69,10 @@ Feel free to add missing information, write documentation, tips or tutorials.
 - 4.2"  EPD
 -->
 
+### TLSR based (Hanshow)
+
+- [[1.54″-Nebular‐154R‐N]]
+
 ### Other
 
 - [[2.9″ EL029GSWRN|2.9″ EL029GSWRN]]
