@@ -1,3 +1,7 @@
+**NB: The SubGhz beta is no longer needed.**
+
+**SubGhz works "out of the box" for releases 2.70 and later.**
+
 Here is the procedure for installing the SubGhz Beta
 
 1. Update the Yellow (aka Mini V3) or Mini V4 AP to the latest release.
