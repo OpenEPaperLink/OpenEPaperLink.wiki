@@ -19,9 +19,6 @@ SubGhz can be added to both the RS485 and CANFD versions of the T-Panel, but
 An CC1101 module can be connected to the H2 expansion port using a 16 pin 
 ribbon cable with a 1.27mm / 0.05" pin spacing.
 
-NOTE: Pin 1 is the lower right hand pin looking at the back of the T-Panel
-with the USB connectors at bottom.
-
 |T-PANEL Pin | Signal | Usage | Ebyte<br>E07-900M10S<br>Pin |
 | :-:        | :-:      | -     | :-: |
 | 1 | 5v | - | | |
@@ -42,4 +39,9 @@ with the USB connectors at bottom.
 | 16 | IO13 | | | 
 
 An PCB is planned to replace the need for spaghetti wiring.
+
+NOTE: Pin 1 is the lower right hand pin looking at the back of the T-Panel
+with the USB connectors at bottom.
+
+![T-panel_subghz_back](https://github.com/user-attachments/assets/c40cc977-f5ce-417f-8b61-00711d096f4b)
 
