@@ -1,4 +1,4 @@
-**NB: SubGhz support is NOT functional in the current release, but Beta binaries are available.**
+**NB: SubGhz support is NOT functional in the current release, but Beta binaries are available [here](https://github.com/skiphansen/OpenEPaperLink/releases).**
 
 The [LilyGo T-Panel S3](https://www.lilygo.cc/products/t-panel-s3?_pos=1&_sid=f6ce2c79c&_ss=r) is a standard off the shelf product from 
 Lilygo which can be used as an OEPL AP without modifications with 802.15.4 and Bluetooth based tags.
