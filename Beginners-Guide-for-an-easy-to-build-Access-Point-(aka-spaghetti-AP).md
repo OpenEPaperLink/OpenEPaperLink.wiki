@@ -54,6 +54,10 @@ Plug in the USB os the C6 into your PC and visit https://install.openepaperlink.
 ## Case
 If you own a 3d-printer, there is an case for the Spaghetti AP: https://github.com/OpenEPaperLink/Hardware/tree/main/Spaghetti%20AP%20Case
 
+## SubGhz support
+
+See [[Yellow-AP-with-EByte-CC1101-module]] and [SubGhz Connections For C6 Based APs](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Access-point-pinouts#sugghz-connections-for-c6-based-aps) for information on adding a CC1101 module to the AP to provide support for SubGhz tags.
+
 ## End
 Voila, you have your first Spaghetti AP "up and running", have fun with it.
 
