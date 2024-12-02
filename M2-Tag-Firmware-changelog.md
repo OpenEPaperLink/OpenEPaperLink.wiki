@@ -1,3 +1,17 @@
+## v0029 - G5 compression ##
+Many thanks to [@Larry Bank](https://github.com/bitbank2) for his awesome work making [compression](https://github.com/bitbank2/bb_epaper/blob/main/src/Group5.cpp) possible on such a limited target. Check out his many useful [repositories!](https://github.com/bitbank2?tab=repositories)
+
+This version introduces optional G5 compression for image transfers. Depending on the image content, the image transfer size can be reduced substantially, especially when no dithering is used in the transferred image.
+
+- G5 image compression now supported (datatypes 0x31 and 0x32)
+- Added compatibility for compiling the tag firmware with SDCC v4.4.0
+- Fixed memory issue where memory would become corrupted during sleep
+- Block transfers are now shortened where possible, reducing battery consumption
+- Fixed transferbuffers are replaced by dynamic allocation
+- Custom LUT transfers have been removed to save flash space
+- Split tag UI definitions up into different files
+- Added compatibility for 2.2" and 2.6" M2 tags
+
 ## v0028 - Slideshow bugfix ##
 Since this fix isn't really important for most users, this version isn't added to auto-update.
 - Fixed a bug where a the settings wouldn't be kept properly after entering slideshow mode
