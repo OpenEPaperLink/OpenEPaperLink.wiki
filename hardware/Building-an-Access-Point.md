@@ -58,7 +58,7 @@ You would think the ESP32-C6 can do IEEE 801.15.4 as well as WiFi, but the catch
 
 ### Can I use a Raspberry Pi and a CC2530 module
 
-In theory, it's possible to skip the esp32 entirely and use a Raspberry Pi and a CC2530. But you will miss out on most the the cool features that are built in on the esp32-based APs, like Zero-config Multi-APs (to extend the reach using multiple access points) and JSON templates. A rudimentary implementation of the protocol is [here](https://github.com/jjwbruijn/OpenEPaperLink/tree/master/ARM_Tag_FW/cc2531_OEPL). But it's much easier to use one of the esp32-flavours for the access point, so you can just push jpg's or JSON templates.
+In theory, it's possible to skip the esp32 entirely and use a Raspberry Pi and a CC2530. But you will miss out on most the the cool features that are built in on the esp32-based APs, like Zero-config Multi-APs (to extend the reach using multiple access points) and JSON templates. A rudimentary implementation of the protocol is [here](https://github.com/OpenEPaperLink/Radio_AP_Other/tree/main/cc2531_OEPL). But it's much easier to use one of the esp32-flavours for the access point, so you can just push jpg's or JSON templates.
 
 ### Primary ESP32 AP PlatformIO build configurations
 
