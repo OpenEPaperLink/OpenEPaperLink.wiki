@@ -148,7 +148,7 @@ pio run -e <environment> -t upload
 ### Building the ESP32-C6 Radio firmware from source
 Some APs use an esp32-c6 for a radio instead of a segmented tag. 
 
-It is only necessary to build the esp32-c6 firmware from the source if you want to modify it. Otherwise, https://install.openepaperlink.de is the way to go!
+It is only necessary to build the esp32-c6 firmware from the source if you want to modify it. 
 
 There are two versions of the C6 radio firmware, a ESP-IDF (Espressif IoT Development Framework) based located in the ARM_Tag_FW/OpenEPaperLink_esp32_C6_AP subdirectory and an Arduino based project located in the ARM_Tag_FW/Arduino_OpenEPaperLink_C6_AP directory.
 
@@ -161,11 +161,15 @@ When running the install script select the esp32c6 processor.
 
 Once you have IDF in your path you build the code by running idf.py build.
 
-If your AP has a serial port connection for the C6 the image is flashed to the C6 via the serial port by running idf.py -p <Serial_Port> flash.
+## Flashing the ESP32-C6 Radio firmware
 
-During development, some flashing time can be saved by running idf.py -p <Serial_Port> app-flash.
+If your AP does not have a separate serial port for the C6 then the C6 must be
+flashed using the Web GUI's firmware update tab, see [flashing the esp32-c6](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Beginners-Guide-for-an-easy-to-build-Access-Point-%28aka-spaghetti-AP%29#flashing-the-esp32-c6) for details. 
+Otherwise the C6 can be flashed by running ```idf.py -p <Serial_Port> flash```.
 
-Finally, the debug serial port may be monitored by running idf.py -p <Serial_Port> monitor.
+During development, some flashing time can be saved by running ```idf.py -p <Serial_Port> app-flash```.
+
+Finally, the debug serial port may be monitored by running ```idf.py -p <Serial_Port> monitor```.
 
 Multiple commands are given to idf.py at one time.
 
@@ -196,3 +200,4 @@ Saved PC:0x40022d86
 0x40022d86: uart_tx_one_char3 in ROM
 ...
 ```
+
