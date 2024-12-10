@@ -87,6 +87,7 @@ A text, bounded by a box. The text flows to the next lines (breaking on spaces, 
 * `{ "textbox": [x, y, w, h, "text", "fontname" }`
 * `{ "textbox": [x, y, w, h, "text", "fontname", color ] }`
 * `{ "textbox": [x, y, w, h, "text", "fontname", color, line height] }`
+* `{ "textbox": [x, y, w, h, "text", "fontname", color, line height, alignment] }`
 
 Default `line height` = 1. Try values like `1.25` for a slightly bigger line spacing.
 
@@ -107,7 +108,7 @@ Default `line height` = 1. Try values like `1.25` for a slightly bigger line spa
  - `"fontname"`: Name of font -> see `Fonts` section further down
  - `size`: Font size
  - `color`: see below
- - `alignment`: One of `0` (left), `1` (center) and `2` (right)
+ - `alignment`: One of `0` (left), `1` (center) and `2` (right) (note that the x,y coordinates are also from the top left/center/rightmost point depending on the chosen alignment)
 
 > When entering coordinates, take note of the following: The small bitmap fonts have their origin at the left bottom corner. The vlw bitmap fonts have their origin at the top left. And the origin of the truetype fonts is as much as possible at the baseline, but that can differ depending on the font. So, it's a bit trial and error.
 
@@ -120,6 +121,11 @@ Default `line height` = 1. Try values like `1.25` for a slightly bigger line spa
 * 4 or "lightgray" (uses pattern dither, not suitable for small fonts)
 * 5 or "darkgray" (uses pattern dither, not suitable for small fonts)
 * 6 or "pink" (uses pattern dither, not suitable for small fonts)
+* 7 or "brown"
+* 8 or "green"
+* 9 or "blue"
+* 10 or "orange"
+* "#rrggbb" for a custom color
 
 ## Fonts
 
@@ -151,4 +157,4 @@ It is possible to rotate the complete display:
 
 `{ "rotate": 0 }`
 
-The possible Values are 0 for default orintation, 1 for 90° , 2 for 180° and 3 for 270°
+The possible Values are 0 for default orientation, 1 for 90° , 2 for 180° and 3 for 270°
