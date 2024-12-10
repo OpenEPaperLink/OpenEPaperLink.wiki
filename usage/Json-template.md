@@ -102,6 +102,7 @@ Default `line height` = 1. Try values like `1.25` for a slightly bigger line spa
 * `{ "image": [filename, x, y] }`
 
 Places a JPG image (RGB, so no grayscale (can be tricky in some graphic software), baseline (non progressive)), located on the flash partition. The image cannot be scaled, so upload it the right size. It can be any size smaller than the tag, for example an icon. `{ "image": ["/testicon.jpg", 200, 50] }`
+Tip: use an image with fixed design elements for the background, and fill in any other data using the json commands.
 
 ## Parameters
  - `x`: X pixel coordinate (`x1`, `x2` and `x3` being multiple positions)
