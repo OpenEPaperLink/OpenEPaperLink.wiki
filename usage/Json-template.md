@@ -93,7 +93,8 @@ Default `line height` = 1. Try values like `1.25` for a slightly bigger line spa
 
 ## Graphics
 * `{ "box": [x, y, width, height, color] }`
-* `{ "rbox": [x, y, width, height, corner-radius, color] }`
+* `{ "box": [x, y, width, height, color, bordercolor, borderwidth] }`
+* `{ "rbox": [x, y, width, height, corner-radius, color, bordercolor, borderwidth] }`
 * `{ "line": [x1, y1, x2, y2, color] }`
 * `{ "triangle": [x1, y1, x2, y2, x3, y3, color] }`
 * `{ "circle": [x, y, radius, color] }`
@@ -113,6 +114,7 @@ Tip: use an image with fixed design elements for the background, and fill in any
  - `"fontname"`: Name of font -> see `Fonts` section further down
  - `size`: Font size
  - `color`: see below
+ - `bordercolor`, `borderwidth`: color and width of the border around the textbox
  - `alignment`: One of `0` (left), `1` (center) and `2` (right) (note that the x,y coordinates are also from the top left/center/rightmost point depending on the chosen alignment)
 
 > When entering coordinates, take note of the following: The small bitmap fonts have their origin at the left bottom corner. The vlw bitmap fonts have their origin at the top left. And the origin of the truetype fonts is as much as possible at the baseline, but that can differ depending on the font. So, it's a bit trial and error.
