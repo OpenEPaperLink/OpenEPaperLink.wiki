@@ -94,6 +94,7 @@ Default `line height` = 1. Try values like `1.25` for a slightly bigger line spa
 ## Graphics
 * `{ "box": [x, y, width, height, color] }`
 * `{ "box": [x, y, width, height, color, bordercolor, borderwidth] }`
+* `{ "rbox": [x, y, width, height, corner-radius, color] }`
 * `{ "rbox": [x, y, width, height, corner-radius, color, bordercolor, borderwidth] }`
 * `{ "line": [x1, y1, x2, y2, color] }`
 * `{ "triangle": [x1, y1, x2, y2, x3, y3, color] }`
