@@ -84,6 +84,7 @@ Feel free to add missing information, write documentation, tips or tutorials.
 ## Access Points (AP)
 
 - [[Building an AP|Building-an-Access-Point]]
+- [[LilyGo-T‐Panel-AP]]
 - [[AP Beginners Guide aka "Spaghetti AP"|Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP)]]
 - [[AP pinouts|Access point pinouts]]
 - [[AP Troubleshooting|Troubleshooting-Access-Points]]
@@ -94,7 +95,7 @@ Feel free to add missing information, write documentation, tips or tutorials.
 
 - [[BLE only AP]]
 - [[AP SubGhz Config|SubGhz-AP-Configuration]]
-- [[Adding SubGhz support to LilyGo T‐Panel AP]]
+- [[Adding SubGhz support to LilyGo T‐Panel AP|LilyGo-T‐Panel-AP#subghz-support]]
 - [[Generic CC1101 modules for SubGhz]]
 - [[Yellow AP with EByte CC1101 module]]
 
