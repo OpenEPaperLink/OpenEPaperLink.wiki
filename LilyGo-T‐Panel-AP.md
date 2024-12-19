@@ -1,13 +1,15 @@
-**NB: SubGhz support is NOT functional in the current release, but Beta binaries are available [here](https://github.com/skiphansen/OpenEPaperLink/releases).**
-
 The [LilyGo T-Panel S3](https://www.lilygo.cc/products/t-panel-s3?_pos=1&_sid=f6ce2c79c&_ss=r) is a standard off the shelf product from 
 Lilygo which can be used as an OEPL AP without modifications with 802.15.4 and Bluetooth based tags.
 
+>[!IMPORTANT]
+> The "Lite" version of the T-Panel does can not be used as an OEPL AP since it lacks a ESP32-H2 processor.
+
+## SubGhz support
+
+**NB: SubGhz support is NOT functional in the current release, but Beta binaries are available [here](https://github.com/skiphansen/OpenEPaperLink/releases).**
+
 Support for SubGhz tags can be added by connecting an CC1101 module to
 the T-Panel via the H2 expansion port accessible externally.  
-
-SubGhz can be added to both the RS485 and CANFD versions of the T-Panel, but 
-**NOT** the "Lite" version since it does not include the H2 expansion port.
 
 ![T-panel_subghz](https://github.com/user-attachments/assets/c0ce7d0d-70e8-4aac-958c-d57753e8509b)
 
