@@ -1,5 +1,8 @@
 ## Access Points
 
+> [!IMPORTANT]
+> Release [2.75](https://github.com/OpenEPaperLink/OpenEPaperLink/releases/tag/2.75) was the last release that supported ESP32-S2 based APs or ESP32-S3 APs with less than 16Mb flash and 8MB RAM.
+
 An OpenEpaperLink installation consists of different epaper tags, wirelessly connected to one or more Access Points. An access point is made of an esp32-family MCU and some device that can talk IEEE 802.15.4. This can be a ZBS243-based tag, or better, an esp32-C6.
 You can build one of the different access points models yourself, or you can order a kit or even a ready made one.
 
