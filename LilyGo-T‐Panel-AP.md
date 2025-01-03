@@ -2,7 +2,7 @@ The [LilyGo T-Panel S3](https://www.lilygo.cc/products/t-panel-s3?_pos=1&_sid=f6
 Lilygo which can be used as an OEPL AP without modifications with 802.15.4 and Bluetooth based tags.
 
 >[!IMPORTANT]
-> The "Lite" version of the T-Panel does can not be used as an OEPL AP since it lacks a ESP32-H2 processor.
+> The "Lite" version of the T-Panel can not be used as an OEPL AP since it lacks a ESP32-H2 processor.
 
 ## SubGhz support
 
