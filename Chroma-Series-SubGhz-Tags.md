@@ -1,4 +1,3 @@
-
 ![Chroma_family](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/88627353-758e-4dc9-a29d-782c2b5e9646)
 
 ## Displaydata Chroma Series Tag Specs
@@ -195,4 +194,8 @@ exception of the last character.
 Since the OEPL uses the 8 byte extended address specified by [IEEE 802.15.4](https://github.com/fanqh/document/blob/master/802.15.4-2006.pdf) 
 and the serial number is only 6 bytes the most significant 2 bytes of the
 extended address are fixed (0x44 0x67).
+
+## Source code
+
+https://github.com/OpenEPaperLink/Tag_FW_Chroma
 
