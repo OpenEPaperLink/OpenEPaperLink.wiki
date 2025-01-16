@@ -17,6 +17,8 @@ modules.
 
 ## ATC1441's TLSR RF coprocessor
 
+<a href="https://github.com/user-attachments/assets/ad416af8-2613-483a-9588-7118470c9f39"><img src="https://github.com/user-attachments/assets/ad416af8-2613-483a-9588-7118470c9f39" width = 50%></a>
+
 Parts:
 1. TB03F TLSR Module
 2. AMS1117 3.3V Regulator
@@ -31,7 +33,7 @@ In the future a programmer might be added to the OEPL AP.
 
 > [!IMPORTANT]
 > The RF coprocessor should not be connected to the Guifion module while 
-flashing since the RXD pin of the ESP32-S3 is needed for flashing via USB.
+flashing since the RXD pin of the ESP32-S3 is needed for flashing via USB and is also used by the coprocessor.
 
 Firmware is available [here](https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/TLSR) 
 and PCB Gerber files are available [here](https://github.com/OpenEPaperLink/Hardware/tree/main/4inch%20AP%20by%20ATC1441).
