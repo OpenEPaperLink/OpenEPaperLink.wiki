@@ -1,4 +1,4 @@
-A "4inch AP" can be built by adding a RF coprocessor module to a 
+[A "4inch AP" can be built by adding a RF coprocessor module to a 
 [Guifion ESP32-4848S040 ESP32-S3 module](https://s.click.aliexpress.com/e/_onbIed5) via the 6 pin connection on the back.
 
 The Guifion module is basically a LilygoT-Panel without the H2 and is a lot less expensive.
@@ -20,7 +20,7 @@ Parts:
 2. AMS1117 3.3V Regulator
 3. Pin header Male 2x4 or 2*1x4 2.54mm
 
-<a href="https://github.com/user-attachments/assets/26cc51ab-d35d-44a9-92a7-bf2b60e7e5f3"><img src="https://github.com/user-attachments/assets/26cc51ab-d35d-44a9-92a7-bf2b60e7e5f3" width = 50%></a>
+<a href="https://github.com/user-attachments/assets/5d4caa3d-6e1b-4d26-a540-e51193712cb3"><img src="https://github.com/user-attachments/assets/5d4caa3d-6e1b-4d26-a540-e51193712cb3" width = 50%></a>
 
 Flashing of the TLSR module needs to be done via the good old UART Method as 
 any other TLSR Txd to SWS.
@@ -40,3 +40,4 @@ snip of the extra pins height after building the PCB.
 <a href="https://github.com/user-attachments/assets/6070f7c4-6481-4186-b8d8-94dc1975c264" ><img src="https://github.com/user-attachments/assets/6070f7c4-6481-4186-b8d8-94dc1975c264" width=50%>
 <a href="https://github.com/user-attachments/assets/bef52073-b20b-4a69-91da-09a6b7bf2319" ><img src="https://github.com/user-attachments/assets/bef52073-b20b-4a69-91da-09a6b7bf2319" width=50%>
 <a href="https://github.com/user-attachments/assets/9b3ea7a9-e535-40d0-857d-9043669875b2" ><img src="https://github.com/user-attachments/assets/9b3ea7a9-e535-40d0-857d-9043669875b2" width=50%>
+](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/4inch-AP)
