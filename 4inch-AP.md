@@ -35,7 +35,7 @@ In the future a programmer might be added to the OEPL AP.
 > The RF coprocessor should not be connected to the Guifion module while 
 flashing since the RXD pin of the ESP32-S3 is needed for flashing via USB and is also used by the coprocessor.
 
-Firmware is available [here](https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/TLSR) 
+TLSR Firmware is available [here](https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/TLSR) 
 and PCB Gerber files are available [here](https://github.com/OpenEPaperLink/Hardware/tree/main/4inch%20AP%20by%20ATC1441).
 
 For the best fit it is best to remove the spacer from the 2.54mm header and 
