@@ -1,5 +1,5 @@
-[A "4inch AP" can be built by adding a RF coprocessor module to a 
-[Guifion ESP32-4848S040 ESP32-S3 module](https://s.click.aliexpress.com/e/_onbIed5) via the 6 pin connection on the back.
+## "4inch AP" can be built by adding a RF coprocessor module to a 
+[Guifion ESP32-4848S040 ESP32-S3 module](https://s.click.aliexpress.com/e/_onbIed5) via the 8 pin connection on the back.
 
 The Guifion module is basically a LilygoT-Panel without the H2 and is a lot less expensive.
 
