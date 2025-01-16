@@ -38,7 +38,7 @@ flashing since the RXD pin of the ESP32-S3 is needed for flashing via USB and is
 Firmware is available [here](https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/TLSR) 
 and PCB Gerber files are available [here](https://github.com/OpenEPaperLink/Hardware/tree/main/4inch%20AP%20by%20ATC1441).
 
-For the best fit it is best to remove the spacer from the 2.54" header and 
+For the best fit it is best to remove the spacer from the 2.54mm header and 
 snip of the extra pins height after building the PCB.
 
 <a href="https://github.com/user-attachments/assets/6070f7c4-6481-4186-b8d8-94dc1975c264" ><img src="https://github.com/user-attachments/assets/6070f7c4-6481-4186-b8d8-94dc1975c264" width=50%>
