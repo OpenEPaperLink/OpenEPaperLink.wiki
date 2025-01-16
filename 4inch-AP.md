@@ -40,4 +40,3 @@ snip of the extra pins height after building the PCB.
 <a href="https://github.com/user-attachments/assets/6070f7c4-6481-4186-b8d8-94dc1975c264" ><img src="https://github.com/user-attachments/assets/6070f7c4-6481-4186-b8d8-94dc1975c264" width=50%>
 <a href="https://github.com/user-attachments/assets/bef52073-b20b-4a69-91da-09a6b7bf2319" ><img src="https://github.com/user-attachments/assets/bef52073-b20b-4a69-91da-09a6b7bf2319" width=50%>
 <a href="https://github.com/user-attachments/assets/9b3ea7a9-e535-40d0-857d-9043669875b2" ><img src="https://github.com/user-attachments/assets/9b3ea7a9-e535-40d0-857d-9043669875b2" width=50%>
-(https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/4inch-AP)
