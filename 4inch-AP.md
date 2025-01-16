@@ -32,7 +32,7 @@ any other TLSR Txd to SWS.
 In the future a programmer might be added to the OEPL AP.
 
 > [!IMPORTANT]
-> The RF coprocessor should not be connected to the Guifion module while 
+> The RF coprocessor should not be connected to the Guition module while 
 flashing since the RXD pin of the ESP32-S3 is needed for flashing via USB and is also used by the coprocessor.
 
 TLSR Firmware is available [here](https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/TLSR) 
