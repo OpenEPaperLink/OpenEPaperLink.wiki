@@ -20,7 +20,7 @@ modules.
 <a href="https://github.com/user-attachments/assets/ad416af8-2613-483a-9588-7118470c9f39"><img src="https://github.com/user-attachments/assets/ad416af8-2613-483a-9588-7118470c9f39" width = 50%></a>
 
 Parts:
-1. TB03F TLSR Module
+1. [TB03F TLSR Module](https://www.lcsc.com/product-detail/Bluetooth-Modules_Ai-Thinker-TB-03F-AT_Mesh_C2764070.html)
 2. AMS1117 3.3V Regulator
 3. Pin header Male 2x4 or 2*1x4 2.54mm
 
