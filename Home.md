@@ -85,6 +85,7 @@ Feel free to add missing information, write documentation, tips or tutorials.
 
 - [[Building an AP|Building-an-Access-Point]]
 - [[LilyGo-T‐Panel-AP]]
+- [[4inch-AP]]
 - [[AP Beginners Guide aka "Spaghetti AP"|Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP)]]
 - [[AP pinouts|Access point pinouts]]
 - [[AP Troubleshooting|Troubleshooting-Access-Points]]
