@@ -24,36 +24,16 @@ The following build environments are available. If you build one of these APs, y
 | **BLE display support**    | yes, only     | no                | no            | yes           | yes           | yes           | yes            | yes |
 | **design by**              |               | jelmer            | atc1441       | atc1441       | atc1441       | nic           | jelmer         | LilyGo |
 | **link/PCB/case design**             |  [more info](https://github.com/jjwbruijn/OpenEPaperLink/wiki/BLE-only-AP)       | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/OpenEPaperLink%20Mini%20AP)    | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/2.9-1.54%20NanoAP%20by%20ATC1441)          | [case design](https://github.com/OpenEPaperLink/Hardware/tree/main/S3_C6_NanoAP%20Case) [PCB design](https://github.com/OpenEPaperLink/Hardware/tree/main/S3_C6_NanoAP%20by%20ATC1441) | [case design](https://github.com/OpenEPaperLink/Hardware/tree/main/Yellow%20AP%20Case) [PCB design](https://github.com/OpenEPaperLink/Hardware/tree/main/Yellow%20AP%20by%20ATC1441) | [more info](https://github.com/nlimper/Mini-AP-v4) | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/OpenEPaperLink%20AP%20and%20Flasher)           | [more info](https://www.lilygo.cc/products/t-panel-s3?_pos=1&_sid=f6ce2c79c&_ss=r)
-| **note**              | only supports BLE-based tags | Not recommended because of the low amount of flash and ram | Not recommended because of the low amount of flash and ram |             |             | v4 includes interface to flash tags | Includes interface to flash tags    | Off the shelf commercial product |
-
-### Getting started video
-
-[This video](https://www.youtube.com/watch?v=Etonkolz9Bs) shows you step by step and in separate sections how to start from scratch: 
-- Flash a custom firmware on the ZBS243-based E-Paper Price tags 
-- How to connect such a display to an ESP32 as Access point 
-- How to flash this Access Point 
-- How to use the OpenEPaperLink firmware to drive displays wireless and simple
-
-You can skip many of the steps in the video if you buy tags with pre-flashed firmware, and a ready made access point.
-
-### Example: homemade access point with enameled copper wire  
-If you want to make your own AP without using one of the available ready-made options, you can do this by soldering some wires to a [[segmented tag|Segmented-Tag-SLT-EM007-UK-version]]
-
-[<img width="250" src="https://github.com/jjwbruijn/OpenEPaperLink/assets/16150580/746d78a4-6981-4676-a377-5b691b001f51">](https://github.com/jjwbruijn/OpenEPaperLink/assets/16150580/746d78a4-6981-4676-a377-5b691b001f51) 
-
-Simplified circuit diagram
-
-[<img width="450" alt="circuit" src="https://github.com/jjwbruijn/OpenEPaperLink/assets/16150580/3c38d0bf-c650-4c6f-8228-0183afe6c1ba">](https://github.com/jjwbruijn/OpenEPaperLink/assets/16150580/3c38d0bf-c650-4c6f-8228-0183afe6c1ba)
-
-### Building the mini AP kit
-
-A video showing how to build the mini AP (v1 or v2) kit:
-https://www.youtube.com/watch?v=R-WRH9hXSpI
+| **note**              | only supports BLE-based tags | Not recommended, last supported by release 2.75. | Not recommended, last supported by release 2.75. |             |             | v4 includes interface to flash tags | Includes interface to flash tags    | Off the shelf commercial product |
 
 ### Designing your own AP
 
 If you design your own AP, there are a few points to keep in mind:
 If you use the same components as an existing AP, try to use the same pinout if you want to have OTA. When using an ESP32-C6 as an AP, please copy the pinout of the Mini AP v3 or Yellow AP to be able to flash the ESP32-C6 via the other ESP32. Use a 16MB flash and 8MB ram ESP32-S3 module, other configurations are really hard to get working and will not get OTA. For the ESP32-C6, 4MB flash will do. The pinouts for the different build environments are listed [[on this page|Access-point-pinouts]]
+
+### Can I use an ESP-S2 ?
+
+We have come a long way in the last couple of years.  The ESP-S2 used by the [[Nano-AP-V2]] and similar APs is no longer supported.  
 
 ### Why do I need an ESP32-S3 *and* a ESP32-C6?
 
@@ -203,4 +183,5 @@ Saved PC:0x40022d86
 0x40022d86: uart_tx_one_char3 in ROM
 ...
 ```
+
 
