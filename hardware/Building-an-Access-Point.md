@@ -26,6 +26,10 @@ The following build environments are available. If you build one of these APs, y
 | **link/PCB/case design**             |  [more info](https://github.com/jjwbruijn/OpenEPaperLink/wiki/BLE-only-AP)       | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/OpenEPaperLink%20Mini%20AP)    | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/2.9-1.54%20NanoAP%20by%20ATC1441)          | [case design](https://github.com/OpenEPaperLink/Hardware/tree/main/S3_C6_NanoAP%20Case) [PCB design](https://github.com/OpenEPaperLink/Hardware/tree/main/S3_C6_NanoAP%20by%20ATC1441) | [case design](https://github.com/OpenEPaperLink/Hardware/tree/main/Yellow%20AP%20Case) [PCB design](https://github.com/OpenEPaperLink/Hardware/tree/main/Yellow%20AP%20by%20ATC1441) | [more info](https://github.com/nlimper/Mini-AP-v4) | [more info](https://github.com/OpenEPaperLink/Hardware/tree/main/OpenEPaperLink%20AP%20and%20Flasher)           | [more info](https://www.lilygo.cc/products/t-panel-s3?_pos=1&_sid=f6ce2c79c&_ss=r)
 | **note**              | only supports BLE-based tags | Not recommended, last supported by release 2.75. | Not recommended, last supported by release 2.75. |             |             | v4 includes interface to flash tags | Includes interface to flash tags    | Off the shelf commercial product |
 
+## "Spaghetti AP" (DIY clone of the Yellow AP)
+
+See [[AP Beginners Guide aka "Spaghetti AP"|Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP)]] for details.
+
 ### Designing your own AP
 
 If you design your own AP, there are a few points to keep in mind:
