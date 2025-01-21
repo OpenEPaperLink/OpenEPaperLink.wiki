@@ -83,14 +83,22 @@ Feel free to add missing information, write documentation, tips or tutorials.
 
 ## Access Points (AP)
 
+The [[LilyGo-T‐Panel-AP]] is the only known off the shelf commercial product that can be used flashed with OEPL firmware and used as an AP
+without any modifications or additions.
+
+There are many DIY AP designs available.
+
+For more information see:
+
 - [[Building an AP|Building-an-Access-Point]]
-- [[LilyGo-T‐Panel-AP]]
-- [[4inch-AP]]
 - [[AP Beginners Guide aka "Spaghetti AP"|Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP)]]
+- [[4inch-AP]]
 - [[AP pinouts|Access point pinouts]]
 - [[AP Troubleshooting|Troubleshooting-Access-Points]]
 - [[Zero-Config multiple APs|Multiple-Access-Points]]
 - [[NanoAP: add SD card|Adding an SD card]]
+
+Some OEPL enthusiasts sell AP kits or ready to go APs from time to time, to locate one enquire on the #lifetime-supply channel on discord.
 
 ### SubGHz and Bluetooth
 
