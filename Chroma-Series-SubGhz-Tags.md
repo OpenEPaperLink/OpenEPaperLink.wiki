@@ -41,7 +41,7 @@ The display's cable is **GLUED** onto the main PCB and can separate with rough h
 Try to minimize flexing of the cable while connecting the programmer.
 
 Unlike other tags the test points needed to flash custom firmware are not 
-accessible on Chroma tags without opening the case.  
+accessible on most Chroma tags without opening the case.  
 
 The test points needed for flashing are labeled by the silk screen and 
 should be easy to locate.
