@@ -83,7 +83,7 @@ Feel free to add missing information, write documentation, tips or tutorials.
 
 ## Access Points (AP)
 
-The [[LilyGo-T‐Panel-AP]] is the only known off the shelf commercial product that can be used flashed with OEPL firmware and used as an AP
+The [[LilyGo-T‐Panel-AP]] is the only known off the shelf commercial product that can be flashed with OEPL firmware and used as an AP
 without any modifications or additions.
 
 There are many DIY AP designs available.
