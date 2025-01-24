@@ -27,15 +27,17 @@ Parts:
 
 <a href="https://github.com/user-attachments/assets/5d4caa3d-6e1b-4d26-a540-e51193712cb3"><img src="https://github.com/user-attachments/assets/5d4caa3d-6e1b-4d26-a540-e51193712cb3" width = 50%></a>
 
-
-Flashing of the TLSR module needs to be done via the good old UART Method as 
-any other TLSR Txd to SWS.
-
-In the future a programmer might be added to the OEPL AP.
-
 > [!IMPORTANT]
 > The RF coprocessor should not be connected to the Guition module while 
 flashing since the RXD pin of the ESP32-S3 is needed for flashing via USB and is also used by the coprocessor.
+Flashing of the TLSR module needs to be done via the good old UART Method as 
+any other TLSR Txd to SWS.
+
+Once a 3.3v compatible UART is connected to the TLSR module open https://atc1441.github.io/ATC_TLSR_Paper_UART_Flasher.html in a browser
+with Web USB support to flash it.
+
+In the future a programmer might be added to the OEPL AP.
+
 
 TLSR Firmware is available [here](https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/TLSR) 
 and PCB Gerber files are available [here](https://github.com/OpenEPaperLink/Hardware/tree/main/4inch%20AP%20by%20ATC1441).
