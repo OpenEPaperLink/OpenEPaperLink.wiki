@@ -7,8 +7,6 @@ The Guition module is basically a LilygoT-Panel without the H2 and is a lot less
 
 <a href="https://github.com/user-attachments/assets/87a5d839-f1f5-447a-95e1-9f3430a56b0d"><img src="https://github.com/user-attachments/assets/87a5d839-f1f5-447a-95e1-9f3430a56b0d" width=50%></a>
 
-<a href="https://github.com/user-attachments/assets/38e74ce5-de7a-4da8-ad17-a81f2886a0ad"><img src="https://github.com/user-attachments/assets/38e74ce5-de7a-4da8-ad17-a81f2886a0ad" width=50%></a>
-
 Any RF coprocessor module that supports the OELP serial protocol for IEEE 
 802.15.4 and/or SubGhz communications can be used.  
 
@@ -17,7 +15,10 @@ modules.
 
 ## ATC1441's TLSR RF coprocessor
 
+<a href="https://github.com/user-attachments/assets/38e74ce5-de7a-4da8-ad17-a81f2886a0ad"><img src="https://github.com/user-attachments/assets/38e74ce5-de7a-4da8-ad17-a81f2886a0ad" width=50%></a>
+
 <a href="https://github.com/user-attachments/assets/ad416af8-2613-483a-9588-7118470c9f39"><img src="https://github.com/user-attachments/assets/ad416af8-2613-483a-9588-7118470c9f39" width = 50%></a>
+
 
 Parts:
 1. [TB03F TLSR Module](https://www.lcsc.com/product-detail/Bluetooth-Modules_Ai-Thinker-TB-03F-AT_Mesh_C2764070.html)
@@ -25,6 +26,7 @@ Parts:
 3. Pin header Male 2x4 or 2*1x4 2.54mm
 
 <a href="https://github.com/user-attachments/assets/5d4caa3d-6e1b-4d26-a540-e51193712cb3"><img src="https://github.com/user-attachments/assets/5d4caa3d-6e1b-4d26-a540-e51193712cb3" width = 50%></a>
+
 
 Flashing of the TLSR module needs to be done via the good old UART Method as 
 any other TLSR Txd to SWS.
@@ -41,6 +43,7 @@ and PCB Gerber files are available [here](https://github.com/OpenEPaperLink/Hard
 For the best fit it is best to remove the spacer from the 2.54mm header and 
 snip of the extra pins height after building the PCB.
 
-<a href="https://github.com/user-attachments/assets/6070f7c4-6481-4186-b8d8-94dc1975c264" ><img src="https://github.com/user-attachments/assets/6070f7c4-6481-4186-b8d8-94dc1975c264" width=50%>
 <a href="https://github.com/user-attachments/assets/bef52073-b20b-4a69-91da-09a6b7bf2319" ><img src="https://github.com/user-attachments/assets/bef52073-b20b-4a69-91da-09a6b7bf2319" width=50%>
 <a href="https://github.com/user-attachments/assets/9b3ea7a9-e535-40d0-857d-9043669875b2" ><img src="https://github.com/user-attachments/assets/9b3ea7a9-e535-40d0-857d-9043669875b2" width=50%>
+<a href="https://github.com/user-attachments/assets/24f474b5-0a33-4d39-af72-71ef5f5ceb8c"><img src="https://github.com/user-attachments/assets/24f474b5-0a33-4d39-af72-71ef5f5ceb8c" width = 50%></a)
+
