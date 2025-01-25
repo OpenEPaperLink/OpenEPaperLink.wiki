@@ -63,7 +63,7 @@ For example:
 
 > [!IMPORTANT]
 >If the MAC address ends with 8 zeros then the TAG's SPI EEPROM's is corrupt.<br>
->Continue [here](https://github.com/OpenEPaperLink/Tag_FW_Chroma/wiki/Restoring-Serial-Number-on-Chroma-Tags) to reset the serial number that MAC address is derived from.
+>Continue [here](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Restoring-Lost-Serial-Numbers-in-Chroma-Tags) to reset the serial number that MAC address is derived from.
 
 ## Programmers
 
