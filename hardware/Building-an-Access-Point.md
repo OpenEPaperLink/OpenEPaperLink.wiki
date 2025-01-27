@@ -41,7 +41,7 @@ We have come a long way in the last couple of years.  The ESP-S2 used by the [[N
 
 ### Why do I need an ESP32-S3 *and* a ESP32-C6?
 
-You would think the ESP32-C6 can do IEEE 801.15.4 as well as WiFi, but the catch is... not at the same time! Because the AP has to receive unsolicited messages from the tags, it needs to listen in IEEE 801.15.4 mode continuously. There's no way to do WiFi communication in parallel to this. (This section does not apply to the BLE only AP)
+You would think the ESP32-C6 can do IEEE 802.15.4 as well as WiFi, but the catch is... not at the same time! Because the AP has to receive unsolicited messages from the tags, it needs to listen in IEEE 802.15.4 mode continuously. There's no way to do WiFi communication in parallel to this. (This section does not apply to the BLE only AP)
 
 ### Can I use a Raspberry Pi and a CC2530 module
 
