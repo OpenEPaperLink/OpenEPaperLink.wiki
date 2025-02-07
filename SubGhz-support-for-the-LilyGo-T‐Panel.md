@@ -40,3 +40,8 @@ NOTE: Pin 1 is the lower right hand pin looking at the back of the T-Panel
 with the USB connectors at bottom.
 
 ![T-panel_subghz_back](https://github.com/user-attachments/assets/c40cc977-f5ce-417f-8b61-00711d096f4b)
+
+> [!IMPORTANT]
+>Don't forget to attach an antenna to the Ebyte module!  Any antenna for the 868/915 Mhz band with an UFL connector is fine.
+>
+>[This](https://www.amazon.com/gp/product/B09W2FCW28/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) is one example.
