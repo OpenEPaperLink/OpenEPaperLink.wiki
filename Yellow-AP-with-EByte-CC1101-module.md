@@ -10,4 +10,11 @@ This is a SubGhz capable AP that Thomas (tbr42) put together.
 
 The colors match the wiring. Left hand is the module, right hand is the C6 pins.
 
+> [!IMPORTANT]
+> Don't forget to attach an antenna to the Ebyte module!  
+> Any antenna for the 868/915 Mhz band with an UFL connector is fine, the antenna shown in the picture was salvaged from a [Generic CC1101 module](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Generic-CC1101-modules-for-SubGhz).
+>
+>[This](https://www.amazon.com/gp/product/B09W2FCW28/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) is another example.
+
 ![EByte_E07-900M10S_pinout](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/c11d67fe-593e-469e-865c-f080fb561386)
+
