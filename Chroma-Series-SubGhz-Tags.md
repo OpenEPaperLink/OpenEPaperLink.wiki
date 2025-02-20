@@ -18,18 +18,21 @@ is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#displaydata-tag-serial-n
 | Chroma 60 | 4.7 x 3.50  in | 600 x 448 |1024K | N | maybe |
 | [Chroma 74](Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | [**Beta available**](https://github.com/skiphansen/OpenEPaperLink/releases) | |
 | Chroma 74H+ | 6.4 x 3.90  in | 800 x 480 | 1024K | N | maybe |
+| Chroma Aeon 74 | 6.4 x 3.90  in | 800 x 480 | 1024K ? | N | maybe |
 | Chroma 125 | 10.0 x 7.50  in | 1304 x 984 | | N | N |
 
 The displays with support marked as "N" means that no one (or at least no developer) has any.
 
 The displays with planned support marked as "maybe" means that there isn't a sufficient supply currently to make it worth the effort.
 
-All of the older Chroma tags used the same basic design based on the TI CC1110 SOC with an 26Mhz 8051 MCU,
-32kB of Flash and 4kB of RAM.  Once one model is supported it is likely that only the EPD driver will need to be changed to support additional models.
+All of the older Chroma tags used the same basic design based on the TI CC1110 
+SOC with an 26Mhz 8051 MCU, 32kB of Flash and 4kB of RAM.  It is likely that 
+only the EPD driver will need to be changed to support additional models based 
+on the CC1110 SOC.
 
 The newer Chroma tags have replaced the legacy CC1110 SOC with
-a newer ARM Cortex M3 based CC1310F64 SOC.  So far the newer version of the
-Chromas are rare.
+a newer ARM Cortex M3 based CC1310F64 SOC or CC1311 SOC.  So far these newer 
+version of the Chromas are rare.
 
 ## Flashing CC1110 Based Chroma Tags
 
@@ -210,5 +213,4 @@ extended address are fixed (0x44 0x67).
 ## Source code
 
 https://github.com/OpenEPaperLink/Tag_FW_Chroma
-
 
