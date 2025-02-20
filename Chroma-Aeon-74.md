@@ -13,3 +13,7 @@ An effort to create OEPL firmware has started.
 ## Programming
 
 An xds110 or other cJTAG programmer is needed to program the CC1311.
+
+| Supported | SN Format | Board Rev | Controller | EPD Panel | Notes |
+| :-: |:-: | - | - | - | - |
+| N | SRxxxxxxxxC | [edk710 Issue 1](https://github.com/user-attachments/assets/85098ca3-792c-4504-839c-0362e1b69088)<br>220-0001552-01<br>2023| ? |  FPC-7911 |  |
