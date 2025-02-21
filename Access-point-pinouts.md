@@ -35,14 +35,14 @@ module **MIGHT** work.
 
 ![image](https://github.com/user-attachments/assets/8bc759d4-899e-4bcd-ad2a-be7e85658dc5)
 
-|CC1101 Signal | C6 Signal | C6 pin |
-|-|-|-|
-| SI | IO1 | 9 |
-| SCLK | IO0 | 8 |
-| SO | IO7 | 7 |
-| GDO2 | IO6 | 6 |
-| GDO0 | IO5 | 5 |
-| CSn | IO4 | 4 |
+|CC1101 Signal | C6 Signal | 
+|-|-|
+| SI | IO1 |
+| SCLK | IO0 | 
+| SO | IO7 | 
+| GDO2 | IO6 | 
+| GDO0 | IO5 |
+| CSn | IO4 |
 
 ## Ebyte CC1101 module connections
 
