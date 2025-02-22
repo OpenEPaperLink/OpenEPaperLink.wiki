@@ -98,7 +98,7 @@ expansion port.
 There are many DIY AP designs available.
 
 For more information see:
-
+- [Access Point Options](https://openepaperlink.org/aps)
 - [[Building an AP|Building-an-Access-Point]]
 - [[AP Beginners Guide aka "Spaghetti AP"|Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP)]]
 - [[4inch-AP]]
