@@ -1,3 +1,7 @@
+## Overview
+
+See https://openepaperlink.org/aps for a quick summary of AP options.
+
 ## Access Points
 
 > [!IMPORTANT]
