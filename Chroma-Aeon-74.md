@@ -39,8 +39,8 @@ An xds110 or other cJTAG programmer is needed to program the CC1311.
 |15|DIO_9|||
 |16|VDDS3|||
 |17|DCOUPL|||
-|18|JTAG_TSMC|||
-|19|JTAG_TCKC|||
+|18|JTAG_TSMC|| TP13|
+|19|JTAG_TCKC|| TP15|
 |20|DIO_10|EPD_D_C |EPD pin 11 ?|
 |21|DIO_11|EPD_BUSY | EPD pin 9|
 |22|DIO_12|||
