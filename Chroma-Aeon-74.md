@@ -1,5 +1,5 @@
 ## Specs
-* TI CC1311R3 - 26Mhz Arm® Cortex®-M4 352kB Flash / 32kB RAM
+* TI CC1311R3 - 48Mhz Arm® Cortex®-M4 352kB Flash / 32kB RAM
 * 6.4 x 3.5 in ePaper display (BWR or BWY) 800x480px
 * 6x CR2450 button cell
 * [MX25V8006E](https://www.macronix.com/Lists/Datasheet/Attachments/8645/MX25V8006E,%202.5V,%208Mb,%20v1.7.pdf) 1 Mbyte SPI flash.
