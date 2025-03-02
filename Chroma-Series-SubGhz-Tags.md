@@ -31,8 +31,9 @@ only the EPD driver will need to be changed to support additional models based
 on the CC1110 SOC.
 
 The newer Chroma tags have replaced the legacy CC1110 SOC with
-a newer ARM Cortex M3 based CC1310F64 SOC or CC1311 SOC.  So far these newer 
-version of the Chromas are rare.
+a newer ARM Cortex M3 based CC1310F64 SOC or CC1311R3 SOC.  So far these newer 
+version of the Chromas are rare.  A porting effort for CC131x based tags
+is underway.
 
 ## Firmware binaries
 
@@ -56,7 +57,7 @@ Binaries are available here:  https://github.com/OpenEPaperLink/OpenEPaperLink/t
 
 Refer the table above for the correct filename. 
 
-## Flashing CC1110 Based Chroma Tags
+## Flashing Chroma Tags
 
 
 > [!CAUTION]
@@ -90,7 +91,8 @@ For example:
 >If the MAC address ends with 8 zeros then the TAG's SPI EEPROM's is corrupt.<br>
 >Continue [here](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Restoring-Lost-Serial-Numbers-in-Chroma-Tags) to reset the serial number that MAC address is derived from.
 
-## Programmers
+
+## Programmers for CC1110 Based Chroma Tags
 
 There are several ways to flash the firmware:
 
@@ -105,7 +107,7 @@ There are probably other options, please feel free to add them to the Wiki !
 All flashing methods require 4 wires: GND, DC, DD and Reset_n.  
 
 | Signal | Test point |
-|-|-|
+|- | - |
 | GND     |TP8 or TP18 |
 | +VBAT   |TP4 or TP14 |
 | DC      |TP5 or TP15|
@@ -142,6 +144,27 @@ turn the LED green then check your wiring.
 If you like you can jumper pins 2 and 9 on the CC-Debugger to power the
 tag from the debugger to prevent having to have batteries installed while 
 programming.
+
+## Programmers for CC131x Based Chroma Tags
+
+A programmer with cJTAG support is needed to program CC131x based tags.
+
+The least expensive option currently known is this [TI debugger](https://www.ti.com/tool/LP-XDS110).
+
+Note: Many TI evaluations boards include a debugger which can also be used. Make
+sure the embedded debugger is XDS110 compatible.
+
+If you know of other options please **ADD them here** please and let us know!
+
+flashing requires 4 wires: GND, TSMC, TCKC and Reset_n.  
+
+| Signal | Test point |
+|-|-|
+| GND  |TP8 or TP18 |
+| +VBAT|TP4 or TP14 |
+| TSMC |TP5 or TP15 |
+| TCKC |TP3 or TP13 |
+| Reset_n |TP2 or TP12 |
 
 
 ## SubGhz AP Scanning
@@ -236,4 +259,5 @@ extended address are fixed (0x44 0x67).
 ## Source code
 
 https://github.com/OpenEPaperLink/Tag_FW_Chroma
+
 
