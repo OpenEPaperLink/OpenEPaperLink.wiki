@@ -8,7 +8,9 @@
 
 ## Status
 
-An effort to create OEPL firmware has started.
+An OEPL port is underway and progressing nicely ...
+
+<a href="https://github.com/user-attachments/assets/281b216f-07ac-4771-9a7c-0b6f70877d65"> <img src="https://github.com/user-attachments/assets/281b216f-07ac-4771-9a7c-0b6f70877d65" width=40%></a>
 
 ## Programming
 
@@ -65,3 +67,4 @@ An xds110 or other cJTAG programmer is needed to program the CC1311.
 
 Notes:
 1. i.e. "External Bias, Differential mode.
+
