@@ -234,7 +234,7 @@ including if the display is BWR or BWY.
 | ME | Chroma 29 | CC1310 SOC |
 | MJ | Chroma 21 | CC1310 SOC |
 | MS | Chroma 74H+ | CC1310 SOC |
-| SR | Chroma Aeon 74 | CC1311 SOC |
+| SR | BWY Chroma Aeon 74 | CC1311 SOC |
 
 The first digit appears it indicate if the TAG includes hardware support
 for disconnecting power from the EPD when it is not being used.
