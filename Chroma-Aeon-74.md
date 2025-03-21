@@ -84,10 +84,22 @@ EEPROM size: 0x10.0000 / 1024k / 1 Megabyte.
 
 Image size:  (800 x 640 x 3 bits/pixel) / 8 bit / byte = 144,000 bytes, rounded up to erase boundary = 147,456 / 0x2.4000.
 
-| Start Adr | End Adr  | Size | Usage |
-|     -     |    -     |   -  |   -   |
-| 0x0.0000  | 0x0.0fff |   4k | OEPL Settings |
-| 0x0.1000  | 0x5.8fff | 352k | OTA FW update |
-| 0x5.9000  | 0x7.cfff | 144k | Image slot 0  |
-| 0x7.d000  | 0xf.bfff | 144k | Image slot 1  |
-| 0xf.a000  | 0xf.ffff |  24k | unused        |
+| Start Adr | End Adr  | Size | Usage | Notes |
+|     -     |    -     |   -  |   -   | - |
+| 0x0.0000  | 0x0.0fff |   4k | OEPL Settings | |
+| 0x0.1000  | 0x0.3fff |  12k | not used |  |
+| 0x0.4000  | 0x2.7fff | 144k | Image slot 0 | 1 |
+| 0x2.8000  | 0x4.bfff | 144k | Image slot 1 | 1 |
+| 0x4.c000  | 0x6.ffff | 144k | Image slot 2 | 1 |
+| 0x7.0000  | 0x9.3fff | 144k | Image slot 3 | 1 |
+| 0x9.4000  | 0xb.7fff | 144k | Image slot 4 &<br> OTA image start | 2 |
+| 0xb.8000  | 0xd.bfff | 144k | Image slot 5 &<br> OTA image | 3 |
+| 0xd.c000  | 0xf.ffff | 144k | Image slot 6 &<br> OTA image | 3 |
+
+Notes:
+1. Will not be clobbered by FW update so can be used for a static image.
+2. Will be clobbered by FW update.  The OELP protocol will download non-static 
+   image again after a successful OTA when necessary.
+3. Might be clobbered by FW update depending on FW size.  The OELP protocol will 
+   download image again after a successful OTA when necessary.
+
