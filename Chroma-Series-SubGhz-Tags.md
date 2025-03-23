@@ -53,9 +53,11 @@ Where \<version\> is the 4 digit firmware version in hex for example "chroma29_8
 > [!CAUTION]
 > Always flash using the **_full** version, the other files are for OTA updates.
 
-Binaries are available here:  https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/Tag
+Binaries are available here: https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/Tag .
 
 Refer the table above for the correct filename. 
+
+Source code is available [here](https://github.com/OpenEPaperLink/Tag_FW_Chroma).
 
 ## Flashing Chroma Tags
 
@@ -256,8 +258,14 @@ Since the OEPL uses the 8 byte extended address specified by [IEEE 802.15.4](htt
 and the serial number is only 6 bytes the most significant 2 bytes of the
 extended address are fixed (0x44 0x67).
 
-## Source code
 
-https://github.com/OpenEPaperLink/Tag_FW_Chroma
+## Chroma Series Tag Types 
+| Model | Resolution | Tag Type (HW_ID) | Base Type |
+| - | - | :-: | :-: |
+| [Chroma 29](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.9%E2%80%B3-Chroma-29) | 296 x 128 | 0x82 |0x01 |
+| [Chroma 42](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/4.2%E2%80%B3-Chroma-42) | 400 x 300 | 0x83 |0x02 | 
+| [Chroma 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74) | 640 x 384 |  0x80 | 0x05 |
+| [Chroma Aeon 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-Aeon-74) | 800 x 480 | 0x81 | 0x36 |
+
 
 
