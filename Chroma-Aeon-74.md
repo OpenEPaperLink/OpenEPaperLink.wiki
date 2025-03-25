@@ -1,5 +1,5 @@
 ## Specs
-* TI CC1311R3 - 48Mhz Arm® Cortex®-M4 352kB Flash / 32kB RAM
+* TI CC1311R3 - 48Mhz ArmÂ® CortexÂ®-M4 352kB Flash / 32kB RAM
 * 6.4 x 3.5 in ePaper display (BWR or BWY) 800x480px
 * 6x CR2450 button cell
 * [MX25V8006E](https://www.macronix.com/Lists/Datasheet/Attachments/8645/MX25V8006E,%202.5V,%208Mb,%20v1.7.pdf) 1 Mbyte SPI flash.
@@ -32,19 +32,19 @@ An xds110 or other cJTAG programmer is needed to program the CC1311.
 |3|RF_TX|External LNA bias|note 1|
 |4|X32K_Q1|32786 Crystal ||
 |5|X32K_Q2|32786 Crystal||
-|6|DIO_1|EPD_CS?|EPD pin 12?|
+|6|DIO_1|EPD_CS|EPD pin 12|
 |7|DIO_2|n/c ?||
 |8|DIO_3|n/c ?||
 |9|DIO_4|EPD_PWR||
-|10|DIO_5|EPD_SDI|EPD pin 14?|
-|11|DIO_6|EPD_SCLK|EPD pin 13?|
+|10|DIO_5|EPD_SDI|EPD pin 14|
+|11|DIO_6|EPD_SCLK|EPD pin 13|
 |12|DIO_7|n/c ?||
 |13|VDDS2|VDD||
 |14|DIO_8|UART RX (Serial in Chroma <- PC)|TP19|
 |15|DIO_9|UART TX (Serial out Chroma -> PC) |TP17|
 |16|VDDS3|VDD||
 |17|DCOUPL|Cap||
-|18|JTAG_TSMC|cJTAG Data|TP13|
+|18|JTAG_TMSC|cJTAG Data|TP13|
 |19|JTAG_TCKC|cJTAG Clock|TP15|
 |20|DIO_10|EPD_RST|EPD pin 10|
 |21|DIO_11|EPD_BUSY|EPD pin 9|
@@ -52,15 +52,15 @@ An xds110 or other cJTAG programmer is needed to program the CC1311.
 |23|DIO_13|||
 |24|DIO_14|||
 |25|DCDC_SW|||
-|26|VDDS_DCDC|||
+|26|VDDS_DCDC|VDD||
 |27|RESET_N|Reset|TP12|
 |28|DIO_15|||
 |29|DIO_16|||
 |30|DIO_17|||
-|31|DIO_18|SPI_FLASH_MISO||
-|32|DIO_19|SPI_FLASH_CS||
-|33|DIO_20|SPI_FLASH_CLK||
-|34|DIO_21|SPI_FLASH_MOSI||
+|31|DIO_18|SPI_FLASH_MISO|SPI flash pin 5|
+|32|DIO_19|SPI_FLASH_CS|SPI flash pin 1|
+|33|DIO_20|SPI_FLASH_CLK|SPI flash pin 6|
+|34|DIO_21|SPI_FLASH_MOSI|SPI flash pin 2|
 |35|DIO_22|||
 |36|VDDS|||
 |37|VDDR|||
