@@ -102,6 +102,7 @@ For more information see:
 - [[Building an AP|Building-an-Access-Point]]
 - [[AP Beginners Guide aka "Spaghetti AP"|Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP)]]
 - [[4inch-AP]]
+- [[ESP32‐PoE‐ISO_AP]] with PoE/Ethernet
 - [[AP pinouts|Access point pinouts]]
 - [[AP Troubleshooting|Troubleshooting-Access-Points]]
 - [[Zero-Config multiple APs|Multiple-Access-Points]]
