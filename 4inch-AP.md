@@ -19,13 +19,24 @@ modules.
 
 <a href="https://github.com/user-attachments/assets/ad416af8-2613-483a-9588-7118470c9f39"><img src="https://github.com/user-attachments/assets/ad416af8-2613-483a-9588-7118470c9f39" width = 50%></a>
 
-
 Parts:
 1. [TB03F TLSR Module](https://www.lcsc.com/product-detail/Bluetooth-Modules_Ai-Thinker-TB-03F-AT_Mesh_C2764070.html)
 2. AMS1117 3.3V Regulator
 3. Pin header Male 2x4 or 2*1x4 2.54mm
 
 <a href="https://github.com/user-attachments/assets/5d4caa3d-6e1b-4d26-a540-e51193712cb3"><img src="https://github.com/user-attachments/assets/5d4caa3d-6e1b-4d26-a540-e51193712cb3" width = 50%></a>
+
+| Pin | Signal | TB-03F | ESP32-S3 | Regulator |
+| - | - | - | -| - |
+| 1 | GND | GND | GND | GND |
+| 2 | GND | GND | GND | GND |
+| 3 | TXD out | PB1  | GPIO40 |  |
+| 4 | RXD in | PA0 | GPIO44 |  |
+| 5 | SWS | SWS | GPIO2  |  |
+| 6 | N/C |  |  | | 
+| 7 | Reset | Reset | GPIO1 | | 
+| 8 | 5V |  |   | VIn |
+|  | 3.3V | 3V3 |   | VOut |
 
 > [!IMPORTANT]
 > The RF coprocessor should not be connected to the Guition module while 
