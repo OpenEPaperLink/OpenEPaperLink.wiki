@@ -12,6 +12,18 @@ function getEventsForNextDay(days) {
   if (days == undefined) days = 1;
   end.setDate(end.getDate() + parseInt(days, 10));
   var calendars = CalendarApp.getAllCalendars();
+  // Sort the array of calendars by calendar ID
+  calendars.sort(function(a, b) {
+    var idA = a.getId();
+    var idB = b.getId();
+    if (idA < idB) {
+      return -1;  // idA comes before idB
+    }
+    if (idA > idB) {
+      return 1;  // idA comes after idB
+    }
+    return 0;  // idA is equal to idB
+  });
   var events = [];
   for (var i = 0; i < calendars.length; i++) {
     var calendar = calendars[i];
