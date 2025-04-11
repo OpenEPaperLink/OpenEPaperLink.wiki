@@ -111,3 +111,6 @@ The display is compatible with the Waveshare 7.5inch e-Paper B V2 panel.
 
 The EPD controller is compatible with the Ultra Chip UC8179C with LUTs programmed into the controllers OTP memory.
 
+## Battery Current
+The stock factory firmware averages about 580ua while sleeping and 6 ma while updating the screen.
+
