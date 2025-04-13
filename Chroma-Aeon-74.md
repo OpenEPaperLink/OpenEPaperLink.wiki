@@ -91,7 +91,7 @@ Image size:  (800 x 640 x 2 bits/pixel) / 8 bit / byte = 128,000 bytes, rounded 
 | 0x0.0000  | 0x0.0fff |   4k | OEPL Settings | |
 | 0x0.1000  | 0x0.ffff | 124k | not used | |
 | 0x0.1000  | 0x1.ffff | 128k | Image slot 0 | 1 |
-| 0x2.0000  | 0x2.ffff | 128k | Image slot 2 | 1 |
+| 0x2.0000  | 0x2.ffff | 128k | Image slot 1 | 1 |
 | 0x4.0000  | 0x4.ffff | 128k | Image slot 2 | 1 |
 | 0x6.0000  | 0x6.ffff | 128k | Image slot 3 | 1 |
 | 0x8.0000  | 0x9.ffff | 128k | Image slot 4 | 1 |
