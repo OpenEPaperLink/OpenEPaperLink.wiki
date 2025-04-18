@@ -26,7 +26,7 @@
 |20|DIO_7| UART TX (Serial out Chroma -> PC) |TP7|
 |21|DIO_8| SPI_FLASH_MOSI| SPI flash pin 5|
 |22|DIO_9| SPI_FLASH_CLK| SPI flash pin 6|
-|23|DIO_10| SPI_FLASH_MOSI|SPI flash pin 2|
+|23|DIO_10| SPI_FLASH_MISO|SPI flash pin 2|
 |24|DIO_11| SPI_FLASH_CS |SPI flash pin 1|
 |25|DIO_12| n/c ?|
 |26|DIO_13| n/c ? |
