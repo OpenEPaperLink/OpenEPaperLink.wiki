@@ -20,7 +20,7 @@ Refer to [ATC1441's](https://raw.githubusercontent.com/atc1441/E-Paper_Pricetags
 One way to open the TAG is to gently pry the base away from the bezel using a small flat screwdriver or spundger starting
 in the middle of a long size and then moving towards a corner.
 
-Once the bezzle is removed place the tag screen size down on a table and then release the two tabs between the batteries next
+Once the bezel is removed place the tag screen size down on a table and then release the two tabs between the cells next
 to the label.  
 
 The back should now pull off easily.
