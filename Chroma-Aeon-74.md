@@ -18,7 +18,7 @@ An xds110 or other cJTAG programmer is needed to program the CC1311.
 
 | Supported | SN Format | Board Rev | Controller | EPD Panel | Notes |
 | :-: |:-: | - | - | - | - |
-| N | SRxxxxxxxxC | [edk710 Issue 1](https://github.com/user-attachments/assets/85098ca3-792c-4504-839c-0362e1b69088)<br>220-0001552-01<br>2023| ? |  FPC-7911 | BWY Version.<br>Image with [traced tracks](https://github.com/user-attachments/assets/7cc6b43e-b1d3-4e56-939e-722d6a5a4a97) |
+| N | SRxxxxxxxxC | [edk710 Issue 1](https://github.com/user-attachments/assets/85098ca3-792c-4504-839c-0362e1b69088)<br>220-0001552-01<br>2023| UC8179C |  FPC-7911 | BWY Version.<br>Image with [traced tracks](https://github.com/user-attachments/assets/7cc6b43e-b1d3-4e56-939e-722d6a5a4a97) |
 
 ## CC1311R3 Pin connections
 
