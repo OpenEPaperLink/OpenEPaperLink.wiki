@@ -114,5 +114,5 @@ The EPD controller is compatible with the Ultra Chip UC8179C with LUTs programme
 This means that the same FW image and be used for both BWR and BWY displays unlike the older Chroma tags that didn't use OTP for LUT storage.
 
 ## Battery Current
-The stock factory firmware averages about 580ua while sleeping and 6 ma while updating the screen.
+The stock factory firmware averages about 580 nanoamps while sleeping, 1.36 microamps waking up to check for data and 6 milliamps while updating the screen.
 
