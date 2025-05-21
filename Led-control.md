@@ -21,29 +21,29 @@ meaning:
 
 `2-----------------------` flash duration (ms; see above)
 
-`-1----------------------` mode: 0
+`-1----------------------` mode: 1: advanced sequence control 
 
 `--20--------------------` group 1: color in rgb 332 (rrrgggbb)
 
-`----5-------------------` group 1: amount of flashes
+`----5-------------------` group 1: flash speed (x100 ms)
 
-`-----3------------------` group 1: flash speed (x10 ms)
+`-----3------------------` group 1: amount of flashes
 
-`------0A----------------` group 1: delay after this flash group (seconds)
+`------0A----------------` group 1: delay after this flash group (x100 ms)
 
 `--------20--------------` group 2: color in rgb 332 (rrrgggbb)
 
-`----------5-------------` group 2: amount of flashes
+`----------5-------------` group 2: flash speed (x100 ms)
 
-`-----------3------------` group 2: flash speed (x10 ms)
+`-----------3------------` group 2: amount of flashes
 
 `------------0A----------` group 2: delay after this flash group (seconds)
 
 `--------------20--------` group 3: color in rgb 332 (rrrgggbb)
 
-`----------------5-------` group 3: amount of flashes
+`----------------5-------` group 3: flash speed (x100 ms)
 
-`-----------------3------` group 3: flash speed (x10 ms)
+`-----------------3------` group 3: amount of flashes
 
 `------------------0A----` group 3: delay after this flash group (seconds)
 
