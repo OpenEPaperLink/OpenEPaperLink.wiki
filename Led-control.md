@@ -19,9 +19,9 @@ To stop a running pattern, send an empty pattern: `/led_flash?mac=000000000000`
 
 meaning:
 
-`0-----------------------` mode: 0
+`2-----------------------` flash duration (ms; see above)
 
-`-2----------------------` flash duration (ms; see above)
+`-1----------------------` mode: 0
 
 `--20--------------------` group 1: color in rgb 332 (rrrgggbb)
 
