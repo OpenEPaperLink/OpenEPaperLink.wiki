@@ -15,7 +15,7 @@ To stop a running pattern, send an empty pattern: `/led_flash?mac=000000000000`
 
 ## MODE 1 advanced sequence control 
 
-`0220530A20530A20530A0A00`
+`2120530A20530A20530A0A00`
 
 meaning:
 
