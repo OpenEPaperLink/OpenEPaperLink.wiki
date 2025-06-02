@@ -1,60 +1,15 @@
 ![Chroma_family](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/88627353-758e-4dc9-a29d-782c2b5e9646)
 
-## Displaydata Chroma Series Tag Specs
-
-All of the Chroma series of tags support three colors, either black, white, and red (BWR) or black, white, and yellow (BWY).
-
-It is suspected that the first two letters of the SN indicate if the display
-is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#displaydata-tag-serial-numbers-and-mac-address).
-
-## Displaydata Chroma Series Tag Specs
-
-All of the Chroma series of tags support three colors, either black, white, and red (BWR) or black, white, and yellow (BWY).
-
-It is suspected that the first two letters of the SN indicate if the display
-is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#displaydata-tag-serial-numbers-and-mac-address).
-
-| Model | Screen size | Resolution | EEPROM<br>size | Supported |
-| -| -| - | :-: | :-: |
-| Chroma 16 | 1.08 x 1.08 in | 152 x 152 |128K | N |
-| [Chroma 21](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.1%E2%80%B3-Chroma%E2%80%9021) | 1.9 x 1.00  in | 212 x 104 | 128K | Planned |
-| Chroma 27 | 2.4 x 1.20  in | 296 x 152 | 128K | N |
-| [Chroma 29](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.9%E2%80%B3-Chroma-29) | 2.6 x 1.10  in | 296 x 128 | 128K | Y|
-| Chroma 37 | 3.2 x 1.85  in | 416 x 240 |? | N | 
-| [Chroma 42](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/4.2%E2%80%B3-Chroma-42) | 3.3 x 2.50  in | 400 x 300 | 1024K | Y|
-| Chroma 60 | 4.7 x 3.50  in | 600 x 448 |1024K | maybe |
-| [Chroma 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | Y |
-| Chroma 74H+ | 6.4 x 3.90  in | 800 x 480 | 1024K | [Port in process](https://github.com/skiphansen/Tag_FW_CC13xx) |
-| [Chroma Aeon 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-Aeon-74) | 6.4 x 3.90  in | 800 x 480 | 1024K  | [Port in process](https://github.com/skiphansen/Tag_FW_CC13xx) |
-| Chroma 125 | 10.0 x 7.50  in | 1304 x 984 | | N |
-
-
-The displays with support marked as "N" means that no one (or at least no developer) has any.
-
-The displays with support marked as "maybe" means that there isn't a sufficient supply currently to make it worth the effort.
-
-All of the older Chroma tags used the same basic design based on the TI CC1110 
-SOC with an 26Mhz 8051 MCU, 32kB of Flash and 4kB of RAM.  It is likely that 
-only the EPD driver will need to be changed to support additional models based 
-on the CC1110 SOC.
-
-The newer Chroma tags have replaced the legacy CC1110 SOC with
-a newer ARM Cortex M3 based CC1310F64 SOC or CC1311R3 SOC.  So far these newer 
-version of the Chromas are rare.  A porting effort for [CC131x](https://github.com/skiphansen/Tag_FW_CC13xx) based tags
-is underway.
-
-## Firmware binaries
-
 Currently the following tags are supported:
 
-| Tag | SN Format | BUILD | Binary filename | 
-| - |-| -| -|
-| Chroma29 | "JA0xxxxxxxB"<br>or<br>"JC0xxxxxxxB" | chroma29 | chroma29_full_\<version\>.bin |
-| Chroma29 | "JA1xxxxxxxC" | chroma29_8151 | chroma29_8151_full_\<version\>.bin |
-| Chroma42 | "JC0xxxxxxxB" | chroma42 | chroma42_full_\<version\>.bin |
-| Chroma42 | "JH1xxxxxxxB" | chroma42_8176 | chroma42_8176_full_\<version\>.bin |
-| Chroma74 | "JM1xxxxxxxB" | chroma74y | chroma74y_full_\<version\>.bin |
-| Chroma74 | "JL1xxxxxxxB" | chroma74r | chroma74r_full_\<version\>.bin |
+| Tag | SN Format | Color | BUILD | Binary filename | 
+| - |-|-| -| -|
+| Chroma29 | "JA0xxxxxxxB"<br>or<br>"JA1xxxxxxxB" | chroma29 | BWR | chroma29_full_\<version\>.bin |
+| Chroma29 | "JA1xxxxxxxC" | chroma29_8151 | BWR | chroma29_8151_full_\<version\>.bin |
+| Chroma42 | "JC0xxxxxxxB" | chroma42 | BWR | chroma42_full_\<version\>.bin |
+| Chroma42 | "JH1xxxxxxxB" | chroma42_8176 | BWY |chroma42_8176_full_\<version\>.bin |
+| Chroma74 | "JM1xxxxxxxB" | chroma74y | BWY |chroma74y_full_\<version\>.bin |
+| Chroma74 | "JL1xxxxxxxB" | chroma74r | BWR |chroma74r_full_\<version\>.bin |
 
 Where \<version\> is the 4 digit firmware version in hex for example "chroma29_8151_full_0012.bin"
 
@@ -101,6 +56,48 @@ For example:
 >If the MAC address ends with 8 zeros then the TAG's SPI EEPROM's is corrupt.<br>
 >Continue [here](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Restoring-Lost-Serial-Numbers-in-Chroma-Tags) to reset the serial number that MAC address is derived from.
 
+## Displaydata Chroma Series Tag Specs
+
+All of the Chroma series of tags support three colors, either black, white, and red (BWR) or black, white, and yellow (BWY).
+
+It is suspected that the first two letters of the SN indicate if the display
+is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#displaydata-tag-serial-numbers-and-mac-address).
+
+## Displaydata Chroma Series Tag Specs
+
+All of the Chroma series of tags support three colors, either black, white, and red (BWR) or black, white, and yellow (BWY).
+
+It is suspected that the first two letters of the SN indicate if the display
+is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#displaydata-tag-serial-numbers-and-mac-address).
+
+| Model | Screen size | Resolution | EEPROM<br>size | Supported |
+| -| -| - | :-: | :-: |
+| Chroma 16 | 1.08 x 1.08 in | 152 x 152 |128K | N |
+| [Chroma 21](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.1%E2%80%B3-Chroma%E2%80%9021) | 1.9 x 1.00  in | 212 x 104 | 128K | Planned |
+| Chroma 27 | 2.4 x 1.20  in | 296 x 152 | 128K | N |
+| [Chroma 29](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.9%E2%80%B3-Chroma-29) | 2.6 x 1.10  in | 296 x 128 | 128K | Y|
+| Chroma 37 | 3.2 x 1.85  in | 416 x 240 |? | N | 
+| [Chroma 42](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/4.2%E2%80%B3-Chroma-42) | 3.3 x 2.50  in | 400 x 300 | 1024K | Y|
+| Chroma 60 | 4.7 x 3.50  in | 600 x 448 |1024K | maybe |
+| [Chroma 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | Y |
+| Chroma 74H+ | 6.4 x 3.90  in | 800 x 480 | 1024K | [Port in process](https://github.com/skiphansen/Tag_FW_CC13xx) |
+| [Chroma Aeon 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-Aeon-74) | 6.4 x 3.90  in | 800 x 480 | 1024K  | [Port in process](https://github.com/skiphansen/Tag_FW_CC13xx) |
+| Chroma 125 | 10.0 x 7.50  in | 1304 x 984 | | N |
+
+
+The displays with support marked as "N" means that no one (or at least no developer) has any.
+
+The displays with support marked as "maybe" means that there isn't a sufficient supply currently to make it worth the effort.
+
+All of the older Chroma tags used the same basic design based on the TI CC1110 
+SOC with an 26Mhz 8051 MCU, 32kB of Flash and 4kB of RAM.  It is likely that 
+only the EPD driver will need to be changed to support additional models based 
+on the CC1110 SOC.
+
+The newer Chroma tags have replaced the legacy CC1110 SOC with
+a newer ARM Cortex M3 based CC1310F64 SOC or CC1311R3 SOC.  So far these newer 
+version of the Chromas are rare.  A porting effort for [CC131x](https://github.com/skiphansen/Tag_FW_CC13xx) based tags
+is underway.
 
 ## Programmers for CC1110 Based Chroma Tags
 
@@ -274,6 +271,7 @@ extended address are fixed (0x44 0x67).
 | [Chroma 42](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/4.2%E2%80%B3-Chroma-42) | 400 x 300 | 0x83 |0x02 | 
 | [Chroma 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74) | 640 x 384 |  0x80 | 0x05 |
 | [Chroma Aeon 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-Aeon-74) | 800 x 480 | 0x81 | 0x36 |
+
 
 
 
