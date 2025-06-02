@@ -2,14 +2,14 @@
 
 Currently the following tags are supported:
 
-| Tag | SN Format | Color | BUILD | Binary filename | 
-| - |-|-| -| -|
-| Chroma29 | "JA0xxxxxxxB"<br>or<br>"JA1xxxxxxxB" | chroma29 | BWR | chroma29_full_\<version\>.bin |
-| Chroma29 | "JA1xxxxxxxC" | chroma29_8151 | BWR | chroma29_8151_full_\<version\>.bin |
-| Chroma42 | "JC0xxxxxxxB" | chroma42 | BWR | chroma42_full_\<version\>.bin |
-| Chroma42 | "JH1xxxxxxxB" | chroma42_8176 | BWY |chroma42_8176_full_\<version\>.bin |
-| Chroma74 | "JM1xxxxxxxB" | chroma74y | BWY |chroma74y_full_\<version\>.bin |
-| Chroma74 | "JL1xxxxxxxB" | chroma74r | BWR |chroma74r_full_\<version\>.bin |
+| Tag | SN Format | Display<br>Type | Binary filename | 
+| - |-|-| -|
+| Chroma29 | "JA0xxxxxxxB"<br>or<br>"JA1xxxxxxxB" | BWR | chroma29 | chroma29_full_\<version\>.bin |
+| Chroma29 | "JA1xxxxxxxC" | BWR | chroma29_8151_full_\<version\>.bin |
+| Chroma42 | "JC0xxxxxxxB" | BWR | chroma42_full_\<version\>.bin |
+| Chroma42 | "JH1xxxxxxxB" | BWY | chroma42_8176_full_\<version\>.bin |
+| Chroma74 | "JM1xxxxxxxB" | BWY | chroma74y_full_\<version\>.bin |
+| Chroma74 | "JL1xxxxxxxB" | BWR | chroma74r_full_\<version\>.bin |
 
 Where \<version\> is the 4 digit firmware version in hex for example "chroma29_8151_full_0012.bin"
 
