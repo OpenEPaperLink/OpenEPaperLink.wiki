@@ -4,17 +4,18 @@ Currently the following tags are supported:
 
 | Tag | SN Format | Display<br>Type | Binary filename | 
 | - |-|-| -|
-| Chroma29 | "JA0xxxxxxxB"<br>or<br>"JA1xxxxxxxB" | BWR | chroma29 | chroma29_full_\<version\>.bin |
-| Chroma29 | "JA1xxxxxxxC" | BWR | chroma29_8151_full_\<version\>.bin |
-| Chroma42 | "JC0xxxxxxxB" | BWR | chroma42_full_\<version\>.bin |
-| Chroma42 | "JH1xxxxxxxB" | BWY | chroma42_8176_full_\<version\>.bin |
-| Chroma74 | "JM1xxxxxxxB" | BWY | chroma74y_full_\<version\>.bin |
-| Chroma74 | "JL1xxxxxxxB" | BWR | chroma74r_full_\<version\>.bin |
+| Chroma29 | "JA0xxxxxxxB"<br>or<br>"JA1xxxxxxxB" | BWR | chroma29_\<type\>_\<version\>.bin |
+| Chroma29 | "JA1xxxxxxxC" | BWR | chroma29_8151_\<type\>_\<version\>.bin |
+| Chroma42 | "JC0xxxxxxxB" | BWR | chroma42_\<type\>_\<version\>.bin |
+| Chroma42 | "JH1xxxxxxxB" | BWY | chroma42_8176_\<type\>_\<version\>.bin |
+| Chroma74 | "JM1xxxxxxxB" | BWY | chroma74y_\<type\>_\<version\>.bin |
+| Chroma74 | "JL1xxxxxxxB" | BWR | chroma74r_\<type\>_\<version\>.bin |
 
-Where \<version\> is the 4 digit firmware version in hex for example "chroma29_8151_full_0012.bin"
+Where \<type\> is either "full" or "ota" and \<version\> is the 4 digit firmware version in hex for example "chroma29_8151_full_0012.bin"
 
 > [!CAUTION]
-> Always flash using the **_full** version, the other files are for OTA updates.
+> When using a programmer always flash using the **\_full_** version, the **\_ota_** version is for OTA updates **ONLY**.
+
 
 Binaries are available here: https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/Tag .
 
@@ -271,6 +272,7 @@ extended address are fixed (0x44 0x67).
 | [Chroma 42](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/4.2%E2%80%B3-Chroma-42) | 400 x 300 | 0x83 |0x02 | 
 | [Chroma 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74) | 640 x 384 |  0x80 | 0x05 |
 | [Chroma Aeon 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-Aeon-74) | 800 x 480 | 0x81 | 0x36 |
+
 
 
 
