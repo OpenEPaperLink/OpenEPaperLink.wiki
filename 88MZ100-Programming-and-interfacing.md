@@ -22,18 +22,18 @@ The 88MZ100 SOC has no separate config flash area. That means the MAC-address an
 
 To use this utility:
 ```
-python 88MZ100_FW_edit.py <firmware file> -mac 00000123456789AB -oepltype 0x05 -bpp 1
+python 88MZ100_FW_edit.py <firmware file> -mac 00000123456789AB -oepltype 0x05 -bpp 2
 ```
 
 For M2 7.5 BWR tags, use ```-bpp 2 -oepltype 0x05```
 
 For M2 7.5 BW tags, use ```-bpp 1 -oepltype 0x26```
 
-### Complete instruction to flash a 7.5" tag with a USB-to-TTL module
+### Complete instruction to flash a BWR 7.5" tag with a USB-to-TTL module
 
 Connect the wires as above. From the \OpenEPaperLink\Tag_Flasher folder, run:
 ```
-88MZ100_FW_edit.py <firmware file> -mac 00000123456789AB -oepltype 0x05 -bpp 1
+88MZ100_FW_edit.py <firmware file> -mac 00000123456789AB -oepltype 0x05 -bpp 2
 88MZ100-Serial-Flasher.py COM27 write_flash <firmware file>
 ```
 Of course, replace 0123456789AB with the actual mac of the tag (see reverse side), and replace COM27 with the port of your USB-to-TTL module.
