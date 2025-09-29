@@ -37,7 +37,7 @@ Then you may want to select your build target (to not build everything). To chec
 [env:OpenEPaperLink_ESP32-PoE-ISO_AP]
 ```
 
-Choose your AP. For YellowAP (like "Spaghetti AP") you need "ESP32_S3_16_8_YELLOW_AP" value.
+Choose your AP. For YellowAP (like ["Spaghetti AP"](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Beginners-Guide-for-an-easy-to-build-Access-Point-(aka-spaghetti-AP))) you need "ESP32_S3_16_8_YELLOW_AP" value.
 
 ### Build and upload firmware
 
