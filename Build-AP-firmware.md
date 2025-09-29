@@ -47,4 +47,4 @@ To build and upload firmware one command is needed:
 $ pio run -e ESP32_S3_16_8_YELLOW_AP -t upload 
 ```
 
-This will fetch all required toolchains, libraries, build what is needed and then connect to your AP via `/dev/ttyUSB0` serial port.
+This will fetch all required toolchains, libraries, build what is needed and then connect to your AP via serial port (`/dev/ttyUSB0` on Linux).
