@@ -3,60 +3,7 @@ These are some example Google Apps Scripts that can be used to display various t
 # Google Calendar
 To use Google Apps Script to get all events for the next day and return them via JSON in a web app, you can follow these steps:
 * Create a new Google Apps Script project by going to [https://script.google.com](https://script.google.com) and clicking on "New project".
-* Paste the following code into the editor:
-```js
-function getEventsForNextDay(days) {
-  var start = new Date();
-  start.setHours(0, 0, 0, 0);
-  var end = new Date();
-  if (days == undefined) days = 1;
-  end.setDate(end.getDate() + parseInt(days, 10));
-  var calendars = CalendarApp.getAllCalendars();
-  // Sort the array of calendars by calendar ID
-  calendars.sort(function(a, b) {
-    var idA = a.getId();
-    var idB = b.getId();
-    if (idA < idB) {
-      return -1;  // idA comes before idB
-    }
-    if (idA > idB) {
-      return 1;  // idA comes after idB
-    }
-    return 0;  // idA is equal to idB
-  });
-  var events = [];
-  for (var i = 0; i < calendars.length; i++) {
-    var calendar = calendars[i];
-    var eventsInCalendar = calendar.getEvents(start, end);
-    for (var j = 0; j < eventsInCalendar.length; j++) {
-      var event = eventsInCalendar[j];
-      events.push({
-        calendar: i,
-        title: event.getTitle(),
-        start: Math.floor(event.getStartTime().getTime() / 1000),
-        end: Math.floor(event.getEndTime().getTime() / 1000),
-        isallday: event.isAllDayEvent()
-      });
-    }
-  }
-  events.sort(function(a, b) {
-    return a.start - b.start;
-  });
-  return JSON.stringify(events);
-}
-
-function doGet(e) {
-  if(!e) { 
-    e = {parameter: {days: 1}};
-  }
-  const params = e.parameter;
-  var content = getEventsForNextDay(params.days);
-  var output = ContentService.createTextOutput(content);
-  output.setMimeType(ContentService.MimeType.JSON);
-  return output;
-}
-```
-This App Script calls the `getEventsForNextDay()` function to get the events in JSON format, creates a text output with the JSON content, sets the MIME type to JSON, and returns the output.
+* Paste the `calendar.js` code source from https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/miscellaneous/calendar%20content%20type into the editor. This App Script calls the `getEventsForNextDay()` function to get the events in JSON format, creates a text output with the JSON content, sets the MIME type to JSON, and returns the output.
 
 * Deploy the web app by clicking on "Deploy > New Deployment" in the script editor
 * Choose "Web app" as the deployment type
