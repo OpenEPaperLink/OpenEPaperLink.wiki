@@ -8,10 +8,11 @@ Likely caused by UniFi firmware update changing WiFi settings incompatible with 
 
 **Quick Fix:**
 
-1. Settings → WiFi → [Your Network] → Advanced → Enable "Enhanced IoT Compatibility"
-2. Settings → WiFi → [Your Network] → Minimum Data Rate Control → "11 Mbps" (not Auto)
-3. Settings → WiFi → [Your Network] → Advanced → Multicast Enhancement → OFF
-4. Settings → WiFi → [Your Network] → Advanced → Band Steering → OFF
+1. Settings → WiFi → [Your (IOT) Network] → Advanced → Enable "Enhanced IoT Compatibility"
+2. Settings → WiFi → [Your (IOT) Network] → Advanced → Minimum Data Rate Control → "11 Mbps" (not Auto)
+3. Settings → WiFi → [Your (IOT) Network] → Advanced → Multicast Enhancement → OFF
+4. Settings → WiFi → [Your (IOT) Network] → Advanced → Band Steering → OFF
+5. Settings → WiFi → [Your (IOT) Network] → Advanced → BSS Transition → OFF
 
 ## Wiring errors
 
