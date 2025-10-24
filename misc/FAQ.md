@@ -44,4 +44,12 @@ This is a known issue with firmware 2.60 (and maybe future versions as well?). G
 
 
 ### My AP is having WiFI Issues (unstable connection or ping loss)
-Disable BSS on your (IOT)-WiFi. (Issue in combination with Ubiquity/Unifi/ESP32 and OpenEpaperLink)
+
+Likely caused by UniFi firmware update changing WiFi settings incompatible with ESP32.
+
+**Quick Fix:**
+
+1. Settings → WiFi → [Your Network] → Advanced → Enable "Enhanced IoT Compatibility"
+2. Settings → WiFi → [Your Network] → Minimum Data Rate Control → "11 Mbps" (not Auto)
+3. Settings → WiFi → [Your Network] → Advanced → Multicast Enhancement → OFF
+4. Settings → WiFi → [Your Network] → Advanced → Band Steering → OFF
