@@ -4,7 +4,14 @@ When you make your own Access Point consisting of an ESP32 or ESP32-S2, and a ep
 
 ## Package loss/time out errors at the WiFi connection
 
-Disable 'BSS Transition' on a Unify WiFi Access Point, because enabling seems to cause this. The WiFi stack of the esp32 is very simple, so sophisticated WiFi protocol enhancements might confuse it.
+Likely caused by UniFi firmware update changing WiFi settings incompatible with ESP32.
+
+**Quick Fix:**
+
+1. Settings → WiFi → [Your Network] → Advanced → Enable "Enhanced IoT Compatibility"
+2. Settings → WiFi → [Your Network] → Minimum Data Rate Control → "11 Mbps" (not Auto)
+3. Settings → WiFi → [Your Network] → Advanced → Multicast Enhancement → OFF
+4. Settings → WiFi → [Your Network] → Advanced → Band Steering → OFF
 
 ## Wiring errors
 
