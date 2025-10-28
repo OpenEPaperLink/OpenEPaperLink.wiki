@@ -1,5 +1,5 @@
 # The simplest AP (aka "Spaghetti AP")
-In the Discord Channel the "Spaghetti AP" was discussed again and again, this Wiki entry should help beginners (like me) to build a "Spaghetti AP". The Spaghetti AP is two ESPs (1x ESP32-S3 and 1x ESP32-C6) connected via a handful of Dupoint cables
+In the Discord Channel the "Spaghetti AP" was discussed again and again, this Wiki entry should help beginners (like me) to build a "Spaghetti AP". The Spaghetti AP is two ESPs (1x ESP32-S3 and 1x ESP32-C6) connected via a handful of Dupont cables
 
 ![image](https://github.com/user-attachments/assets/b00b15c3-028d-46ef-88c9-3559fc468ca7)
 
