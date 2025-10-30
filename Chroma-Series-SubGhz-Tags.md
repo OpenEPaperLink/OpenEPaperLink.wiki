@@ -239,6 +239,7 @@ including if the display is BWR or BWY.
 | KA | BW Aura 29 |
 | KD | BW Aura 42 |
 | LD | Chroma 21 | CC1310 SOC |
+| MC | Chroma 16 | 
 | ME | Chroma 29 | CC1310 SOC |
 | MJ | Chroma 21 | CC1310 SOC |
 | MS | Chroma 74H+ | CC1310 SOC |
