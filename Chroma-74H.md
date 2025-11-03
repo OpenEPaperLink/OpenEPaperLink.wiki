@@ -1,6 +1,6 @@
 # Chroma 74 H+
 
-The display is 6.4 x 3.90 inch BWR or BWY with a resolution 800 x 400.
+The display is 6.4 x 3.90 inch BWR or BWY with a resolution 800 x 480.
 
 The SPI flash chip is the 1024K byte [MX25V8006E](https://www.macronix.com/Lists/Datasheet/Attachments/8645/MX25V8006E,%202.5V,%208Mb,%20v1.7.pdf).
 
