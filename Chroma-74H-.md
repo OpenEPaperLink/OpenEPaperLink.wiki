@@ -12,6 +12,8 @@ controller rather than the (much) older CC1110.
 
 The FCC ID is VC7120-0226
 
+See [CC1310 Based Chroma Tags](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/CC1310-Based-Chroma-Tags) for more information.
+
 ## Board Revisions
 
 | SN Rev<br>(Last character)|Board Rev | EPD Controller | EPD Panel | Notes |
