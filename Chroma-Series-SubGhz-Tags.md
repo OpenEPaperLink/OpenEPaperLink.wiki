@@ -1,5 +1,21 @@
 ![Chroma_family](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/88627353-758e-4dc9-a29d-782c2b5e9646)
 
+## AP Compatibility
+
+All of the Chroma series tags use the SubGhz band (either 868 or 915 Mhz) for communications.  
+
+None of the current OEPL AP designs support SubGhz without the addition of an SubGhz radio module.
+
+Some early designs from Nic and ATC1441 included foot prints for [generic CC1101 modules](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Generic-CC1101-modules-for-SubGhz) while later designs included foot prints for the EByte_E07-900M10 module.
+
+Adding SubGhz support to these APs simply requires soldering the appropriate module to the foot print.
+
+SubGhz support can also be added to DIY ["spaghetti" APs](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Beginners-Guide-for-an-easy-to-build-Access-Point-%28aka-spaghetti-AP%29)' by adding a [EByte_E07-900M10 module](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Yellow-AP-with-EByte-CC1101-module).  
+
+If you are building your own AP please save yourself grief and **avoid generic CC1101 modules** like the plague!
+
+## Supported TAGS
+
 Currently the following tags are supported:
 
 | Tag | SN Format | Display<br>Type | Binary filename | 
