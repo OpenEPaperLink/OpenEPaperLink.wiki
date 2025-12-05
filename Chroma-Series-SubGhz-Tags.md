@@ -4,6 +4,8 @@
 
 All of the Chroma series tags use the SubGhz band (either 868 or 915 Mhz) for communications.  
 
+In theory the SugGhz band provides better range than 2.4Ghz because of increased ability of lower frequencies to penetrate walls.  The SubGhz band is also free from interference from nearby WiFi, Bluetooth and Zigbee devices.
+
 None of the current OEPL AP designs support SubGhz without the addition of an SubGhz radio module.
 
 Some early designs from Nic and ATC1441 included foot prints for [generic CC1101 modules](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Generic-CC1101-modules-for-SubGhz) while later designs included foot prints for the EByte_E07-900M10 module.
@@ -12,7 +14,9 @@ Adding SubGhz support to these APs simply requires soldering the appropriate mod
 
 SubGhz support can also be added to DIY ["spaghetti" APs](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Beginners-Guide-for-an-easy-to-build-Access-Point-%28aka-spaghetti-AP%29)' by adding a [EByte_E07-900M10 module](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Yellow-AP-with-EByte-CC1101-module).  
 
-If you are building your own AP please save yourself grief and **avoid generic CC1101 modules** like the plague!
+> [!WARNING]
+>If you are building your own AP please save yourself grief and **avoid generic CC1101 modules** like the plague!<br>
+>A high percentage of generic CC1101 modules have been found to be **defective** one way or another while Ebyte modules have been rock solid.
 
 ## Supported TAGS
 
