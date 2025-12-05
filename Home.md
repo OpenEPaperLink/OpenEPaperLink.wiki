@@ -58,7 +58,9 @@ Feel free to add missing information, write documentation, tips or tutorials.
   - [[2.1″ Chroma‐21]]
   - [[2.9″ Chroma-29]]
   - [[4.2″ Chroma-42]]
-  - [[7.4″ Chroma-74|Chroma 74]]
+  - [[7.4″ Chroma 74|Chroma 74]]
+  - [[7.4″ Chroma 74H+|Chroma 74H+]]
+  - [[7.4″ Chroma Aeon-74|Chroma-Aeon-74]]
 
 <!-- 
 ### BLE based (Gicisky/Picksmart)
