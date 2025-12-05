@@ -101,7 +101,7 @@ is BWR or BWY, details [here](Chroma-Series-SubGhz-Tags#displaydata-tag-serial-n
 | [Chroma 42](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/4.2%E2%80%B3-Chroma-42) | 3.3 x 2.50  in | 400 x 300 | 1024K | Y|
 | Chroma 60 | 4.7 x 3.50  in | 600 x 448 |1024K | maybe |
 | [Chroma 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74) | 6.4 x 3.50  in | 640 x 384 | 1024K | Y |
-| Chroma 74H+ | 6.4 x 3.90  in | 800 x 480 | 1024K | [Port in process](https://github.com/skiphansen/Tag_FW_CC13xx) |
+| [Chroma 74H+](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74H-)| 6.4 x 3.90  in | 800 x 480 | 1024K | [Port in process](https://github.com/skiphansen/Tag_FW_CC13xx) |
 | [Chroma Aeon 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-Aeon-74) | 6.4 x 3.90  in | 800 x 480 | 1024K  | [Port in process](https://github.com/skiphansen/Tag_FW_CC13xx) |
 | Chroma 125 | 10.0 x 7.50  in | 1304 x 984 | | N |
 
