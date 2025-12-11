@@ -1,4 +1,13 @@
-## CC1310F64RHB Pin connections
+## CC1310F64RHB
+
+* 48 Mhz Arm® Cortex®-M3 Processor
+* 64KB Flash
+* 8KB of SRAM for Cache (or as General-Purpose RAM)
+* 20KB of Ultra-Low-Leakage SRAM
+* 2-Pin cJTAG and JTAG Debugging
+* SubGhz (868 Mhz / 915 Mhz) Radio
+
+## Pin connections
 
 ![cc1310_pinout](https://github.com/user-attachments/assets/f1a2e3db-6429-4791-a663-b83ae700e61c)
 
