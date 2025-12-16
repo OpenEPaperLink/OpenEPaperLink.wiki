@@ -12,6 +12,21 @@ An OEPL port is underway and progressing nicely ...
 
 <a href="https://github.com/user-attachments/assets/281b216f-07ac-4771-9a7c-0b6f70877d65"> <img src="https://github.com/user-attachments/assets/281b216f-07ac-4771-9a7c-0b6f70877d65" width=70%></a>
 
+This port is currently able to download screen updates from the AP and display
+them on Chroma Aeon 74 displays.  
+
+<a href="https://github.com/user-attachments/assets/3b35ceea-7a70-47ed-a8db-4ed0c87e9f34"> <img src="https://github.com/user-attachments/assets/3b35ceea-7a70-47ed-a8db-4ed0c87e9f34" width=70%></a>
+
+> [!CAUTION]
+> This code is **NOT** ready for prime time nor is it advisable to run the tag from 
+>batteries yet.<br>Currently the "sleep" current consumption is currently **4 ma**,
+>i.e. broken.
+
+Since these displays are currently rare and only a few have made their way
+into the hands of hobbyists it's a low priority project.  <br>
+See https://github.com/skiphansen/Tag_FW_CC13xx for source code and more information.
+
+
 ## Programming
 
 An xds110 or other cJTAG programmer is needed to program the CC1311.
