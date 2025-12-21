@@ -42,3 +42,4 @@ your experience.
 |GND | 4,6,8,10 | Black | Pick one |
 |SWDIO | 7| White |
 |SWDCLK | 9| Blue |
+|nRESET | 15 | Green |
