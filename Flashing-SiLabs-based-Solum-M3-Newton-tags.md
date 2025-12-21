@@ -21,7 +21,7 @@ your experience.
 
 <a href="https://camo.githubusercontent.com/9bd83b5c19758278f26263d32c6f1cab662bf918c85b9caf36547b8b30ee692b/68747470733a2f2f626c6f672e6a69726b6162616c6861722e637a2f77702d636f6e74656e742f75706c6f6164732f323032342f31312f6f6272617a656b2d312e706e67"><img width="50%" src="https://camo.githubusercontent.com/9bd83b5c19758278f26263d32c6f1cab662bf918c85b9caf36547b8b30ee692b/68747470733a2f2f626c6f672e6a69726b6162616c6861722e637a2f77702d636f6e74656e742f75706c6f6164732f323032342f31312f6f6272617a656b2d312e706e67">
 
-| Tag | Debugger | Note |
+| Tag | Debugger |  Note |
 | - | - | - |
 |VCC  | VTARGET|
 |GND | GND|
@@ -36,3 +36,12 @@ your experience.
 
 
 *On later J-Link products like the J-Link ULTRA+, these pins are reserved for firmware extension purposes
+
+| Tag | Debugger |  Note |
+| - | - | - |
+|VCC  | 1 | Input only does not provide power to Tag |
+|GND | 4,6,8,10 | Pick one |
+|SWDIO | 7|
+|SWDCLK | 9|
+|nRESET | 15|
+|P0.25 | VCOM_RX |debug output (optional)|
