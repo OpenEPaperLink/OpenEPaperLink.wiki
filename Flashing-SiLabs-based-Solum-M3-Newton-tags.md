@@ -30,18 +30,15 @@ your experience.
 |nRESET | RST|
 |P0.25 | VCOM_RX |debug output (optional)|
 
-## Segger J-Link pinout
+## Connections for Segger J-Link with 20 Pin Header
 
 <img width="256" height="337" alt="image" src="https://github.com/user-attachments/assets/7a4e13a8-ab81-4163-9baf-c0099d6be0d6" />
 
-
 *On later J-Link products like the J-Link ULTRA+, these pins are reserved for firmware extension purposes
 
-| Tag | Debugger |  Note |
-| - | - | - |
-|VCC  | 1 | Input only does not provide power to Tag |
-|GND | 4,6,8,10 | Pick one |
-|SWDIO | 7|
-|SWDCLK | 9|
-|nRESET | 15|
-|P0.25 | VCOM_RX |debug output (optional)|
+| Tag | Debugger |  Color | Note |
+| - | - | - | - |
+|VCC  | 1 | Red | Input only does not provide power to Tag |
+|GND | 4,6,8,10 | Black | Pick one |
+|SWDIO | 7| White |
+|SWDCLK | 9| Blue |
