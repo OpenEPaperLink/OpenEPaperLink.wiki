@@ -1,0 +1,32 @@
+Note: Text on this page pilfered from https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues/13
+
+## Debugger
+
+A J-Link compatible debug adapter is required to flash the firmware using
+Simplicity Commander.
+
+The cheapest officially compatible debugger known is [this one](https://www.silabs.com/development-tools/wireless/simplicity-link-debugger?tab=overview) 
+at $35, but note that it will only program Silicon Labs parts. 
+
+If you want a J-Link that can do 'all' ARM-based MCUs, the cheapest would 
+be a mini edu at around $70.  
+
+J-Link clones exost on AliExpress etc, but we can't vouch for them - they 
+might be incompatible, have weird quirks, or otherwise not be fit for 
+purpose.  If you want to give that a shot, feel free to report back with 
+your experience.  
+
+## Debugger connections
+
+
+<a href="https://camo.githubusercontent.com/9bd83b5c19758278f26263d32c6f1cab662bf918c85b9caf36547b8b30ee692b/68747470733a2f2f626c6f672e6a69726b6162616c6861722e637a2f77702d636f6e74656e742f75706c6f6164732f323032342f31312f6f6272617a656b2d312e706e67"><img width="50%" src="https://camo.githubusercontent.com/9bd83b5c19758278f26263d32c6f1cab662bf918c85b9caf36547b8b30ee692b/68747470733a2f2f626c6f672e6a69726b6162616c6861722e637a2f77702d636f6e74656e742f75706c6f6164732f323032342f31312f6f6272617a656b2d312e706e67">
+
+| Tag | Debugger | Note |
+| - | - | - |
+|VCC  | VTARGET|
+|GND | GND|
+|SWDIO | SWDIO|
+|SWDCLK | SWCLK|
+|nRESET | RST|
+|P0.25 | VCOM_RX |debug output (optional)|
+
