@@ -30,3 +30,9 @@ your experience.
 |nRESET | RST|
 |P0.25 | VCOM_RX |debug output (optional)|
 
+## Segger J-Link pinout
+
+<img width="256" height="337" alt="image" src="https://github.com/user-attachments/assets/7a4e13a8-ab81-4163-9baf-c0099d6be0d6" />
+
+
+*On later J-Link products like the J-Link ULTRA+, these pins are reserved for firmware extension purposes
