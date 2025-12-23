@@ -1,7 +1,5 @@
 ## SubGhz support
 
-**NB: SubGhz support is NOT functional in the current release, but Beta binaries are available [here](https://github.com/skiphansen/OpenEPaperLink/releases).**
-
 Support for SubGhz tags can be added by connecting an CC1101 module to
 the T-Panel via the H2 expansion port accessible externally.  
 
