@@ -1,6 +1,6 @@
 ## Firmware binaries
 
-EFR32xG22 firmware images for Solum tags can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/tree/main/full_binaries).
+EFR32xG22 firmware images for M3 Displays can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/tree/main/full_binaries).
 
 See the Tag_FW_EFR32xG22 repo's [readme.md](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22?tab=readme-ov-file#flashing) for more information.
 
@@ -26,7 +26,7 @@ your experience.
 
 ## Debugger connections
 
-The programming test point layout on Solum tags are the same for ZBS, NRF and EFR32xG22 based tags so the same you can 3D print a universal pogo pin jig.  
+The programming test point layout on M3 Displays are the same for ZBS, NRF and EFR32xG22 based displays so the same you can 3D print a universal pogo pin jig.  
 
 Various universal pogo pin programming jigs available [here](https://github.com/OpenEPaperLink/Hardware) to choose from.
 
