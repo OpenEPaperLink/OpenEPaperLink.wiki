@@ -53,7 +53,7 @@ Feel free to add missing information, write documentation, tips or tutorials.
 
 ## SiLabs based (*M3*)
 
-- 2.2" BWRY EL022F6W4A
+- [[2.2″ BWRY EL022F6W4A]]
 - 2.9" BW Freezer EL029F3WRA
 - 2.9" BWRY EL029F5C4C
 - 4.3" BWRY EL043F5C4C
