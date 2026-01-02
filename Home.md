@@ -51,6 +51,15 @@ Feel free to add missing information, write documentation, tips or tutorials.
 - [[2.2″ EL022H3WRA|2.2″ EL022H3WRA]]
 - [[2.9″ EL029H3WRA|2.9″-EL029H3WRA]]
 
+## SiLabs based (*M3*)
+
+- 2.2" BWRY EL022F6W4A
+- 2.9" BW Freezer EL029F3WRA
+- 2.9" BWRY EL029F5C4C
+- 4.3" BWRY EL043F5C4C
+- 7.5" BWRY EL075F5CRC
+- 11.6" BWRY EL116F5CRC
+
 ### CC1x10 (CC1110,CC1310) based (SubGhz)
 
 - [[2.9″ EL029D2WRA SubGHz|2.9″-EL029D2WRA-SubGHz]]
