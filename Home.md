@@ -51,7 +51,7 @@ Feel free to add missing information, write documentation, tips or tutorials.
 - [[2.2″ EL022H3WRA|2.2″ EL022H3WRA]]
 - [[2.9″ EL029H3WRA|2.9″-EL029H3WRA]]
 
-## SiLabs based (*M3*)
+### SiLabs based (*M3*)
 
 The following tags have been verified to work with the Universal SiLabs firmware for the *M3*.  Additional tags **MAY** also work, if they do please add them to the list.
 
