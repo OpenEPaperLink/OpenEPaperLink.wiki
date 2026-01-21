@@ -30,4 +30,18 @@ inexpensive cutters are readily available.
 
 It is possible to the cut the original mat, but even with a cutter it not 
 trivial because the cutter is only supported on one side.  The cost of a new 
-uncut mat board is probably worth the frustration saved.  
+uncut mat board is probably worth the frustration saved.
+
+## Convenience Considerations 
+
+Sometimes things don't go as planned and tags need to be reset. 
+The usual procedure is to "**JUST**" take the batteries out and then replace them.  
+When a tag has been mounted carefully in a picture frame that's not as easy as one would hope.
+
+A simple solution is to bring the ground and reset lines out the back of the 
+frame to allow the tag to be reset without disassembly should that become necessary.  
+
+If you decide to bring out the reset you might as well bring out the [debug serial port](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags#debug-serial-port-connections) line as well.
+
+![picture_frame_serial](https://github.com/user-attachments/assets/7169e558-ddd9-4f91-9ac9-819d346ac677)
+
