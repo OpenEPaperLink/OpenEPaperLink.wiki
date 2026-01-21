@@ -230,6 +230,17 @@ systems and supports a wide range of baudrates.
 |TP7 or TP17 | Serial out Chroma -> PC | Yellow |
 |TP9 or TP19 | Serial out PC -> Chroma<br>**Optional** | Orange |
 
+Sometimes things don't go as planned and tags need to be reset.  The usual procedure is to take the batteries out and then replace them. 
+If you are bring out the debug serial port connections you might also bring out the reset line to make it easier to reset the tag when needed.
+
+A convenient trick is to connect the reset line to the serial out from the PC.  This allows the tag to be reset by simply sending any character.
+
+|Test point | Signal | FTDI |
+|-|-|-|
+|J3  | GND | Black |
+|TP7 or TP17 | Serial out Chroma -> PC | Yellow |
+|TP2 or TP12 | Reset_n | Orange |
+
 ## Displaydata TAG Serial Numbers and MAC address
 
 The tag's serial number (SN) is printed on the label on the back of the tag
