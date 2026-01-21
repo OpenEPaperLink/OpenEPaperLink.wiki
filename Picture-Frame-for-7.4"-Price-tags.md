@@ -41,7 +41,7 @@ When a tag has been mounted carefully in a picture frame that's not as easy as o
 A simple solution is to bring the ground and reset lines out the back of the 
 frame to allow the tag to be reset without disassembly should that become necessary.  
 
-If you decide to bring out the reset you might as well bring out the [debug serial port](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags#debug-serial-port-connections) line as well.
+If you decide to bring out the reset you might as well bring out the [[debug serial port |Chroma-Series-SubGhz-Tags#debug-serial-port-connections]] line as well.
 
 ![picture_frame_serial](https://github.com/user-attachments/assets/7169e558-ddd9-4f91-9ac9-819d346ac677)
 
