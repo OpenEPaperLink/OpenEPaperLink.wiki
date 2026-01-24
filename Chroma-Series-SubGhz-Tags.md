@@ -129,6 +129,7 @@ There are several ways to flash the firmware:
 3. Rpi based [flash_cc2531](https://github.com/jmichault/flash_cc2531).
 4. Rpi based [cc1110-prog](https://github.com/zephray/cc1110-prog).
 5. OEPL [Tag-Flasher](https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/Tag_Flasher).
+6. Butch708/z9m's [ESP32-CC-Tool-Pro](https://github.com/z9m/ESP32-CC-Tool-Pro)
 
 There are probably other options, please feel free to add them to the Wiki !
 
