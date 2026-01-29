@@ -147,7 +147,6 @@ Some OEPL enthusiasts sell AP kits or ready to go APs from time to time, to loca
   - [[88MZ100 Changelog]]
 - [[Default settings for new Tags]]
 - [[Using your own fork with OTA updates|Using your own fork with OTA updates]]
-- [[Installing SubGhz Beta]]
 - [[88MZ100 Programming and interfacing]]
 
 ### ESP32 Generated Images
