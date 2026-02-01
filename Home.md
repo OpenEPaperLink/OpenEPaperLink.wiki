@@ -170,6 +170,7 @@ Some OEPL enthusiasts sell AP kits or ready to go APs from time to time, to loca
 - [[nRF (M3) LED control|Led control]]
 - [[RF Protocol|RF protocol]]
 - [[RF Wake|rf‐wake]]
+- [[Lithium-Ion replacement for CR2450]]
 
 #### Hardware
 
