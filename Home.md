@@ -56,6 +56,7 @@ Feel free to add missing information, write documentation, tips or tutorials.
 The following tags have been verified to work with the Universal SiLabs firmware for the *M3*.  Additional tags **MAY** also work, if they do please add them to the list.
 
 - [[2.2″ BWRY EL022F6W4A]]
+- [[2.6" BWRY Newton Pro EL026F6W4A]]
 - 2.9" BW Freezer EL029F3WRA
 - 2.9" BWRY EL029F5C4C
 - 4.3" BWRY EL043F5C4C
