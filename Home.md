@@ -57,7 +57,7 @@ The following tags have been verified to work with the Universal SiLabs firmware
 
 - 1.6″ BWRY EL016F6W4A
 - [[2.2″ BWRY EL022F6W4A]]
-- [2.6" BWRY EL026F6W4A|2.6" BWRY Newton Pro EL026F6W4A]
+- [[2.6" BWRY EL026F6W4A|2.6" BWRY Newton Pro EL026F6W4A]]
 - 2.9" BW Freezer EL029F3WRA
 - 2.9" BWRY EL029F5C4C
 - 4.3" BWRY EL043F5C4C
