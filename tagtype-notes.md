@@ -60,3 +60,49 @@ rain on a weather forecast.
 |27| Day Ahead|
 |28| tag command|
 
+# Weather Forecast Content type
+
+Example from tagtype 05.json:
+```Json
+{
+
+
+"8": {
+     "location": [ 10, 0, "fonts/calibrib80", 80 ],
+     "timestamp": [ -5, 5, "calibrib16.vlw", 16 ],
+     "column": [ 7, 91 ],
+     "line": [ 95, 370 ],
+     "day": [ 42, 110, "fonts/calibrib30", 150, 285 ],
+     "wind": [ 17, 120 ],
+     "icon": [ 45, 180, 60 ],
+     "rain": [ 48, 340 ]
+  },
+    
+}
+```
+
+location[0,1] = location x,y<br>
+location[2] = font for location<br>
+location[3] = font size
+
+timestamp[0,1] = location x,y<br>
+timestamp[2] = font for timestamp<br>
+timestamp[3] = font size
+
+column[0] = number of days<br>
+column[1] = x of first divider line to right of first column<br>
+
+line[0,1] = Start y, end y of vertical line that separates daily entries.
+
+day[0,1] = day of week x, y <br>
+day[2] = font used for day of week, wind speed, temp<br>
+day[3] = y wind speed<br>
+day[4] = y for temp<br>
+
+wind[0,1] = Start location of wind direction x, y<br>
+
+icon[0] = x offset of the *CENTER* of the weather icon<br>
+icon[1] = y offset of the *TOP* of weather icon<br>
+icon[2] = icon size<br>
+
+rain[0,1] = location for rain fall amount x,y<br>
