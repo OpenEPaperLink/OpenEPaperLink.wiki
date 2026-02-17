@@ -64,6 +64,9 @@ rain on a weather forecast.
 
 Optional, if present this is the first version of firmware that supported G5 image compression.
 
+### zlib_compression
+
+Optional, if present this is the first version of firmware that supported zlib image compression.
 
 # Weather Forecast Content type
 
