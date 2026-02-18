@@ -46,7 +46,11 @@ Optional, if present this is the first version of firmware that supported zlib i
 
 ### usetemplate \<base tag type\>
 
-Optional, if present *AND* a template for the active content type is not defined in the tagtype file then teh template definition is taken from the specified 
+Optional, if present *AND* a template for the active content type is not defined in the tagtype file then the template definition is taken from the specified tag type instead.
+
+### options \<list of options supported\>
+
+List of optional hardware supported by tag possible options are "button" and "led".
 
 
 ### contentids 
