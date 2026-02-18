@@ -46,7 +46,11 @@ Optional, if present this is the first version of firmware that supported zlib i
 
 ### usetemplate \<base tag type\>
 
-Optional, if present *AND* a template for the active content type is not defined in the tagtype file then the template definition is taken from the specified tag type instead.
+Optional, if present **AND** a template for the active content type is **NOT** defined in the tagtype file then the template definition is taken from the specified tag type instead.
+
+> [!NOTE]
+> The base tag type is specified in DECIMAL but the tagtype filenames are specified in HEX.<br>
+> This means that ```"usetemplate": 54``` refers to the tag file ```36.json```.
 
 ### options \<list of options supported\>
 
