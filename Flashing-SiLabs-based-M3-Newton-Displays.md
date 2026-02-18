@@ -51,14 +51,17 @@ Of course wires can also be soldered directly to the test points, the pads are r
 
 Pinout connections for Silicon Labs debugger, see sections [2.3.2/2.3.3 in the user guide](https://www.silabs.com/documents/public/user-guides/ug548-brd1015a-user-guide.pdf):
 | Tag | Debugger |  Note |
-| - | - | - |
-|VCC  | VTARGET| make sure either the debugger (see section 4 in the user manual) or another power source is providing 3.3V to the tag |
+|:- | :- | :- |
+|VDD  | VTARGET| make sure either the debugger (see section 4 in the user manual) or another power source is providing 3.3V to the tag |
 |GND | GND|
-|SWDIO | SWDIO|
-|SWDCLK | SWCLK|
-|nRESET | RST|
-|P0.25 | VCOM_RX |serial debug output (optional)|
-|P0.26 | VCOM_TX | serial input (not used currently) |
+|SWDIO (DIO) | SWDIO|
+|SWDCLK (CLK)| SWCLK|
+|nReset (RST)| RST|
+|P0.25 (TX)| VCOM_RX |serial debug output (optional)|
+|P0.26 (RX)| VCOM_TX | serial input (not used currently) |
+|P0.27 (MP)| - | |
+|P0.22 (D/L>|-||
+
 
 <img width="491" height="465" alt="image" src="https://github.com/user-attachments/assets/cb5980b4-f73d-4b21-9799-43aeeeff8c08" />
 
