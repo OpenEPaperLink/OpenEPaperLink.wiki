@@ -102,29 +102,30 @@ Example from tagtype 05.json:
 }
 ```
 
-location[0,1] = location x,y\<br\>
-location[2] = font for location\<br\>
+location[0,1] = location x,y<br>
+location[2] = font for location<br>
 location[3] = font size
 
-timestamp[0,1] = location x,y\<br\>
-timestamp[2] = font for timestamp\<br\>
+timestamp[0,1] = location x,y<br>
+timestamp[2] = font for timestamp<br>
 timestamp[3] = font size
 
-column[0] = number of days\<br\>
-column[1] = x of first divider line to right of first column\<br\>
+column[0] = number of days<br>
+column[1] = x of first divider line to right of first column<br>
 
 line[0,1] = Start y, end y of vertical line that separates daily entries.
 
-day[0,1] = day of week x, y \<br\>
-day[2] = font used for day of week, wind speed, temp\<br\>
-day[3] = y wind speed\<br\>
-day[4] = y for temp\<br\>
+day[0,1] = day of week x, y <br>
+day[2] = font used for day of week, wind speed, temp<br>
+day[3] = y wind speed<br>
+day[4] = y for temp<br>
 
-wind[0,1] = Start location of wind direction x, y\<br\>
+wind[0,1] = Start location of wind direction x, y<br>
 
-icon[0] = x offset of the *CENTER* of the weather icon\<br\>
-icon[1] = y offset of the *TOP* of weather icon\<br\>
-icon[2] = icon size\<br\>
+icon[0] = x offset of the *CENTER* of the weather icon<br>
+icon[1] = y offset of the *TOP* of weather icon<br>
+icon[2] = icon size<br>
 
-rain[0,1] = location for rain fall amount x,y\<br\>
+rain[0,1] = location for rain fall amount x,y<br>
+
 
