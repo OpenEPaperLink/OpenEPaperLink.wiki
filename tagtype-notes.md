@@ -57,6 +57,10 @@ Optional, if present **AND** a template for the active content type is **NOT** d
 List of optional hardware supported by tag possible options are "button" and "led".
 
 
+### template
+
+Template is an map of supported content types.
+
 ### contentids 
 
 |contentids|rotation|
@@ -88,6 +92,30 @@ List of optional hardware supported by tag possible options are "button" and "le
 |27| Day Ahead|
 |28| tag command|
 
+
+### ts_option
+
+Optional parameter for template entries.
+
+The *ts_option* is a bitmapped parameter with a default value of 1 
+(black on white, long format @ bottom right).
+
+| bits | value | timestamp location|
+| - | - | - |
+| b2, b1, b0: | 0 | no timestamp |
+|| 1 |bottom right|
+|| 2| top right|
+|| 3 |bottom left|
+|| 4 |top left|
+|| 5 -> 7 |reserved|
+||||
+|b3 | 0 |long format (year-month-day hr:min) |
+||1|short format (month-day hr:min)|
+||||
+|b4| 0 |black on white|
+||1| white on black|
+||||
+|b5 -> b7|| reserved|
 
 # Content Type 8: Weather Forecast 
 
@@ -135,5 +163,4 @@ icon[1] = y offset of the *TOP* of weather icon<br>
 icon[2] = icon size<br>
 
 rain[0,1] = location for rain fall amount x,y<br>
-
 
