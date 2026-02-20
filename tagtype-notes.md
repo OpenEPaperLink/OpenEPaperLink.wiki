@@ -108,13 +108,13 @@ The *ts_option* is a bitmapped parameter with a default value of 1
 || 3 |bottom left|
 || 4 |top left|
 || 5 -> 7 |reserved|
-||||
+|&nbsp;|||
 |b3 | 0 |long format (year-month-day hr:min) |
 ||1|short format (month-day hr:min)|
-||||
+|&nbsp;|||
 |b4| 0 |black on white|
 ||1| white on black|
-||||
+|&nbsp;|||
 |b5 -> b7|| reserved|
 
 # Content Type 8: Weather Forecast 
