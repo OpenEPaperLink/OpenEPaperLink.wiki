@@ -118,49 +118,96 @@ The *ts_option* is a bitmapped parameter with a default value of 1
 |b5 -> b7|| reserved|
 
 # Content Type 8: Weather Forecast 
-
-Example from tagtype 05.json:
+Example from tagtype 36.json:
 ```Json
 {
+   "8": {
+      "location": [ 10, 0, "fonts/calibrib50" ],
+      "column": [ 7, 114 ],
+      "day": [ 55, 210, "fonts/calibrib30", 250, 385 ],
+      "rain": [ 58, 440 ],
+      "icon": [ 55, 280, 60 ],
+      "wind": [ 37, 220 ],
+      "line": [ 195, 470 ],
 
-
-"8": {
-     "location": [ 10, 0, "fonts/calibrib80", 80 ],
-     "timestamp": [ -5, 5, "calibrib16.vlw", 16 ],
-     "column": [ 7, 91 ],
-     "line": [ 95, 370 ],
-     "day": [ 42, 110, "fonts/calibrib30", 150, 285 ],
-     "wind": [ 17, 120 ],
-     "icon": [ 45, 180, 60 ],
-     "rain": [ 48, 340 ]
-  },
-    
+      "currentwind": [ 460, 130, "fonts/calibrib40" ],
+      "temp": [ 10, 50, "fonts/calibrib120", 1 ],
+      "currenticon": [ 770, 0, 140, 2 ],
+      "dir": [ 410, 100, 80 ],
+      "umbrella": [ 390, 50, 60 ]
+   },
 }
 ```
 
-location[0,1] = location x,y<br>
-location[2] = font for location<br>
-location[3] = font size
+|field|values||
+|-|-|-|
+|location |0,1|location x,y|
+||2| font for location|
+||3|font size|
+|&nbsp;|||
+|timestamp|0,1|location x,y|
+||2|font for timestamp|
+||3|font size|
+|&nbsp;|||
+|column|0|number of days|
+||1|x of first divider line to right of first column|
+|&nbsp;|||
+|line|0,1|Start y, end y of vertical line that separates daily entries.|
+|&nbsp;|||
+|day|0,1|day of week x, y|
+||2|font used for day of week, wind speed, temp|
+||3|y wind speed|
+||4| y for temp|
+|&nbsp;|||
+|wind|0,1|Start location of wind direction x, y|
+|&nbsp;|||
+|icon|0|x offset of the *CENTER* of the weather icon|
+||1|y offset of the *TOP* of weather icon|
+||2|icon size|
+|&nbsp;|||
+|rain|0,1|location for rain fall amount x,y|
 
-timestamp[0,1] = location x,y<br>
-timestamp[2] = font for timestamp<br>
-timestamp[3] = font size
+> [!NOTE]
+> The entries for currentwind, temp, currenticon, dir, and umbrella are optional
+> and are only present on large higher resolution tags.
 
-column[0] = number of days<br>
-column[1] = x of first divider line to right of first column<br>
+If the temp field is present then the current weather is displayed as well as
+the forecast.
 
-line[0,1] = Start y, end y of vertical line that separates daily entries.
+|field|values||
+|-|-|-|
+|temp|0,1|current temperature location x,y|
+||2|font for current temperature|
+||3|font size|
+|&nbsp;|||
+|currentwind|0,1|current win speed location x,y|
+||2|font for current win speed|
+|&nbsp;|||
+|currenticon|0,1|current weather condition icon location x,y|
+||2|current weather condition icon size|
+||3|current weather condition icon aligment|
+|dir|0,1|current wind direction icon location x,y|
+||2|current wind direction icon size|
+|&nbsp;|||
+|umbrella|0,1|umbrella icon location x,y|
+||2|umbrella icon size|
 
-day[0,1] = day of week x, y <br>
-day[2] = font used for day of week, wind speed, temp<br>
-day[3] = y wind speed<br>
-day[4] = y for temp<br>
 
-wind[0,1] = Start location of wind direction x, y<br>
+### Alignment values
 
-icon[0] = x offset of the *CENTER* of the weather icon<br>
-icon[1] = y offset of the *TOP* of weather icon<br>
-icon[2] = icon size<br>
+|Value ||
+|-|-|
+|0  |Top left|
+|1  |Top centre|
+|2  |Top right|
+|3  |Middle left|
+|4  |Middle centre|
+|5  |Middle right|
+|6  |Bottom left|
+|7  |Bottom centre|
+|8  |Bottom right|
+|9 |Left character baseline (Line the 'A' character would sit on)|
+|10  |Centre character baseline|
+|11  |Right character baseline|
 
-rain[0,1] = location for rain fall amount x,y<br>
 
