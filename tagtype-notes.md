@@ -63,7 +63,7 @@ Template is an map of supported content types.
 
 ### contentids 
 
-|contentids|rotation|
+|contentids||
 |:-:|-|
 |1| Today's Date|
 |2| Count Days|
@@ -116,6 +116,43 @@ The *ts_option* is a bitmapped parameter with a default value of 1
 ||1| white on black|
 |&nbsp;|||
 |b5 -> b7|| reserved|
+
+# Content Type 4: Current Weather
+
+Example from tagtype 36.json:
+```Json
+{
+   "4": {
+       "location": [ 20, 20, "fonts/calibrib50" ],
+       "icon": [ 580, 20, 200, 2 ],
+       "temp": [ 40, 180, "fonts/calibrib120" ],
+       "wind": [ 40, 370, "fonts/calibrib40" ],
+       "dir": [ 250, 360, 80 ],
+       "umbrella": [ 400, 360, 80 ]
+   },   
+}
+```
+|field|values||
+|-|-|-|
+|location |0,1|location x,y|
+||2| font for location|
+|&nbsp;|||
+|icon|0,1|current weather condition icon location x,y|
+||2|current weather condition icon size|
+||3|current weather condition icon aligment|
+|&nbsp;|||
+|temp|0,1|current temperature location x,y|
+||2|font for current temperature|
+||3|font size|
+|wind|0,1|current win speed location x,y|
+||2|font for current win speed|
+|&nbsp;|||
+|dir|0,1|current wind direction icon location x,y|
+||2|current wind direction icon size|
+|&nbsp;|||
+|umbrella|0,1|umbrella icon location x,y|
+||2|umbrella icon size|
+
 
 # Content Type 8: Weather Forecast 
 Example from tagtype 36.json:
