@@ -6,7 +6,7 @@ DO NOT BUY 2.13" TFT TAGS IF YOU INTEND TO USE BLE, THEY WILL NOT WORK PROPPERLY
 
 You can flash it at the [Install page](https://install.openepaperlink.de/) by selecting the "BLE only AP" option.
 
-Hanshow displays are currently NOT supported by this AP at the moment, so are M3 displays. 
+~~Hanshow displays~~ are currently NOT supported by this AP at the moment, so are M3 displays. 
 
 M2 displays can never be used with this AP because they cant speak BLE. 
 
