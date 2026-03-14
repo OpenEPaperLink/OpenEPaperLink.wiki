@@ -1,10 +1,3 @@
-## Firmware binaries
-
-EFR32xG22 firmware images for M3 Displays can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/tree/main/full_binaries).
-
-See the Tag_FW_EFR32xG22 repo's [readme.md](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22?tab=readme-ov-file#flashing) for more information.
-
-
 >[!Note]
 > Most of the following information on this page pilfered from https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues/13
 
