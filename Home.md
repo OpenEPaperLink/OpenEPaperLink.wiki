@@ -52,10 +52,15 @@ Feel free to add missing information, write documentation, tips or tutorials.
 - [[2.9″ EL029H3WRA|2.9″-EL029H3WRA]]
 
 ### SiLabs based (*M3*)
+> Note: Many but not all Silabs based M3 tags have "Silabs" is printed on the label after the serial number.
+
+EFR32xG22 firmware images for M3 Displays can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/tree/main/full_binaries).
+
+See [Flashing SiLabs based M3 Newton Displays](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-based-M3-Newton-Displays) for flashing details.
+
+
 
 The following tags have been verified to work with the Universal SiLabs firmware for the *M3*.  Additional tags **MAY** also work, if they do please add them to the list.
-
-> Note: Many but not all Silabs based tags have "Silabs" is printed on the label after the serial number.
 
 - 1.6″ BWRY EL016F5C4C
 - [[2.2″ BWRY EL022F6W4A]]
