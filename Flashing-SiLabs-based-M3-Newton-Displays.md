@@ -112,14 +112,14 @@ ${commander} flash -d ${device} ${image} 2>&1 | tee -a ${log}
 | :- | :- | :- | :- |
 |GND | GND| GND ||
 | Reset | Reset | Reset |
-| Rxd | Rxd | P0.26 / VCOM_TX |serial input (not used currently)|
-| Test | - | P0.27  ||
+| Rxd | Rxd | P0.26 <br>PB03 | serial input, not used currently<br> "RX" on newer silkscreens|
+| Test | - | P0.27<br>PB04  |not used currently<br>"MP" on newer silkscreens |
 |Clk | SWDCLK | SWDCLK | |
 |MISO | SWDIO | SWDIO|
 |VCC  | VCC| VCC |
 | MOSI | - | No Pad |
 | CS | - | P0.22 ||
-| Txd | Txd | P0.25 / VCOM_RX | serial debug output |
+| Txd | Txd | P0.25<br>PB02 | serial debug output<br>"TX" on newer silkscreens |
 
 
 
