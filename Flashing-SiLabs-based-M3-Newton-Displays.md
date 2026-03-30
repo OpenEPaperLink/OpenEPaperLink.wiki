@@ -108,20 +108,17 @@ ${commander} flash -d ${device} ${image} 2>&1 | tee -a ${log}
 
 ## Universal M2/M3 Pad Layout for ZBS/nRF/EFR32  
 
-| ZBS2 | nRF | EFR32 |  Note |
-| :- | :- | :- | :- |
+| ZBS2 | nRF | EFR32 |  GPIO | Note |
+| :- | :- | :- | :- | - |
 |GND | GND| GND ||
-| Reset | Reset | Reset |
-| Rxd | Rxd | P0.26 <br>PB03 | serial input, not used currently<br> "RX" on newer silkscreens|
-| Test | - | P0.27<br>PB04  |not used currently<br>"MP" on newer silkscreens |
+| Reset | Reset | RST|
+| Rxd | Rxd | P0.26<br>-or-<br>RX | PB03 | serial input, not used currently|
+| Test | - | P0.27<br>-or-<br>MP  |PB04 | not used currently |
 |Clk | SWDCLK | SWDCLK | |
 |MISO | SWDIO | SWDIO|
-|VCC  | VCC| VCC |
+|VCC  | VCC/VDD| VCC |
 | MOSI | - | No Pad |
-| CS | - | P0.22 ||
-| Txd | Txd | P0.25<br>PB02 | serial debug output<br>"TX" on newer silkscreens |
-
-
-
+| CS | - | P0.22<D/L> |||
+| Txd | Txd | P0.25<br>-or-<br>TX | PB02|serial debug output |
 
 
