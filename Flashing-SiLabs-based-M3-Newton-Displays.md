@@ -1,124 +1,311 @@
 >[!Note]
-> Most of the following information on this page pilfered from https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues/13
+> Most of the following information on this page pilfered from https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues/22
+>
+> All credit goes to [wipeer](https://github.com/wipeer) !
 
-## Debugger
+<h2>Hardware used</h2>
+<ul>
+<li>Raspberry Pi Pico 2 (flashed with <code>debugprobe_on_pico2.uf2</code>)</li>
+<li>Raspberry Pi 3 as host (any Linux machine should work)</li>
+<li>Solum M3 tag, SoC markings: <code>BG22 / C222WG</code> (EFR32BG22C222F352GM40)</li>
+<li>External 3.3V power source for the tag (the debug pads are under the battery cover, so batteries can't be installed during the process)</li>
+</ul>
+<h2>What made it work</h2>
+<p>The key ingredient is the community OpenOCD fork by <a href="https://github.com/knieriem/openocd-efm32-series2">@knieriem</a> that adds proper EFR32 Series 2 DCI (Debug Challenge Interface) support. Stock OpenOCD cannot unlock these chips.</p>
+<p>This fork includes a TCL command <code>efm32s2_dci_device_erase</code> that handles the unlock cleanly over the DCI access port — no timing hacks, no raw <code>apreg</code> commands, no glitching needed.</p>
+<p>Before finding this approach, I tried Pi Zero and Pi 3 GPIO bitbanging with stock OpenOCD — none of it worked because the problem was never about timing, but about speaking the correct Series 2 DCI protocol.</p>
+<h2>Cost comparison</h2>
 
-A J-Link compatible debug adapter is required to flash the firmware using
-Simplicity Commander.
+|Approach | Cost |
+|- | -|
+|J-Link EDU Mini | ~€70 |
+|SiLabs Simplicity Link Debugger | ~$35 |
+|Raspberry Pi Pico 2 | ~$5 |
 
-The cheapest officially compatible debugger known is [this one](https://www.silabs.com/development-tools/wireless/simplicity-link-debugger?tab=overview) 
-at $35, but note that it will only program Silicon Labs parts. 
+## Full step-by-step guide
 
-If you want a J-Link that can do 'all' ARM-based MCUs, the cheapest would 
-be a mini edu at around $70, e.g. [here](https://www.digikey.com/en/products/detail/segger-microcontroller-systems/8-08-91/7387472).
+---
 
-J-Link clones exist on AliExpress etc, but we can't vouch for them - they 
-might be incompatible, have weird quirks, or otherwise not be fit for 
-purpose. It is known that some of them are being touted as 'J-Link' while in
-reality they are ST-Link clones and will thus only work with ST parts. If you
-feel confident that you've found an actual J-Link clone and want to give that
-a shot, feel free to report back with your experience.
+### What You Need
 
-## Software for flashing
+- Raspberry Pi Pico 2 (your debug probe)
+- Raspberry Pi 3 or similar Linux host (tested on RPi OS, aarch64)
+- Solum M3 ESL tag with **EFR32BG22** SoC (not the nRF52811 variant!)
+- USB cable for Pico 2
+- 5 jumper wires (or soldering equipment + pogo pins)
+- External 3.3V power source for the tag
 
-- [Simplicity Commander](https://www.silabs.com/developers/simplicity-studio/simplicity-commander)
-- [JFlash](https://www.segger.com/products/debug-probes/j-link/technology/flash-download/)
+---
 
-Of course Silicon Labs [Simplicity Studio](https://www.silabs.com/developers/simplicity-studio) or Segger's [Ozone](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) debugger can also be used to flash tags.
+### STEP 1 — Identify Your Tag's SoC
 
->[!Note]
->Neither Simplicity Studio nor Ozone are lightweight installs.  Only install them if you are planning on doing development.
-
-
-## Debugger connections
-
-The programming test point layout on M3 Displays are the same for ZBS, NRF and EFR32xG22 based displays so the same you can 3D print a universal pogo pin jig.  
-
-Various pogo pin programming jigs available [here](https://github.com/OpenEPaperLink/Hardware) to choose from. E.g. the handheld universal one [here](https://github.com/OpenEPaperLink/Hardware/blob/main/M3%20Newton%20Jigs%20by%20Jelmer/M3-universal.stl).
-
-Of course wires can also be soldered directly to the test points, the pads are relatively large and easy to solder to.
-
-<a href="https://camo.githubusercontent.com/9bd83b5c19758278f26263d32c6f1cab662bf918c85b9caf36547b8b30ee692b/68747470733a2f2f626c6f672e6a69726b6162616c6861722e637a2f77702d636f6e74656e742f75706c6f6164732f323032342f31312f6f6272617a656b2d312e706e67"><img width="50%" src="https://camo.githubusercontent.com/9bd83b5c19758278f26263d32c6f1cab662bf918c85b9caf36547b8b30ee692b/68747470733a2f2f626c6f672e6a69726b6162616c6861722e637a2f77702d636f6e74656e742f75706c6f6164732f323032342f31312f6f6272617a656b2d312e706e67">
-
-Pinout connections for Silicon Labs debugger, see sections [2.3.2/2.3.3 in the user guide](https://www.silabs.com/documents/public/user-guides/ug548-brd1015a-user-guide.pdf):
-| Tag | Debugger |  Note |
-|:- | :- | :- |
-|VDD  | VTARGET| make sure either the debugger (see section 4 in the user manual) or another power source is providing 3.3V to the tag |
-|GND | GND|
-|SWDIO (DIO) | SWDIO|
-|SWDCLK (CLK)| SWCLK|
-|nReset (RST)| RST|
-|P0.25 (TX)| VCOM_RX |serial debug output (optional)|
-|P0.26 (RX)| VCOM_TX | serial input (not used currently) |
-|P0.27 (MP)| - | |
-|P0.22 (D/L>|-||
-
-
-<img width="491" height="465" alt="image" src="https://github.com/user-attachments/assets/cb5980b4-f73d-4b21-9799-43aeeeff8c08" />
-
-## Connections for Segger J-Link with 20 Pin Header
-
-<img width="256" height="337" alt="image" src="https://github.com/user-attachments/assets/7a4e13a8-ab81-4163-9baf-c0099d6be0d6" />
-
-*On later J-Link products like the J-Link ULTRA+, these pins are reserved for firmware extension purposes
-
-| Tag | Debugger |  Suggested Color<br>for flying wires | Note |
-| - | - | :- | - |
-|VCC  | 1 | Red | Input only does not provide power to Tag |
-|GND | 4,6,8,10 | Black | Pick one |
-|SWDIO | 7| White |
-|SWDCLK | 9| Blue |
-|nRESET | 15 | Green |
-
-## Debug-locked devices
-
-Some EFR32xG22 devices are debug-locked by their manufacturer to prevent unauthorised
-reading of their (trade secret) firmware. As long as 'unauthenticated debug unlock' is
-not disabled on the chip, it is possible to unlock the chip for reflashing. The side-
-effect of this is that the original firmware is erased before gaining access to the
-chip (as this function intended).
-
-Unlocking is best done using Simplicity Commander (works with any J-Link based probe).
-Use 'unlock debug access' in the 'flash' tab in the GUI, or issue the command
-`commander device unlock`.
-
-## User Data
-
-The *user data* portion of flash contains tag configuration information that is used by the universal software to determine how to drive the display.  
-If the doesn't work the contents of the *user data* is needed to add support.  For this reason it is recommended that *user data* be read and saved when a new tag is flashed.
-
-This script can be used on Linux to automate the complete flashing process for a fresh tag, including dumping the *user data*.
-
-```bash
-#!/bin/bash
-
-log=flash.log
-device=EFR32BG22C222F352GM40
-commander=~/.local/bin/commander/commander
-version=41
-image=full_binaries/v${version}/SOLUM_AUTODETECT_FULL_v${version}.s37
-
-echo "----" >> ${log}
-${commander} device unlock -d ${device} 2>&1 | tee -a ${log}
-${commander} device info -d ${device} 2>&1 | tee -a ${log}
-${commander} readmem -d ${device} --region "@userdata" 2>&1 | tee -a ${log}
-${commander} flash -d ${device} ${image} 2>&1 | tee -a ${log}
+Open the tag and check the chip markings. You're looking for:
 
 ```
+BG22
+C222WG
+```
 
-## Universal M2/M3 Pad Layout for ZBS/nRF/EFR32  
+This confirms **EFR32BG22C222F352GM40** — the correct chip for this guide.
 
-| ZBS2 | nRF | EFR32 |  GPIO | Note |
-| :- | :- | :- | :- | - |
-|GND | GND| GND ||
-| Reset | Reset | RST|
-| Rxd | Rxd | P0.26<br>-or-<br>RX | PB03 | serial input, not used currently|
-| Test | - | P0.27<br>-or-<br>MP  |PB04 | not used currently |
-|Clk | SWDCLK | SWDCLK | |
-|MISO | SWDIO | SWDIO|
-|VCC  | VCC/VDD| VCC |
-| MOSI | - | No Pad |
-| CS | - | P0.22<D/L> |||
-| Txd | Txd | P0.25<br>-or-<br>TX | PB02|serial debug output |
+If you see markings referencing **nRF52** instead, STOP — this guide does not apply.
+
+---
+
+### STEP 2 — Flash the Pico 2 as a Debug Probe
+
+1. Download the debug probe firmware on your host:
+
+```bash
+wget https://github.com/raspberrypi/debugprobe/releases/latest/download/debugprobe_on_pico2.uf2
+```
+
+2. Hold the **BOOTSEL** button on the Pico 2 while plugging it into USB.
+
+3. It appears as a mass storage drive called `RPI-RP2`. Copy the firmware:
+
+```bash
+cp debugprobe_on_pico2.uf2 /media/$USER/RPI-RP2/
+```
+
+4. The Pico 2 reboots automatically. Verify it's detected:
+
+```bash
+lsusb | grep -i "raspberry"
+```
+
+You should see: `Raspberry Pi Debugprobe on Pico (CMSIS-DAP)`
+
+---
+
+### STEP 3 — Wire the Pico 2 to the Tag
+
+| Pico 2 Pin   | Function | Tag Pad |
+|:-------------|:---------|:--------|
+| **GP2**      | SWCLK    | CLK     |
+| **GP3**      | SWDIO    | DIO     |
+| **GP4**      | nRESET   | RST     |
+| **GND**      | Ground   | GND     |
+| **3V3(OUT)** | Power    | VCC     |
+
+> **Note:** The debug pads are located under the battery cover, so CR2450 batteries
+> cannot be installed while probing. Use an external 3.3V power source connected to
+> the VCC and GND pads. The RESET line is mandatory for the unlock procedure.
+
+Tag pad layout (battery compartment side):
+
+<img width="1000" height="833" alt="Image" src="https://github.com/user-attachments/assets/578973be-7465-4e5e-88d8-ed08038ff8a3" />
+
+<a href="https://blog.jirkabalhar.cz/2024/11/solum-newton-m3-teardown-and-firmware-dump/">image from jirkabalhar blog</a>
 
 
+You need: GND, RST, CLK, DIO, VCC (5 connections).
+
+---
+
+### STEP 4 — Build Patched OpenOCD
+
+Stock OpenOCD does not support EFR32 Series 2 DCI unlock. You need the community fork.
+
+**4a. Install dependencies:**
+
+```bash
+sudo apt update
+sudo apt install -y git build-essential autoconf automake libtool \
+  pkg-config libusb-1.0-0-dev libhidapi-dev
+```
+
+**4b. Clone and set up:**
+
+```bash
+cd ~
+git clone https://github.com/knieriem/openocd-efm32-series2.git
+cd openocd-efm32-series2
+sh setup-openocd-src.sh
+```
+
+**4c. Configure and build:**
+
+```bash
+cd openocd
+
+./configure --enable-cmsis-dap --enable-cmsis-dap-v2 \
+  --disable-stlink --disable-jlink --disable-ftdi \
+  --prefix=$HOME/openocd-efm32s2-dist
+```
+
+Before building, fix GCC 14+ compatibility issues (calloc argument order warnings
+treated as errors):
+
+```bash
+grep -rl 'calloc(sizeof' src/ | xargs sed -i -E \
+  's/calloc\(sizeof\(([^)]+)\),\s*([^)]+)\)/calloc(\2, sizeof(\1))/g'
+```
+
+Build and install:
+
+```bash
+make -j$(nproc)
+make install
+```
+
+**4d. Verify:**
+
+```bash
+~/openocd-efm32s2-dist/bin/openocd --version
+ls ~/openocd-efm32s2-dist/share/openocd/scripts/target/efm32s2*
+```
+
+You should see the version string and `efm32s2.cfg` + `efm32s2_g23.cfg`.
+
+---
+
+### STEP 5 — Set Up USB Permissions and Test Connection
+
+```bash
+echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="2e8a", MODE="0666"' | \
+  sudo tee /etc/udev/rules.d/99-pico.rules
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+```
+
+With the Pico 2 wired to the tag, test the connection:
+
+```bash
+~/openocd-efm32s2-dist/bin/openocd \
+  -s ~/openocd-efm32s2-dist/share/openocd/scripts \
+  -f interface/cmsis-dap.cfg \
+  -c "transport select swd" \
+  -c "adapter speed 1000" \
+  -f target/efm32s2.cfg \
+  -c "init" \
+  -c "targets" \
+  -c "exit"
+```
+
+Expected output for a locked tag:
+
+```
+Info : SWD DPIDR 0x6ba02477
+Successfully connected to DCI
+Debug lock (config): Enabled
+Device erase: Enabled
+```
+
+The key line is **`Device erase: Enabled`** — this means the chip CAN be unlocked.
+
+---
+
+### STEP 6 — Unlock the Chip (Device Erase)
+
+This wipes the original Solum firmware and removes the debug lock:
+
+```bash
+~/openocd-efm32s2-dist/bin/openocd \
+  -s ~/openocd-efm32s2-dist/share/openocd/scripts \
+  -f interface/cmsis-dap.cfg \
+  -c "transport select swd" \
+  -c "adapter speed 1000" \
+  -f target/efm32s2.cfg \
+  -c "init" \
+  -c "efm32s2_dci_device_erase" \
+  -c "exit"
+```
+
+Expected output:
+
+```
+Device erase command sent. Device should now be erased and debug should be available again after a reset
+```
+
+---
+
+### STEP 7 — Power Cycle and Verify Unlock
+
+After the erase, the DCI interface needs a hard reset:
+
+1. Disconnect the Pico 2 from the tag
+2. Power off the tag (disconnect external supply)
+3. Wait 5 seconds
+4. Power the tag back on
+5. Reconnect the Pico 2 wiring and USB
+
+Then verify:
+
+```bash
+~/openocd-efm32s2-dist/bin/openocd \
+  -s ~/openocd-efm32s2-dist/share/openocd/scripts \
+  -f interface/cmsis-dap.cfg \
+  -c "transport select swd" \
+  -c "adapter speed 1000" \
+  -f target/efm32s2.cfg \
+  -c "init" \
+  -c "targets" \
+  -c "exit"
+```
+
+Expected output (unlocked):
+
+```
+Info : [efm32s2.cpu] Cortex-M33 r0p4 processor detected
+Info : [efm32s2.cpu] target has 8 breakpoints, 4 watchpoints
+```
+
+No more "debug lock" messages. The chip is fully accessible.
+
+---
+
+### STEP 8 — Download and Flash the Firmware
+
+```bash
+cd ~
+wget https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/releases/download/releases%2Fv40/SOLUM_AUTODETECT_FULL_v40.s37
+
+~/openocd-efm32s2-dist/bin/openocd \
+  -s ~/openocd-efm32s2-dist/share/openocd/scripts \
+  -f interface/cmsis-dap.cfg \
+  -c "transport select swd" \
+  -c "adapter speed 1000" \
+  -f target/efm32s2.cfg \
+  -c "init" \
+  -c "halt" \
+  -c "program SOLUM_AUTODETECT_FULL_v40.s37 verify reset exit"
+```
+
+> Always use the `_FULL.s37` file for first-time flashing (includes bootloader + app).
+> Check for newer releases at https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/releases
+
+---
+
+### STEP 9 — Set Up an Access Point
+
+The tag now runs OpenEPaperLink firmware but needs an Access Point to function.
+
+See: https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Building-an-Access-Point
+
+---
+
+### Troubleshooting
+
+- **"unable to find a matching CMSIS-DAP device"** — Add udev rules (Step 5) or run with `sudo`. Re-flash the Pico 2 debug probe firmware if needed.
+- **Connection works but unlock fails** — Ensure the RESET wire is connected. Try lowering adapter speed to 500. Ensure the tag has stable 3.3V power.
+- **"DCI RDATAVALID is set" or stale DCI errors after erase** — Power cycle the tag. This is normal — the DCI needs a hard reset after device erase.
+- **GCC build errors (calloc-transposed-args)** — Apply the sed fix from Step 4c before building. Or as a last resort: `sed -i 's/-Werror//g' Makefile`
+- **Flash writes but tag doesn't work** — Ensure you used the `_FULL.s37` file. Check the userdata region on the OpenEPaperLink wiki. Power cycle the tag.
+
+---
+
+### Hardware Summary
+
+| Component | Details |
+|:----------|:--------|
+| Tag SoC | EFR32BG22C222F352GM40 (Cortex-M33, 352KB flash, 32KB RAM) |
+| Debug Probe | Raspberry Pi Pico 2 with `debugprobe_on_pico2.uf2` |
+| Host | Raspberry Pi 3 (aarch64, Debian/RPi OS) |
+| OpenOCD | v0.12.0-dev + knieriem/openocd-efm32-series2 patches |
+| Firmware | SOLUM_AUTODETECT_FULL_v40.s37 from Tag_FW_EFR32xG22 |
+| Interface | SWD via CMSIS-DAPv2, 1000 kHz |
+
+---
+
+Hope this helps others who have a Pico lying around and don't want to buy a J-Link just for this. Happy to answer questions!
