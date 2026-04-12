@@ -1,7 +1,19 @@
 >[!Note]
 > Most of the following information on this page pilfered from https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues/13
 
-## Debugger
+## Software for flashing
+
+- [Simplicity Commander](https://www.silabs.com/developers/simplicity-studio/simplicity-commander)
+- [JFlash](https://www.segger.com/products/debug-probes/j-link/technology/flash-download/)
+- [OpenOCD](https://github.com/knieriem/openocd-efm32-series2)
+
+
+Of course Silicon Labs [Simplicity Studio](https://www.silabs.com/developers/simplicity-studio) or Segger's [Ozone](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) debugger can also be used to flash tags.
+
+>[!Note]
+>Neither Simplicity Studio nor Ozone are lightweight installs.  Only install them if you are planning on doing development.
+
+## Debugger requirements for Simplicity Commander or JFlash
 
 A J-Link compatible debug adapter is required to flash the firmware using
 Simplicity Commander.
@@ -19,16 +31,12 @@ reality they are ST-Link clones and will thus only work with ST parts. If you
 feel confident that you've found an actual J-Link clone and want to give that
 a shot, feel free to report back with your experience.
 
-## Software for flashing
+## Debugger requirements for Openocd
 
-- [Simplicity Commander](https://www.silabs.com/developers/simplicity-studio/simplicity-commander)
-- [JFlash](https://www.segger.com/products/debug-probes/j-link/technology/flash-download/)
+A Raspberry Pi Pico 2, Raspberry Pi 3 or just about any Linux machine cane
+be used to flash using Openocd.  
 
-Of course Silicon Labs [Simplicity Studio](https://www.silabs.com/developers/simplicity-studio) or Segger's [Ozone](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) debugger can also be used to flash tags.
-
->[!Note]
->Neither Simplicity Studio nor Ozone are lightweight installs.  Only install them if you are planning on doing development.
-
+See [[Flashing-Solum-EFR32BG22-(M3-SiLabs)-with-Raspberry-Pi-Pico-2|Flashing Solum EFR32BG22 (M3 SiLabs) with Raspberry Pi Pico-2]] for details.
 
 ## Debugger connections
 
@@ -120,5 +128,3 @@ ${commander} flash -d ${device} ${image} 2>&1 | tee -a ${log}
 | MOSI | - | No Pad |
 | CS | - | P0.22<D/L> |||
 | Txd | Txd | P0.25<br>-or-<br>TX | PB02|serial debug output |
-
-
