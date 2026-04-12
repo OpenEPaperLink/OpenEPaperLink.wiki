@@ -5,7 +5,7 @@
 
 - [Simplicity Commander](https://www.silabs.com/developers/simplicity-studio/simplicity-commander)
 - [JFlash](https://www.segger.com/products/debug-probes/j-link/technology/flash-download/)
-- [OpenOCD](https://github.com/knieriem/openocd-efm32-series2)
+- [[OpenOCD|Flashing-Solum-EFR32BG22-(M3-SiLabs)-with-Raspberry-Pi-Pico-2]]
 
 
 Of course Silicon Labs [Simplicity Studio](https://www.silabs.com/developers/simplicity-studio) or Segger's [Ozone](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) debugger can also be used to flash tags.
@@ -36,7 +36,7 @@ a shot, feel free to report back with your experience.
 A Raspberry Pi Pico 2, Raspberry Pi 3 or just about any Linux machine cane
 be used to flash using Openocd.  
 
-See [[Flashing-Solum-EFR32BG22-(M3-SiLabs)-with-Raspberry-Pi-Pico-2|Flashing Solum EFR32BG22 (M3 SiLabs) with Raspberry Pi Pico-2]] for details.
+See [[Flashing Solum EFR32BG22 (M3 SiLabs) with Raspberry Pi Pico-2|Flashing-Solum-EFR32BG22-(M3-SiLabs)-with-Raspberry-Pi-Pico-2]] for details.
 
 ## Debugger connections
 
