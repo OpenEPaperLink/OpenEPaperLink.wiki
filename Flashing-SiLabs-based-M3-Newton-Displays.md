@@ -40,15 +40,29 @@ See [[Flashing Solum EFR32BG22 (M3 SiLabs) with Raspberry Pi Pico-2|Flashing-Sol
 
 ## Debugger connections
 
+>[!Important]
+> The debug pads are located under the battery cover, so CR2450 batteries
+> cannot be installed while probing. 
+> 
+> Make sure to provide 3.3V to VDD from either an external 3.3V power supply or
+> the debugger.
+>
+> The RESET line is mandatory for the unlock procedure.
+
 The programming test point layout on M3 Displays are the same for ZBS, NRF and EFR32xG22 based displays so the same you can 3D print a universal pogo pin jig.  
 
 Various pogo pin programming jigs available [here](https://github.com/OpenEPaperLink/Hardware) to choose from. E.g. the handheld universal one [here](https://github.com/OpenEPaperLink/Hardware/blob/main/M3%20Newton%20Jigs%20by%20Jelmer/M3-universal.stl).
 
 Of course wires can also be soldered directly to the test points, the pads are relatively large and easy to solder to.
 
-<a href="https://camo.githubusercontent.com/9bd83b5c19758278f26263d32c6f1cab662bf918c85b9caf36547b8b30ee692b/68747470733a2f2f626c6f672e6a69726b6162616c6861722e637a2f77702d636f6e74656e742f75706c6f6164732f323032342f31312f6f6272617a656b2d312e706e67"><img width="50%" src="https://camo.githubusercontent.com/9bd83b5c19758278f26263d32c6f1cab662bf918c85b9caf36547b8b30ee692b/68747470733a2f2f626c6f672e6a69726b6162616c6861722e637a2f77702d636f6e74656e742f75706c6f6164732f323032342f31312f6f6272617a656b2d312e706e67">
+<img width="1000" height="833" alt="Image" src="https://github.com/user-attachments/assets/578973be-7465-4e5e-88d8-ed08038ff8a3" /><br>
+<a href="https://blog.jirkabalhar.cz/2024/11/solum-newton-m3-teardown-and-firmware-dump/">image from jirkabalhar blog</a>
 
-Pinout connections for Silicon Labs debugger, see sections [2.3.2/2.3.3 in the user guide](https://www.silabs.com/documents/public/user-guides/ug548-brd1015a-user-guide.pdf):
+
+## Pinout connections for Silicon Labs debugger
+
+See sections [2.3.2/2.3.3 in the user guide](https://www.silabs.com/documents/public/user-guides/ug548-brd1015a-user-guide.pdf):
+
 | Tag | Debugger |  Note |
 |:- | :- | :- |
 |VDD  | VTARGET| make sure either the debugger (see section 4 in the user manual) or another power source is providing 3.3V to the tag |
@@ -60,7 +74,6 @@ Pinout connections for Silicon Labs debugger, see sections [2.3.2/2.3.3 in the u
 |P0.26 (RX)| VCOM_TX | serial input (not used currently) |
 |P0.27 (MP)| - | |
 |P0.22 (D/L>|-||
-
 
 <img width="491" height="465" alt="image" src="https://github.com/user-attachments/assets/cb5980b4-f73d-4b21-9799-43aeeeff8c08" />
 
