@@ -191,10 +191,11 @@ The following basic tag types are supported by the OpenEPaperLink project:
 
 - [[Tag Hardware Mods|Hardware-mods]] (e.g., add a button or reed switch)
 - [[Tag Protocol Timing|Tag protocol timing]]
-- [[nRF (M3) LED control|Led control]]
+- [[M3 LED control|Led control]]
 - [[RF Protocol|RF protocol]]
 - [[RF Wake|rf‐wake]]
 - [[Lithium-Ion replacement for CR2450]]
+- [[Frankenstein tags|https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/DIY-Tags]]
 
 #### Hardware Data
 
