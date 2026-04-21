@@ -20,7 +20,7 @@ commercial tag.
 
 Silabs or nRF based "_M3_" tags are probably the best choices.
 
-The nRF based [Seeedstudio's EN04](https://www.seeedstudio.com/XIAO-ePaper-Display-Board-nRF52840-EN04-p-6589.html) controller 
+The nRF based [Seeedstudio's EN04](https://wiki.seeedstudio.com/epaper_EN04) controller 
 supported by the [Opendisplay](https://opendisplay.org) project is also a good
 choice, however OEPL support is not available yet. This controller also supports
 EPDs with 50 pin cables.
