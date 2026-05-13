@@ -31,6 +31,8 @@ See https://github.com/skiphansen/Tag_FW_CC13xx for source code and more informa
 
 An xds110 or other cJTAG programmer is needed to program the CC1311.
 
+The cheapest known compatible cJtag Flasher is the [TI LP-MSPM0C1104 evaluation board](https://www.digikey.de/de/products/detail/texas-instruments/LP-MSPM0C1104/22255276).
+
 | Supported | SN Format | Board Rev | Controller | EPD Panel | Notes |
 | :-: |:-: | - | - | - | - |
 | N | SRxxxxxxxxC | [edk710 Issue 1](https://github.com/user-attachments/assets/85098ca3-792c-4504-839c-0362e1b69088)<br>220-0001552-01<br>2023| UC8179C |  FPC-7911 | BWY Version.<br>Image with [traced tracks](https://github.com/user-attachments/assets/7cc6b43e-b1d3-4e56-939e-722d6a5a4a97) |
