@@ -60,6 +60,11 @@ Notes:
 Notes:
 1. The partial window opcodes 0x91 and 0x92 do not appear to be supported, bit compatible otherwise.
 
+## Programming
+
+An xds110 or other cJTAG programmer is needed to program the CC1310.
+
+The cheapest known compatible cJtag Flasher is the [TI LP-MSPM0C1104 evaluation board](https://www.digikey.de/de/products/detail/texas-instruments/LP-MSPM0C1104/22255276).
 
 
 
