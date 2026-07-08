@@ -18,7 +18,9 @@ Controllers for which open source OEPL code is already available are the best
 options, however most of these controllers will need to be salvaged from a 
 commercial tag.
 
-Silabs or nRF based "_M3_" tags are probably the best choices.
+Silabs or nRF based "_M3_" tags are probably the best choices.  
+
+This [PR](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/pull/23) might be a good starting point for creating DIY builds for Silabs based controllers.
 
 The nRF based [Seeedstudio's EN04](https://wiki.seeedstudio.com/epaper_EN04) controller 
 supported by the [Opendisplay](https://opendisplay.org) project is also a good
