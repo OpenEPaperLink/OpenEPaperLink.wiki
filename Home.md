@@ -136,9 +136,15 @@ The following basic tag types are supported by the OpenEPaperLink project:
 3. **GFSK** with an 802.15.4-like header on 868 or 915 MHz (SubGHz).
 
 **AP Hardware Options:**
+> [!IMPORTANT]
+> Release [2.75](https://github.com/OpenEPaperLink/OpenEPaperLink/releases/tag/2.75) was the last release that supported ESP32-S2 based APs or ESP32-S3 APs with less than 16MB flash and 8MB RAM.
+
 * The [[BLE only AP]] firmware can be flashed into a number of off-the-shelf ESP32-S3 boards to support BLE tags **ONLY**.
 * The [[LilyGo-T‐Panel-AP]] can be flashed with OEPL firmware and used with IEEE 802.15.4 or BLE TAGs without any modifications. Support for SubGHz Tags can be added by attaching an external CC1101 module via the expansion port.
 * There are many **DIY AP designs** available. Some OEPL enthusiasts also sell AP kits or ready-to-go APs from time to time. Enquire in the `#lifetime-supply` channel on Discord.
+
+
+
 
 **Learn more about APs:**
 - [Access Point Options](https://openepaperlink.org/aps)
