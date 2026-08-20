@@ -9,6 +9,11 @@
 
 ![chroma74_wide_weather](https://github.com/jjwbruijn/OpenEPaperLink/assets/4642629/f835e9bc-8d3d-44f8-ba07-24ca613ee16a)
 
+
+> [!IMPORTANT]
+> Chroma74 tags typically operate reliability until the battery voltage falls below about 2.2 V.<br>
+> It is advisable to replace the batteries before they fall below 2.2v to prevent the EEPROM data from being corrupted.
+
 ## Programming
 
 See [Flashing CC1110 Based Chroma tags](https://github.com/jjwbruijn/OpenEPaperLink/wiki/Chroma-Series-SubGhz-Tags#flashing-cc1110-based-chroma-tags) for information on how to flash custom firmware onto the Chroma74.
