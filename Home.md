@@ -207,6 +207,7 @@ The following basic tag types are supported by the OpenEPaperLink project:
 - [[RF Wake|rf‐wake]]
 - [[Lithium-Ion replacement for CR2450]]
 - [[Frankenstein tags|https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/DIY-Tags]]
+- [Lanyard Mount for Name Tag or Conference Badge](https://www.printables.com/model/1544364-solum-29-st-gr29000-esl-lanyard-mount-for-name-tag)
 
 #### Hardware Data
 
