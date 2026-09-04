@@ -93,7 +93,7 @@ The following tags have been verified to work with the Universal SiLabs firmware
 
 Pending support
  - [1.6″ BWRY EL016F6W4A](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/pull/19)
- - 3.5″ BWRY EL035F5C4C
+ - [3.5″ BWRY EL035F5C4C](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/pull/30)
 
 ### CC1x10 (CC1110, CC1310) based (SubGHz)
 
