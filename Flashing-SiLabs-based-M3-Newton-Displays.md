@@ -129,7 +129,7 @@ ${commander} flash -d ${device} ${image} 2>&1 | tee -a ${log}
 
 ## Universal M2/M3 Pad Layout for ZBS/nRF/EFR32  
 
-| ZBS2 | nRF | EFR32 |  GPIO | Note |
+| ZBS2 | nRF | EFR32 |  EFR32 GPIO | Note |
 | :- | :- | :- | :- | - |
 |GND | GND| GND ||
 | Reset | Reset | RST|
