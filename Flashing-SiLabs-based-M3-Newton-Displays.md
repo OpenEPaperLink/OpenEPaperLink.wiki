@@ -108,6 +108,8 @@ Use 'unlock debug access' in the 'flash' tab in the GUI, or issue the command
 The *user data* portion of flash contains tag configuration information that is used by the universal software to determine how to drive the display.  
 If the doesn't work the contents of the *user data* is needed to add support.  For this reason it is recommended that *user data* be read and saved when a new tag is flashed.
 
+User data is a 1K block of flash located at address  0x0FE00000.
+
 This script can be used on Linux to automate the complete flashing process for a fresh tag, including dumping the *user data*.
 
 ```bash
