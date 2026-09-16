@@ -223,7 +223,7 @@ If not then your tag is probably not supported yet.  If that is the case
 please open a new issue [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues)
 and describe the tag type.
 
-**BE SURE** to include the user data you save in [step 6](#step-6-backup-the-tags-user-data)
+**BE SURE** to include the user data you save in [step 6](#step-6---backup-the-tags-user-data).
 
 ## Set Up USB Permissions on Linux
 
