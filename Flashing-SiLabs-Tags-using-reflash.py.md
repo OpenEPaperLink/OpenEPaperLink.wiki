@@ -219,11 +219,20 @@ Wrote firmware full_binaries/v42/SOLUM_AUTODETECT_FULL_v42.s37 at 0x00000000
 That's it.  Power cycle the tag and it should update the display with the
 OEPL splash page.
 
-If not then your tag is probably not supported yet.  If that is the case
-please open a new issue [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues)
-and describe the tag type.
 
-**BE SURE** to include the user data you save in [step 6](#step-6---backup-the-tags-user-data).
+## What to do if it doesn't work
+
+If the OEPL splash page isn't displayed after a successful flash then your tag is probably not supported (yet).
+
+If that is the case please open a new issue [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues).
+
+Be sure to include 
+- The full model number from the back of the tag (pictures are welcome)
+- The user data you saved in [step 6](#step-6---backup-the-tags-user-data).
+- Any pictures of the tag you have taken (particularly if the displays updates but isn't correct)
+
+Please be patient, this is a volunteer project.  Development is driven by spare time and depends on motivation. 
+As such, it comes with no guarantee about future support whatsoever, but any contributions made to it will be highly welcome.
 
 ## Set Up USB Permissions on Linux
 
