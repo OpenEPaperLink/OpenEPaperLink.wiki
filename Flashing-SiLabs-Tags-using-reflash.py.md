@@ -1,13 +1,13 @@
 >[!Note]
-> Much of the information on this page pilfered from https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues/22
+> Some of the information on this page pilfered from https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues/22
 > and modified for the reflasher.py script.<br>
-> Credit goes to [wipeer](https://github.com/wipeer) for his contributons.
+> Credit goes to [wipeer](https://github.com/wipeer) for his contributions.
 
-### What You Need
+## What You Need
 - [Debug probe](https://pyocd.io/docs/debug_probes.html) compatible with pyOCD.
 - Python 3.9.0 or later.
 - Linux, macOS, FreeBSD, Windows 7 or newer
-- pyOCD python module
+- pyOCD and bincopy python packages
 - Python OEPL reflasher script reflash.py
 - Solum M3 ESL tag with **EFR32BG22** SoC (not the nRF52811 variant!)
 - 5 jumper wires (or soldering equipment + pogo pins)
@@ -18,12 +18,11 @@
 1. Install pyOCD and it's requirements
 2. Download the OEPL firmware for you tag.
 3. Download OEPL reflasher script.
-4. Install DAPLink firmware on debug probe (if necessary).
-5. Connect the debug probe to the tag.
-6. Backup the tag's user data using the reflasher script.
-7. Unlock the tag using the reflasher script.
-8. Flash the OEPL firmware on your tag using the reflasher script.
-9. Test, rinse and repeat
+4. Connect the debug probe to the tag.
+5. Backup the tag's user data using the reflasher script.
+6. Unlock the tag using the reflasher script.
+7. Flash the OEPL firmware on your tag using the reflasher script.
+8. Test, rinse and repeat
 
 ## Debug probes
 
@@ -31,55 +30,23 @@ pyOCD supports a large number of debug probes including the Raspberry Pi Pico an
 Raspberry Pi Pico 2.  The RPI Pico boards are inexpensive and readily available
 
 - [CMSIS-DAP](https://arm-software.github.io/CMSIS_5/DAP/html/index.html) v1 (HID) or v2 (WinUSB), including:
- - Raspberry Pi Pico (with appropriate firmware)
- - Raspberry Pi Pico 2 (with appropriate firmware)
- - Sipeed SLogic Combo 8 (an $8 combo logic analyzer / USB-UART / DAPLink dongle)
- - Raspberry Pi Picoprobe
- - Atmel EDBG/nEDBG
- - Atmel-ICE
- - Cypress KitProg3 or MiniProg4
- - [DAPLink](https://github.com/ARMmbed/DAPLink) based debug probe, either on-board or standalone
- - Keil ULINKplus
- - NXP LPC-LinkII
- - NXP MCU-Link
- - WCH-Link (1a86:8011, 2a86:8011 and others)
-- SEGGER J-Link
+  - Raspberry Pi Pico (with appropriate firmware)
+  - Raspberry Pi Pico 2 (with appropriate firmware)
+  - Sipeed SLogic Combo 8 (an $8 combo logic analyzer / USB-UART / DAPLink dongle)
+  - Raspberry Pi Picoprobe
+  - Atmel EDBG/nEDBG
+  - Atmel-ICE
+  - Cypress KitProg3 or MiniProg4
+  - [DAPLink](https://github.com/ARMmbed/DAPLink) based debug probe, either on-board or standalone
+  - Keil ULINKplus
+  - NXP LPC-LinkII
+  - NXP MCU-Link
+  - WCH-Link (1a86:8011, 2a86:8011 and others)
+- SEGGER J-Link, including Silicon Labs' [Simplicity Debugger](https://www.silabs.com/development-tools/wireless/simplicity-link-debugger)
 - STLinkV2 or STLinkV3, either on-board or the standalone versions
 - [PE Micro](https://pemicro.com/) Cyclone and Multilink
 
-
-## Step 1 - Install pyOCD and it's requirements
-
-Although not absolutely necessary it is always advisable to use a virtual
-Python envirnoment to avoid modfing the system wide Python envirnoment.
-
-On linux this can be acomplished as follows
-```bash
-$ python -mvenv env
-$ . ./env/bin/activate
-(env) $
-```
-
-```bash
-(env) $ pip install bincopy
-(env) $ pip install pyocd
-```
-
-Install the Silicon Labs EFR32BG Series 2 ARM CMSIS-Pack for pyOCD.
-
-```bash
-(env) $ pyocd pack --update
-(env) $ pyocd pack --install efr32bg22
-```
-
-## Step 2 - Download the OEPL firmware for you tag.
-
->[!Important]
-> Always use the `_FULL.s37` file for first-time flashing (includes bootloader + app).
-
-The latest OEPL firmware can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/releases).
-
-## Step 4 - Flashing RPI Pico boards with DAPLink firmware
+#### Only if using an RPi Pico as debugger: Installing DAPLink debugger firmware
 
 The RPI2 firmware for the original Pico free_dap_rp2040.uf2 can be downloaded from [here](https://github.com/ataradov/free-dap).
 
@@ -91,8 +58,39 @@ The RPI2 firmware for the Pico2 debugprobe_on_pico2.uf2 can be downloaded from [
 3. Drag and drop the .uf2 firmware file you downloaded onto the Pico mass storage drive.
 4. The Pico should flash the firmware and then reboot as a DAPLink device.
 
+## Step 1 - Install pyOCD and its requirements
 
-## STEP 5 — Connect the debug probe to the tag
+Although not absolutely necessary it is always advisable to use a virtual
+Python environment to avoid modifying the system wide Python environment.
+
+On linux this can be accomplished as follows
+```bash
+$ python -mvenv env
+$ . ./env/bin/activate
+(env) $
+```
+
+```bash
+(env) $ pip install bincopy
+(env) $ pip install pyocd
+```
+
+Optional: install the Silicon Labs EFR32BG Series 2 ARM CMSIS-Pack for pyOCD
+(the script will download the pack automatically if not present)
+
+```bash
+(env) $ pyocd pack --update
+(env) $ pyocd pack --install efr32bg22
+```
+
+## Step 2 - Download the OEPL firmware for your tag
+
+>[!Important]
+> Always use the `_FULL.s37` file for first-time flashing (includes bootloader + app).
+
+The latest OEPL firmware can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/releases).
+
+## Step 3 — Connect the debug probe to the tag
 
 >[!Note]
 > Since debug pads are located under the battery cover CR2450 batteries
@@ -148,27 +146,11 @@ Debug unlock is allowed
 ... Lots of output deleted ...
 ```
 
-Don't worry about the errors these are expected.
+Don't worry about the errors these are expected. As long as the script states one of these two messages, you can proceed:
+- `No debug locks applied - flashing can proceed`
+- `Debug lock is applied - flashing not possible without unlock` <br> `Debug unlock is allowed`
 
-## Step 6 - Backup the tag's user data.
-
-```bash
-(env) skip@Dell-5510:~/esl/Tag_FW_EFR32xG22$ python reflash.py --dump-ud
-Content of UD:
-      0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
-000: b6 7d 0e 0c 18 07 08 04 00 20 03 68 01 b8 00 38
-010: 00 07 01 9d 20 00 75 00 00 00 00 00 00 00 00 00
-020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-030: 00 00 00 00 ff ff ff ff ff ff ff ff ff ff ff ff
-040: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
-... Lots of output deleted ...
-```
-
-**SAVE** this data in case you need it later. 
-
----
-
-## Step 7 - Unlock the tag using the reflasher script
+## Step 4 - Unlock the tag if "Debug lock is applied" and "Debug unlock is allowed"
 
 ```bash
 (pyocd) skip@Dell-5510:~/esl/Tag_FW_EFR32xG22$ python reflash.py -u
@@ -191,11 +173,28 @@ Debug unlock is allowed
 Error during board uninit:
 ```
 
-The absent of "lock is applied - flashing not possible without unlock" 
+The absence of "lock is applied - flashing not possible without unlock" 
 indicates that the unlock operation was successful.
 
+## Step 5 - Backup the tag's user data section
 
-## Step 8 - Flash the OEPL firmware on your tag using the reflasher script.
+```bash
+(env) skip@Dell-5510:~/esl/Tag_FW_EFR32xG22$ python reflash.py --dump-ud
+Content of UD:
+      0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
+000: b6 7d 0e 0c 18 07 08 04 00 20 03 68 01 b8 00 38
+010: 00 07 01 9d 20 00 75 00 00 00 00 00 00 00 00 00
+020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+030: 00 00 00 00 ff ff ff ff ff ff ff ff ff ff ff ff
+040: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+... Lots of output deleted ...
+```
+
+**SAVE** this data in case you need it later - it is always required in case this specific tagtype is not supported yet and support needs to be added.
+
+---
+
+## Step 6 - Flash the OEPL firmware on your tag using the reflasher script.
 
 
 First erase the chip
@@ -205,7 +204,7 @@ Error during board uninit:
 (env) skip@Dell-5510:~/esl/Tag_FW_EFR32xG22$
 ```
 
-Drum roll ... final step flash it!
+Drum roll ... final step: flash it!
 
 ```bash
 (env) skip@Dell-5510:~/esl/Tag_FW_EFR32xG22$ python reflash.py -f full_binaries/v42/SOLUM_AUTODETECT_FULL_v42.s37
@@ -219,6 +218,7 @@ Wrote firmware full_binaries/v42/SOLUM_AUTODETECT_FULL_v42.s37 at 0x00000000
 That's it.  Power cycle the tag and it should update the display with the
 OEPL splash page.
 
+# Additional information
 
 ## What to do if it doesn't work
 
