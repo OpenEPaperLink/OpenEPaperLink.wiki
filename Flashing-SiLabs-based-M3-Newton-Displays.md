@@ -17,9 +17,9 @@ EFR32 chips used on M3 Newton Displays.
 
 ## Software for flashing
 Depending on the debugger you're using, one of:
-- [pyOCD](#Flashing-SiLabs-Tags-using-reflash.py)
+- [pyOCD](#Flashing-SiLabs-Tags-using-reflash-py)
 - [Simplicity Commander](#Flashing-SiLabs-tags-using-J-link-compatible-debug-adapters)
-- [JFlash](Flashing-SiLabs-tags-using-J-link-compatible-debug-adapters)
+- [JFlash](#Flashing-SiLabs-tags-using-J-link-compatible-debug-adapters)
 - [[OpenOCD|Flashing-Solum-EFR32BG22-(M3-SiLabs)-with-Raspberry-Pi-Pico-2]]
 
 [pyOCD](#Flashing-SiLabs-Tags-using-reflash.py) is recommended for most users.
