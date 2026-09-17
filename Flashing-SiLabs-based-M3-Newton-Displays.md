@@ -17,9 +17,9 @@ EFR32 chips used on M3 Newton Displays.
 
 ## Software for flashing
 Depending on the debugger you're using, one of:
-- [pyOCD](#Flashing-SiLabs-Tags-using-reflash-py)
-- [Simplicity Commander](#Flashing-SiLabs-tags-using-J-link-compatible-debug-adapters)
-- [JFlash](#Flashing-SiLabs-tags-using-J-link-compatible-debug-adapters)
+- [pyOCD](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-Tags-using-reflash.py)
+- [Simplicity Commander](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-tags-using-J%E2%80%90link-compatible-debug-adapters)
+- [JFlash](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-tags-using-J%E2%80%90link-compatible-debug-adapters)
 - [[OpenOCD|Flashing-Solum-EFR32BG22-(M3-SiLabs)-with-Raspberry-Pi-Pico-2]]
 
 [pyOCD](#Flashing-SiLabs-Tags-using-reflash.py) is recommended for most users.
@@ -27,7 +27,7 @@ It is the simplest and supports the widest range of debug adapters.
 
 ## Debug-locked devices
 
-Tags are usually debug-locked by their manufacturer to prevent unauthorised
+Tags are usually debug-locked by their manufacturer to prevent unauthorized
 reading of their (trade secret) firmware. As long as 'unauthenticated debug unlock' is
 not disabled, it is possible to unlock the chip for reflashing. The side-effect 
 of this is that the original firmware is erased before gaining access to the
