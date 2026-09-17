@@ -75,14 +75,6 @@ $ . ./env/bin/activate
 (env) $ pip install pyocd
 ```
 
-Optional: install the Silicon Labs EFR32BG Series 2 ARM CMSIS-Pack for pyOCD
-(the script will download the pack automatically if not present)
-
-```bash
-(env) $ pyocd pack --update
-(env) $ pyocd pack --install efr32bg22
-```
-
 ## Step 2 - Download the OEPL firmware for your tag
 
 >[!Important]
