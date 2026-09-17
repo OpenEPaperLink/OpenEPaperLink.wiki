@@ -113,11 +113,11 @@ Wiring charts:
 
 - [Original RPI Pico](#original-rpi-pico-wiring-chart)
 - [RPI Pico 2](#rpi-pico-2-wiring-chart)
-- [Silicon Labs debugger](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-based-M3-Newton-Displays#pinout-connections-for-silicon-labs-debugger)
-- [Segger Jlink](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-based-M3-Newton-Displays#connections-for-segger-j-link-with-20-pin-header)
+- [Silicon Labs debugger](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-tags-using-J%E2%80%90link-compatible-debug-adapters#pinout-connections-for-silicon-labs-debugger)
+- [Segger Jlink](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-tags-using-J%E2%80%90link-compatible-debug-adapters#connections-for-segger-j-link-with-20-pin-header)
 
 >[!Note]
-> If you are using a Linux host setup the needed [permissions](#set-up-usb-permissions-on-linux) before preceeding.
+> If you are using a Linux host setup the needed [permissions](#set-up-usb-permissions-on-linux) before preceding.
 
 With the tag connected to the debug probe connect the debug probe to a USB port.
 
