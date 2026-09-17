@@ -76,7 +76,7 @@ Feel free to add missing information, write documentation, tips, or tutorials.
 > [!NOTE]  
 > Many, but not all, SiLabs based M3 tags have "Silabs" printed on the label after the serial number.
 
-* EFR32xG22 firmware images for M3 Displays can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/tree/main/full_binaries).
+* The latest OEPL EFR32xG22 firmware images for M3 Displays can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/releases).
 * See [Flashing SiLabs based M3 Newton Displays](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-based-M3-Newton-Displays) for flashing details.
 
 The following tags have been verified to work with the Universal SiLabs firmware for the *M3*. Additional tags **MAY** also work; if they do, please add them to the list:
