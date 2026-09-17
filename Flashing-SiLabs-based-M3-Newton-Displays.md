@@ -2,18 +2,18 @@
 > Most of the following information on this page pilfered from https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/issues/13
 
 ## Software for flashing
-
-- [Simplicity Commander](https://www.silabs.com/developers/simplicity-studio/simplicity-commander)
-- [JFlash](https://www.segger.com/products/debug-probes/j-link/technology/flash-download/)
-- [[OpenOCD|Flashing-Solum-EFR32BG22-(M3-SiLabs)-with-Raspberry-Pi-Pico-2]]
+Depending on the debugger you're using, one of:
+- [Simplicity Commander](https://www.silabs.com/developers/simplicity-studio/simplicity-commander) for Silicon Labs' debugger / J-Link adapters
+- [JFlash](https://www.segger.com/products/debug-probes/j-link/technology/flash-download/) for J-Link adapters
+- [[OpenOCD|Flashing-Solum-EFR32BG22-(M3-SiLabs)-with-Raspberry-Pi-Pico-2]] for CMSIS-DAP based debuggers
 
 
 Of course Silicon Labs [Simplicity Studio](https://www.silabs.com/developers/simplicity-studio) or Segger's [Ozone](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) debugger can also be used to flash tags.
 
 >[!Note]
->Neither Simplicity Studio nor Ozone are lightweight installs.  Only install them if you are planning on doing development.
+>Neither Simplicity Studio nor Ozone are lightweight installs.  Only install them if you are planning on doing development and/or live debugging.
 
-## Debugger requirements for Simplicity Commander or JFlash
+## Debug adapter requirements for Simplicity Commander or JFlash
 
 A J-Link compatible debug adapter is required to flash the firmware using
 Simplicity Commander.
@@ -103,7 +103,7 @@ Unlocking is best done using Simplicity Commander (works with any J-Link based p
 Use 'unlock debug access' in the 'flash' tab in the GUI, or issue the command
 `commander device unlock`.
 
-## User Data
+## User Data (aka UICR on nRF devices)
 
 The *user data* portion of flash contains tag configuration information that is used by the universal software to determine how to drive the display.  
 If the doesn't work the contents of the *user data* is needed to add support.  For this reason it is recommended that *user data* be read and saved when a new tag is flashed.
