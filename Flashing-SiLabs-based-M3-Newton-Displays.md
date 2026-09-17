@@ -22,7 +22,7 @@ Depending on the debugger you're using, one of:
 - [JFlash](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-tags-using-J%E2%80%90link-compatible-debug-adapters)
 - [[OpenOCD|Flashing-Solum-EFR32BG22-(M3-SiLabs)-with-Raspberry-Pi-Pico-2]]
 
-[pyOCD](#Flashing-SiLabs-Tags-using-reflash.py) is recommended for most users.
+[pyOCD](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Flashing-SiLabs-Tags-using-reflash.py) is recommended for most users.
 It is the simplest and supports the widest range of debug adapters.
 
 ## Debug-locked devices
