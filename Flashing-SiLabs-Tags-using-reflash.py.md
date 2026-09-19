@@ -16,8 +16,7 @@
 ## Flashing procedure
 
 1. Install pyOCD and it's requirements
-2. Download the OEPL firmware for you tag.
-3. Download OEPL reflasher script.
+2. Download the flasher script and OEPL firmware for your tag.
 4. Connect the debug probe to the tag.
 5. Backup the tag's user data using the reflasher script.
 6. Unlock the tag using the reflasher script.
@@ -75,13 +74,14 @@ $ . ./env/bin/activate
 (env) $ pip install pyocd
 ```
 
-## Step 2 - Download the OEPL firmware for your tag
+## Step 2 - Download the flasher script and OEPL firmware for your tag.
 
 >[!Important]
 > Always use the `_FULL.s37` file for first-time flashing (includes bootloader + app).
 
-The latest OEPL firmware can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/releases).
-
+The latest OEPL firmware can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/releases).<br>
+The OEPL reflasher script can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/blob/add_pyocd_unlock/reflash.py).
+																 
 ## Step 3 — Connect the debug probe to the tag
 
 >[!Note]
@@ -269,5 +269,3 @@ sudo udevadm trigger
 | **GP4**      | nRESET   | RST     |
 | **GND**      | Ground   | GND     |
 | **3V3(OUT)** | Power    | VCC     |
-
-
