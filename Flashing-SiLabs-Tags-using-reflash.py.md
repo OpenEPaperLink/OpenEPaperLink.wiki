@@ -80,7 +80,7 @@ $ . ./env/bin/activate
 > Always use the `_FULL.s37` file for first-time flashing (includes bootloader + app).
 
 The latest OEPL firmware can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/releases).<br>
-The OEPL reflasher script can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/blob/add_pyocd_unlock/reflash.py).
+The OEPL reflasher script can be found [here](https://github.com/OpenEPaperLink/Tag_FW_EFR32xG22/blob/main/reflash.py).
 																 
 ## Step 3 — Connect the debug probe to the tag
 
