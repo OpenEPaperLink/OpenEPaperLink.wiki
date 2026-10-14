@@ -29,7 +29,7 @@ Additionally, there are various hardware designs for access points and flasher-i
   - [ZBS based (M2)](#zbs-based-m2)
   - [nRF based (M3)](#nrf-based-m3)
   - [SiLabs based (M3)](#silabs-based-m3)
-  - [CC1x10 based (SubGHz)](#cc1x10-cc1110cc1310-based-subghz)
+  - [CC1x10 based (SubGHz)](#cc1x10-cc1110-cc1310-based-subghz)
   - [Other Tags](#other)
 - [Access Points (AP)](#access-points-ap)
   - [SubGHz and Bluetooth](#subghz-and-bluetooth)
