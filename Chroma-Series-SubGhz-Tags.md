@@ -46,6 +46,7 @@ All of the Chroma series of tags support three colors: either black, white, and 
 | - |-|-| -|
 | Chroma 29 | `JA0xxxxxxxB` or `JA1xxxxxxxB` | BWR | `chroma29_<type>_<version>.bin` |
 | Chroma 29 | `JA1xxxxxxxC` | BWR | `chroma29_8151_<type>_<version>.bin` |
+| Chroma 29 | `JF1xxxxxxxB` | BWY | `chroma29_<type>_<version>.bin` |
 | Chroma 42 | `JC0xxxxxxxB` | BWR | `chroma42_<type>_<version>.bin` |
 | Chroma 42 | `JH1xxxxxxxB` | BWY | `chroma42_8176_<type>_<version>.bin` |
 | Chroma 74 | `JM1xxxxxxxB` | BWY | `chroma74y_<type>_<version>.bin` |
