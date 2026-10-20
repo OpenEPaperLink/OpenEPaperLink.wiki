@@ -89,7 +89,7 @@ The **first two letters** of the SN indicate the model of the display and colors
 | First 2 Letters | Model | Notes |
 | - | - | - |
 | **GA** | EPOP900 | Older LCD type, not an EPaper display |
-| **JA** / **JF** | Chroma 29 | JA = BWR, JF = BWY? |
+| **JA** / **JF** | Chroma 29 | JA = BWR, JF = BWY |
 | **JB** / **JG** / **LD** / **MJ**| Chroma 21 | JB = BWR, JG = BWY, LD/MJ = CC1310 SOC |
 | **JC** / **JH** | Chroma 42 | JC = BWR, JH = BWY |
 | **JD** / **JJ** | Chroma 60 | JD = BWR, JJ = BWR? |
