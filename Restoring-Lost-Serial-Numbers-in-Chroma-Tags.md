@@ -64,5 +64,8 @@ number currently in the image and exits.
 skip@Dell-5510:~/$ python patch_sn.py chroma29_full_0010.bin
 SN is JA00123456
 ```
-
+> [!NOTE]
+> JF (BWY) Chroma 29 tags can also come up with a zero MAC: a JF10030012B on an edk286 Issue 9 board showed `4467090000000000` with chroma29_full_0015 because the firmware couldn't read its factory serial.
+> patch_sn.py only accepts serials whose two letters match the image's default (`JA` for chroma29), so it refuses a `JF` serial. The fix is the same patch done by hand: after the NVRAM magic `56 12 09 85 01 08`, write the two letters (`JF`) and then the 8 digits as 4 BCD bytes (`10 03 00 12`). On the next boot the firmware rewrites the factory block with the patched serial; on this tag the MAC then read back as `4467090510030012`, matching the label (confirmed Oct 2026).
+> (A `--force-letters` option for patch_sn.py would cover this case.)
 
