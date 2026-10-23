@@ -71,7 +71,7 @@ The newer Chroma tags have replaced the legacy CC1110 SOC with a newer ARM Corte
 | [Chroma 29](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.9%E2%80%B3-Chroma-29) | 2.6 x 1.10" | 296 x 128 | `0x82` / `0x01` | 128K | Y|
 | Chroma 37 | 3.2 x 1.85" | 416 x 240 | - | ? | N | 
 | [Chroma 42](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/4.2%E2%80%B3-Chroma-42) | 3.3 x 2.50" | 400 x 300 | `0x83` / `0x02` | 1024K | Y|
-| Chroma 60 | 4.7 x 3.50" | 600 x 448 | `0x84 / none` | 1024K | Y |
+| [Chroma 60](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-60) | 4.7 x 3.50" | 600 x 448 | `0x84 / none` | 1024K | Y |
 | [Chroma 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74) | 6.4 x 3.50" | 640 x 384 | `0x80` / `0x05` | 1024K | Y |
 | [Chroma 74H+](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74H-)| 6.4 x 3.90" | 800 x 480 | - | 1024K | [In process](https://github.com/skiphansen/Tag_FW_CC13xx) |
 | [Chroma Aeon 74](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-Aeon-74) | 6.4 x 3.90" | 800 x 480 | `0x81` / `0x36` | 1024K  | [In process](https://github.com/skiphansen/Tag_FW_CC13xx) |
