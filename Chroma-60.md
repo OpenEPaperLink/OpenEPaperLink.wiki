@@ -7,6 +7,8 @@
 * SubGhz (868 Mhz / 915 Mhz) Radio
 * FCC ID: 8910A-1200131
 
+<img width="718" height="587" alt="chroma60" src="https://github.com/user-attachments/assets/752118eb-743f-448b-929a-da3ea9d55195" />
+
 > [!IMPORTANT]
 > Chroma60 tags typically operate reliability until the battery voltage falls below about 2.2 V.<br>
 > It is advisable to replace the batteries before they fall below 2.2v to prevent the EEPROM data from being corrupted.
