@@ -102,7 +102,7 @@ Pending support
   - [[2.1″ Chroma‐21]]
   - [[2.9″ Chroma-29]]
   - [[4.2″ Chroma-42]]
-  - [4.7″ Chroma-60](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-60)
+  - [6.0″ Chroma-60](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-60)
   - [[7.4″ Chroma 74|Chroma 74]]
   - [7.4″ Chroma 74H+](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/Chroma-74H)
   - [[7.4″ Chroma Aeon-74|Chroma-Aeon-74]]
