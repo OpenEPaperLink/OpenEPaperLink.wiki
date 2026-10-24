@@ -19,5 +19,5 @@ See [Flashing CC1110 Based Chroma tags](https://github.com/jjwbruijn/OpenEPaperL
 
 ## Compatibility
 
-There is only one **KNOWN** version of the Chroma60, if you have one with a PCB labeled as
-something other than "EDK288 Issue 3" 2015 please let us know.
+There is only two **KNOWN** versions of the Chroma60, if you have one with a PCB labeled as
+something other than "EDK288 Issue 3 2015" or "EDK288 Issue 4 2016" please let us know.
