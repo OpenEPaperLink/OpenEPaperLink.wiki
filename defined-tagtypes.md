@@ -1,3 +1,8 @@
+> [!WARNING]
+> Since this page is generated automagically by a [script](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/miscellaneous/tagtype_summary/summarize_tagtypes.py) manual edits are likely to be lost.
+>
+> Please feel free to submit a [PR](https://github.com/OpenEPaperLink/OpenEPaperLink/pulls) or to create an [issue](https://github.com/OpenEPaperLink/OpenEPaperLink/issues) for any errors or to request a format change.
+
 # Tagtypes as of 2026-11-01 @50e17a6c
 
 | File | Name | Resolution | Type | Options | BPP | Comp | Base | Defined Templates |
