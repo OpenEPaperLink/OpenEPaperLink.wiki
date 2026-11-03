@@ -22,3 +22,19 @@ SDCC.
 |4.2.0 |32015 | Used by Tag_FW_Chroma up to release v0015 and Tag_FW_ZBS243 up to release v0028. |
 |4.0.7 | 32019 | Version used by [Dmitry](https://dmitry.gr/?r=05.Projects&proj=29.%20eInk%20Price%20Tags).|
 
+## SDCC bugs which have been seen during OEPL tag firmware development
+
+### SDCC bug [#3706](https://sourceforge.net/p/sdcc/bugs/3706)
+
+Sometimes very innocent looking C code such as
+
+```c
+CmdBytes = CmdBytes - 1;
+```
+
+Generated incorrect code.
+
+### SDCC bug [#3711](https://sourceforge.net/p/sdcc/bugs/3711/)
+
+Sometimes SDCC just crashes.
+
