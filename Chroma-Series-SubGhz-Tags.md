@@ -10,6 +10,7 @@
   - [Programmers for CC1110 Based Tags](#programmers-for-cc1110-based-chroma-tags)
   - [CC-Debugger](#cc-debugger)
   - [Programmers for CC131x Based Tags](#programmers-for-cc131x-based-chroma-tags)
+  - [Hands-free Flashing for Chroma tags](#Hands-free-Flashing-for-Chroma-tags)
 - [Advanced / Developer Info](#advanced--developer-info)
   - [SubGHz AP Scanning](#subghz-ap-scanning)
   - [Debug Serial Port Connections](#debug-serial-port-connections)
@@ -149,6 +150,13 @@ All flashing methods require 4 wires. *(Note: Test points TP10 and above are on 
 | **DC**      | TP5 or TP15 |
 | **DD**      | TP3 or TP13 |
 | **Reset_n** | TP2 or TP12 |
+
+### Hands-free Flashing for Chroma tags
+
+OssBozier used Claude to assist him with flash his tags without building a programming jig or soldering wires.
+This [video](https://www.youtube.com/watch?v=3eGFNBBCvZ4) shows a demo (around 3:42).
+Documentation and scripts are on [github](https://github.com/OssBozier/chroma-flasher).
+
 
 ### CC-Debugger
 
