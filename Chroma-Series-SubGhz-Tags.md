@@ -153,10 +153,28 @@ All flashing methods require 4 wires. *(Note: Test points TP10 and above are on 
 
 ### Hands-free Flashing for Chroma tags
 
-OssBozier used Claude to assist him with flash his tags without building a programming jig or soldering wires.
-This [video](https://www.youtube.com/watch?v=3eGFNBBCvZ4) shows a demo (around 3:42).
-Documentation and scripts are on [github](https://github.com/OssBozier/chroma-flasher).
+Hands-free [OpenEPaperLink](https://github.com/OpenEPaperLink/OpenEPaperLink) flashing for
+**Chroma** electronic shelf labels built for flashing a batch of tags with hand-held probes and no jig.
 
+OssBozier used Claude to assist him with flash his tags without building a programming jig or soldering wires this [video](https://www.youtube.com/watch?v=3eGFNBBCvZ4) shows a demo of him using it (around 3:42).
+
+While you hold the probes on the pads, `chroma-flash` drives the whole job and tells you out loud
+what is happening, so your eyes and hands can stay on the tag:
+
+0. **Reads the tag's serial from its label** with the computer's camera (barcode, or OCR of the
+   printed serial), or you type it. You get 10 seconds to press `n` if the read is wrong.
+1. **Waits for the chip.** No need to press the debugger's Reset button (see the cc-tool patch below).
+2. **Backs up the stock firmware** so the tag can go back to stock. Factory firmware is normally
+   readable; a "locked" answer is usually a probe that isn't fully on its pad.
+3. **Erases, writes and verifies**, retrying up to 8 times if a probe slips.
+4. **Restarts the tag.**
+5. **Reads the tag's MAC address back from RAM and checks the serial**:
+   - matches the label: says so, nothing else to do;
+   - missing (`4467090000000000`, the firmware couldn't read the factory serial): patches the
+     label's serial into a copy of the image, flashes that, and checks again;
+   - different from the label: stops and warns you.
+
+Documentation and scripts are on [github](https://github.com/OssBozier/chroma-flasher).
 
 ### CC-Debugger
 
