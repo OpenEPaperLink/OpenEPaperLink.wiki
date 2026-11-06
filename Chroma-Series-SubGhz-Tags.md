@@ -153,10 +153,9 @@ All flashing methods require 4 wires. *(Note: Test points TP10 and above are on 
 
 ### Hands-free Flashing for Chroma tags
 
-Hands-free [OpenEPaperLink](https://github.com/OpenEPaperLink/OpenEPaperLink) flashing for
-**Chroma** electronic shelf labels built for flashing a batch of tags with hand-held probes and no jig.
 
-OssBozier used Claude to assist him with flash his tags without building a programming jig or soldering wires this [video](https://www.youtube.com/watch?v=3eGFNBBCvZ4) shows a demo of him using it (around 3:42).
+OssBozier used Claude to assist him with flashing a batch of tags with hand-held probes and no jig.
+This [video](https://www.youtube.com/watch?v=3eGFNBBCvZ4) shows him using it (around 3:42).
 
 While you hold the probes on the pads, `chroma-flash` drives the whole job and tells you out loud
 what is happening, so your eyes and hands can stay on the tag:
