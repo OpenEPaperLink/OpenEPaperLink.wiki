@@ -3,7 +3,8 @@
 * 4.7 x 3.5 in ePaper display (BWR or BWY) 600x448px
 * UC8159 like EPD controller supports 3 bits per pixel
 * 1 Mbyte SPI flash, 10 image slots
-* 4x CR2450 button cell
+* 4x CR2450 button cells (SN JD0xxxxxxx) or
+* 6x CR2450 button cells (SN JD1xxxxxxx)
 * SubGhz (868 Mhz / 915 Mhz) Radio
 * FCC ID: 8910A-1200131
 
