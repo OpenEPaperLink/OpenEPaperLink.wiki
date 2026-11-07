@@ -22,3 +22,7 @@ See [Flashing CC1110 Based Chroma tags](https://github.com/jjwbruijn/OpenEPaperL
 
 There is only two **KNOWN** versions of the Chroma60, if you have one with a PCB labeled as
 something other than "EDK288 Issue 3 2015" or "EDK288 Issue 4 2016" please let us know.
+
+## Battery Current
+
+The expected battery current while the tag is sleeping between updates is about 1.3 microamps for a JD01xxxxxxxB tag.
