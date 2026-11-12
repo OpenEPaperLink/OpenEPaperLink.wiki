@@ -3,7 +3,7 @@
 >
 > Please feel free to submit a [PR](https://github.com/OpenEPaperLink/OpenEPaperLink/pulls) or to create an [issue](https://github.com/OpenEPaperLink/OpenEPaperLink/issues) for any errors or to request a format change.
 
-# Tagtypes as of 2026-11-01 @50e17a6c
+# Tagtypes as of 2026-11-07 @1ec6ae20
 
 | File | Name | Resolution | Type | Options | BPP | Comp | Base | Defined Templates |
 |---|---|---|---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | [91](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/resources/tagtypes/91.json) | M3 1.6" 200px BWRY | 200x200 | BWRY | button, led | 2 |  | 30 |  |
 | [5A](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/resources/tagtypes/5A.json) | HS BW 2.13" LowRes | 212x104 | BW | led | 1 | zlib |  | 1, 2, 4, 8, 9, 10, 11, 16, 21, 27 |
 | [03](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/resources/tagtypes/03.json) | M2 2.2" | 212x104 | BWR | button | 2 | g5 |  | 1, 2, 4, 8, 9, 10, 11, 16, 21, 27 |
+| [85](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/resources/tagtypes/85.json) | Chroma21 2.1" | 212x104 | BWY |  | 2 | g5 |  | 1, 2, 4, 8, 9, 10, 11, 16, 21, 27 |
 | [D2](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/resources/tagtypes/D2.json) | GFSK10 2.13" BWR 212x104 | 212x104 | BWR | button, led | 2 | g5 |  | 1, 2, 4, 8, 9, 10, 11, 16, 21, 27 |
 | [B0](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/resources/tagtypes/B0.json) | Gicisky BLE EPD BW 2.13" | 250x128 | BW |  | 1 |  |  | 1, 2, 4, 8, 9, 10, 11, 16, 21, 27 |
 | [06](https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/resources/tagtypes/06.json) | Opticon 2.2" | 250x128 | BWRY | led | 2 | g5 | B1 |  |
