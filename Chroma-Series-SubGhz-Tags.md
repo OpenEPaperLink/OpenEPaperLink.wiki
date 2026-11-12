@@ -38,8 +38,8 @@ Adding SubGHz support to these APs simply requires soldering the appropriate mod
 
 All of the Chroma series of tags support three colors: either black, white, and red (**BWR**) or black, white, and yellow (**BWY**).
 
-*Binaries are available here: [OpenEPaperLink/Tag_Binaries](https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/Tag).*  
-*Source code is available [here](https://github.com/OpenEPaperLink/Tag_FW_Chroma).*
+**Binaries are available here: [OpenEPaperLink/Tag_Binaries](https://github.com/OpenEPaperLink/OpenEPaperLink/tree/master/binaries/Tag).**<br>
+Source code is available [here](https://github.com/OpenEPaperLink/Tag_FW_Chroma).
 
 ### Current Tag Support List
 
