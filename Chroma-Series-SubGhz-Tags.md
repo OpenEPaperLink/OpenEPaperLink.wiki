@@ -67,7 +67,7 @@ The newer Chroma tags have replaced the legacy CC1110 SOC with a newer ARM Corte
 | Model | Screen size | Resolution | HW_ID / Base | EEPROM | Supported |
 | -| -| - | :-: | :-: | :-: |
 | Chroma 16 | 1.08 x 1.08" | 152 x 152 | - | 128K | N |
-| [Chroma 21](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.1%E2%80%B3-Chroma%E2%80%9021) | 1.9 x 1.00" | 212 x 104 | 0x85 | 128K | Y|
+| [Chroma 21](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.1%E2%80%B3-Chroma%E2%80%9021) | 1.9 x 1.00" | 212 x 104 | `0x85 / none` | 128K | Y|
 | Chroma 27 | 2.4 x 1.20" | 296 x 152 | - | 128K | N |
 | [Chroma 29](https://github.com/OpenEPaperLink/OpenEPaperLink/wiki/2.9%E2%80%B3-Chroma-29) | 2.6 x 1.10" | 296 x 128 | `0x82` / `0x01` | 128K | Y|
 | Chroma 37 | 3.2 x 1.85" | 416 x 240 | - | ? | N | 
