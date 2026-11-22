@@ -38,6 +38,10 @@ Or as a simplified graphical representation:
 
 ![Pinout_Spaghetti](https://github.com/user-attachments/assets/db466892-2356-4824-b02c-cc1c209cafbd)
 
+Note: If you're using a cheap C6 super mini instead of the C6 dev board, the reset pin is only available at the RST-button.
+Also there is an WS2812 connected to GPIO8, which may cause issues with OTA firmware updates.
+Removing the LED (hot air is recommended, if not available, destructive removal with sidecutters is also an option) and adding some resistor (e.g. 10kΩ) from GPIO8 to 3v3 helps.
+
 ## Installing OpenEPaperLink
 
 1. Connect the **ESP32-S3** to your computer via USB.
