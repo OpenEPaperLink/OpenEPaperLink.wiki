@@ -128,6 +128,7 @@ Pending support
 - [[13.3″ EL133C2WRN|13.3″-EL133C2WRN]]
 - [6″ Pricer HD150](https://github.com/OpenEPaperLink/Hardware/tree/main/Modchip%20by%20stevew817#oepl-hardware-modchip-for-non-flashable-devices-by-stevew817)
 - [6″ TG-GR6000N](https://github.com/ratsark/oepl-cc2630-firmware)
+- [[7.5″ TG‐GR7500C|7.5″-TG‐GR7500C]]
 
 ---
 
