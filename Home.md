@@ -121,6 +121,7 @@ Pending support
 - [[Home Built Custom Tags|DIY-Tags]]
 - [[2.9″ EL029GSWRN|2.9″ EL029GSWRN]]
 - [[2.9″ Opticon BWRY EE‐293RY|Opticon 2.9″ BWRY EE‐293RY]]
+- [[2.9″ TG‐GR2900C|2.9″-TG‐GR2900C]]
 - [[4.2″ TG‐GR42|4.2″-TG‐GR42]]
 - [[7.4″ ST-GM7500N]]
 - [[7.5″ ST‐GR750BN|7.5″ ST‐GR750BN]]
