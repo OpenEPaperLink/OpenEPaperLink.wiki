@@ -103,6 +103,7 @@ The **first two letters** of the SN indicate the model of the display and colors
 | **ME** | Chroma 29 | CC1310 SOC |
 | **MS** | Chroma 74H+ | CC1310 SOC |
 | **SR** | Chroma Aeon 74 | BWY, CC1311 SOC |
+| **PB** |  Chroma-4 21 | Unknown, unknown SOC |
 
 * The **first digit** indicates if the Tag includes hardware support for disconnecting power from the EPD when not used (`0` = No, `1` = Yes).
 * The **next 7 digits** are a unique per-tag identifier.
